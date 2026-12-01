@@ -1,142 +1,39 @@
 {
   "schema_version": 2,
   "editorial_version": "nour-briefing-v2",
-  "generated_for": "2026-11-27",
+  "generated_for": "2026-12-01",
   "market_session": "2026-11-27",
   "runtime": {
     "timezone": "Africa/Casablanca",
     "event": "workflow_dispatch",
-    "slot": "refresh",
-    "label": "Filet de sécurité de fin de journée",
-    "target_time": "19:00",
+    "slot": "morning",
+    "label": "Briefing du matin",
+    "target_time": "09:45",
     "schedule": null,
-    "scheduled_at": "2026-11-27T19:00:00+00:00",
+    "scheduled_at": "2026-12-01T09:45:00+00:00",
     "scheduled_at_basis": "watchdog_requested_occurrence",
-    "requested_scheduled_at": "2026-11-27T19:00:00+00:00",
-    "edition_for": "2026-11-27",
-    "started_at": "2026-11-27T19:37:06+00:00",
-    "built_at": "2026-11-27T19:37:22.677293+00:00",
+    "requested_scheduled_at": "2026-12-01T09:45:00+00:00",
+    "edition_for": "2026-12-01",
+    "started_at": "2026-12-01T09:45:27+00:00",
+    "built_at": "2026-12-01T09:45:40.229975+00:00",
     "utc_offset_minutes": 0,
-    "delay_minutes": 37.1,
-    "late": true,
-    "run_id": "46057900083",
-    "commit": "bc9680204c658c9309cc25433728e8f3681747cd",
-    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/46057900083",
+    "delay_minutes": 0.5,
+    "late": false,
+    "run_id": "46619609421",
+    "commit": "1667fbd250babf80d7eac0f4d1a5f62feba93369",
+    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/46619609421",
     "collection": {
-      "result": "conflict",
-      "label": "Nouvelle observation refusée pour conflit",
-      "checked_at": "2026-11-27T19:37:06.945334+00:00",
+      "result": "awaiting_quotes",
+      "label": "En attente de transactions",
+      "checked_at": "2026-12-01T09:45:28.315522+00:00",
       "last_session": "2026-11-27",
-      "message": "6 bougie(s) divergente(s) non remplacée(s)",
-      "conflicts": [
-        {
-          "symbol": "CIH",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 13202
-          },
-          "observed": {
-            "v": 10202
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "CSR",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 78491
-          },
-          "observed": {
-            "v": 73175
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "DHO",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 14360
-          },
-          "observed": {
-            "v": 14251
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "DSW",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 13
-          },
-          "observed": {
-            "v": 7
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "LPH",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 46614
-          },
-          "observed": {
-            "v": 46605
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "TQA",
-          "session": "2026-11-27",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 5756
-          },
-          "observed": {
-            "v": 5750
-          },
-          "observed_at": "2026-11-27T19:37:06.945334+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        }
-      ],
+      "message": "0 observations provisoires ; clôtures et scores historiques inchangés",
+      "conflicts": [],
       "fully_validated": false
     },
     "provenance": {
       "source_snapshot_commit": "dd8e89f29f6e6777f783db634a12fcccb3d5088a",
-      "generator_commit": "bc9680204c658c9309cc25433728e8f3681747cd",
+      "generator_commit": "1667fbd250babf80d7eac0f4d1a5f62feba93369",
       "publication_commit": null,
       "publication_manifest": "publication.json",
       "publication_commit_status": "resolved_in_artifact_manifest_after_data_commit",
@@ -144,27 +41,27 @@
       "notice": "Le commit de publication est enregistré après sauvegarde des exports. Une construction locale ne prouve pas un déploiement."
     },
     "market_integrity": {
-      "status": "partial",
+      "status": "retained_validated",
       "session": "2026-11-27",
-      "observed_at": "2026-11-27T19:37:14.699390+00:00",
+      "observed_at": "2026-12-01T09:45:28.315522+00:00",
       "cross_source_verified": false
     }
   },
-  "title": "Filet de sécurité de fin de journée",
+  "title": "Briefing du matin",
   "intraday": {
     "schema_version": 1,
-    "session": "2026-11-27",
-    "observed_at": "2026-11-27T11:47:57.479212+00:00",
+    "session": "2026-12-01",
+    "observed_at": "2026-12-01T09:45:28.315522+00:00",
     "source": "https://www.cdgcapitalbourse.ma/api/",
     "quotes": {},
     "rejected": [],
     "timestamp_kind": "collector_observation_not_exchange_timestamp",
-    "status": "stale",
-    "age_minutes": 469.4,
-    "notice": "Point de séance archivé ou trop ancien ; aucun cours intrajournalier frais présenté."
+    "status": "provisional",
+    "age_minutes": 0.2,
+    "notice": "Observation CDG provisoire ; actualisation horaire, pas un flux temps réel ni une clôture."
   },
   "edition_status": "published",
-  "edition_notice": "Édition exécutée en retard de 37.1 minutes ; données observées au démarrage réel, pas reconstitution de l’heure programmée. ",
+  "edition_notice": null,
   "snapshot_updated": "2026-11-27T19:37:06.945334+00:00",
   "market_status": "closed",
   "coverage": {
@@ -522,7 +419,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "ADI",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -568,7 +465,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -598,7 +495,25 @@
         },
         "turnover_mad": 5143185.2
       },
-      "publications": []
+      "publications": [
+        {
+          "id": "c7f6dc2a0f7acab200",
+          "title": "Alliances Darna - CP relatif aux indicateurs du 3ème trimestre 2026",
+          "url": "https://www.ammc.ma/sites/default/files/CP_Al_Darna_T3_26.pdf",
+          "publisher": "AMMC",
+          "published_at": "2026-11-30T17:53:50+00:00",
+          "tickers": [
+            "ADI"
+          ],
+          "tier": "S1",
+          "status": "index officiel, document non analysé",
+          "usable_for_score": false,
+          "ticker_matching": "issuer_name_or_official_filename",
+          "classification": "DOCUMENT_LISTED",
+          "category": "bvc",
+          "scope": "MAROC"
+        }
+      ]
     },
     {
       "symbol": "RDS",
@@ -891,7 +806,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "RDS",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -910,7 +825,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -1261,7 +1176,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "TGCC",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -1291,7 +1206,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -1321,7 +1236,25 @@
         },
         "turnover_mad": 3112058.1
       },
-      "publications": []
+      "publications": [
+        {
+          "id": "38364dce0afa48691c",
+          "title": "TGCC - CP relatif aux indicateurs du 3ème trimestre 2026",
+          "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_T3_25_0.pdf",
+          "publisher": "AMMC",
+          "published_at": "2026-11-30T20:57:09+00:00",
+          "tickers": [
+            "TGCC"
+          ],
+          "tier": "S1",
+          "status": "index officiel, document non analysé",
+          "usable_for_score": false,
+          "ticker_matching": "issuer_name_or_official_filename",
+          "classification": "DOCUMENT_LISTED",
+          "category": "bvc",
+          "scope": "MAROC"
+        }
+      ]
     },
     {
       "symbol": "SGTM",
@@ -1644,7 +1577,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "SGTM",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -1691,7 +1624,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2057,7 +1990,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "CMGP",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2103,7 +2036,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2133,25 +2066,7 @@
         },
         "turnover_mad": 3252075.9
       },
-      "publications": [
-        {
-          "id": "c8d7d2f8eb99cb8e57",
-          "title": "CMGP Group - CP relatif aux indicateurs du 3ème trimestre 2026",
-          "url": "https://www.ammc.ma/sites/default/files/CP_CMGP_T3_26.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-11-23T15:49:38+00:00",
-          "tickers": [
-            "CMGP"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "MSA",
@@ -2430,7 +2345,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "MSA",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2475,7 +2390,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2505,25 +2420,7 @@
         },
         "turnover_mad": 23198196.3
       },
-      "publications": [
-        {
-          "id": "1c65ddc969eb03d0c0",
-          "title": "Marsa Maroc - CP relatif aux indicateurs du 3ème trimestre 2026",
-          "url": "https://www.ammc.ma/sites/default/files/CP_Marsa_Maroc_T3_26.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-11-26T11:11:52+00:00",
-          "tickers": [
-            "MSA"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "SMI",
@@ -2802,7 +2699,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "SMI",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2837,7 +2734,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -3127,7 +3024,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "T2S",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -3159,7 +3056,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -3456,7 +3353,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-11-27",
+            "asof": "2026-12-01",
             "symbol": "CMT",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -3490,7 +3387,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 331,
+              "annual_age_calendar_days": 335,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -3524,6 +3421,125 @@
     }
   ],
   "news": [
+    {
+      "id": "38364dce0afa48691c",
+      "title": "TGCC - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_T3_25_0.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T20:57:09+00:00",
+      "tickers": [
+        "TGCC"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "612fe59ed7bebb706f",
+      "title": "HPS - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_HPS_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T20:54:33+00:00",
+      "tickers": [
+        "HPS"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "deb16f29725b7dc734",
+      "title": "Dari Couspate - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Dari_Couspate_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T18:35:15+00:00",
+      "tickers": [
+        "DAR"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "e4bf8bfb5caa16ee76",
+      "title": "Stroc Industrie - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Stroc_industrie_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T18:32:58+00:00",
+      "tickers": [
+        "STR"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "41ec218051dd3e4c45",
+      "title": "Cosumar - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Cosumar_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T18:32:16+00:00",
+      "tickers": [
+        "CSR"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "cebe0cb2f85fe52c32",
+      "title": "CTM - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_CTM_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T18:08:03+00:00",
+      "tickers": [
+        "CTM"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
+      "id": "c7f6dc2a0f7acab200",
+      "title": "Alliances Darna - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Al_Darna_T3_26.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-11-30T17:53:50+00:00",
+      "tickers": [
+        "ADI"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
     {
       "id": "ba791cfbbb705127f5",
       "title": "RDS - CP relatif aux indicateurs du 3ème trimestre 2026",
@@ -3576,89 +3592,151 @@
       "scope": "MAROC"
     },
     {
-      "id": "1c65ddc969eb03d0c0",
-      "title": "Marsa Maroc - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Marsa_Maroc_T3_26.pdf",
+      "id": "ced38aab47980a9fdb",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "60d185cc292b16dc50",
+      "title": "CDG Capital - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_CDG_Capital_T3_26.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-11-26T11:11:52+00:00",
-      "tickers": [
-        "MSA"
-      ],
+      "published_at": "2026-11-30T20:44:41+00:00",
+      "tickers": [],
       "tier": "S1",
       "status": "index officiel, document non analysé",
       "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
+      "ticker_matching": "unmatched",
       "classification": "DOCUMENT_LISTED",
       "category": "bvc",
       "scope": "MAROC"
     },
     {
-      "id": "24f777505dfca479d0",
-      "title": "Med Paper - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Med_Paper_T3_26.pdf",
+      "id": "cca338a3c3316913c7",
+      "title": "Holding Al Omrane - CP relatif aux indicateurs du 3ème trimestre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Al_Omrane_T3_26.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-11-26T10:45:29+00:00",
-      "tickers": [
-        "MDP"
-      ],
+      "published_at": "2026-11-30T20:43:16+00:00",
+      "tickers": [],
       "tier": "S1",
       "status": "index officiel, document non analysé",
       "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
+      "ticker_matching": "unmatched",
       "classification": "DOCUMENT_LISTED",
       "category": "bvc",
       "scope": "MAROC"
     },
     {
-      "id": "572265c09a0fdb9a42",
-      "title": "Risma - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Risma_T3_26.pdf",
+      "id": "16abb618452a0a3a12",
+      "title": "AtlantaSanad - CP suite à l'acquisition de la BMCI par Holmarcom Finance Company",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Atlanta_acquisition_BMCI.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-11-25T20:41:46+00:00",
-      "tickers": [
-        "RIS"
-      ],
+      "published_at": "2026-11-30T18:48:51+00:00",
+      "tickers": [],
       "tier": "S1",
       "status": "index officiel, document non analysé",
       "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
+      "ticker_matching": "unmatched",
       "classification": "DOCUMENT_LISTED",
       "category": "bvc",
       "scope": "MAROC"
     },
     {
-      "id": "c8d7d2f8eb99cb8e57",
-      "title": "CMGP Group - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_CMGP_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-23T15:49:38+00:00",
-      "tickers": [
-        "CMGP"
-      ],
+      "id": "888c997f6f5aa11132",
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-11-30T14:30:00+00:00",
+      "tickers": [],
       "tier": "S1",
-      "status": "index officiel, document non analysé",
+      "status": "publication institutionnelle, contenu non analysé",
       "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "b2456603db8ded3f4e",
-      "title": "Managem - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Managem_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-23T09:30:25+00:00",
-      "tickers": [
-        "MNG"
-      ],
+      "id": "2f35b7c563f4ac8b3b",
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "tickers": [],
       "tier": "S1",
-      "status": "index officiel, document non analysé",
+      "status": "publication institutionnelle, contenu non analysé",
       "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "28357a6b8ac4e1c059",
+      "title": "L’indice des prix à la production industrielle, énergétique et minière (IPPI) du mois d'Octobre 2026",
+      "url": "https://www.hcp.ma/L-indice-des-prix-a-la-production-industrielle-energetique-et-miniere-IPPI-du-mois-d-Octobre-2026_a4374.html",
+      "publisher": "HCP · publications",
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "MAROC",
+      "feed_id": "hcp",
+      "feed_url": "https://www.hcp.ma/xml/syndication.rss"
+    },
+    {
+      "id": "f2e3018ce6bf1751a2",
+      "title": "Boris Vujčić: Interview with Kurier",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "075cc58a0655843618",
+      "title": "Épargne nationale et trajectoire de développement (Contribution à la Journée mondiale de l’épargne 24 novembre 2026, par M. Le Haut-Commissaire au Plan)",
+      "url": "https://www.hcp.ma/Epargne-nationale-et-trajectoire-de-developpement-Contribution-a-la-Journee-mondiale-de-l-epargne-24-novembre-2026-par_a4373.html",
+      "publisher": "HCP · publications",
+      "published_at": "2026-11-27T19:45:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "MAROC",
+      "feed_id": "hcp",
+      "feed_url": "https://www.hcp.ma/xml/syndication.rss"
     },
     {
       "id": "1f0ddfc8e05342b5e6",
@@ -3736,179 +3814,6 @@
       "scope": "INTL",
       "feed_id": "ecb",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "434a65c3bc4c76575b",
-      "title": "Zellidja - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Zellidja_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-27T12:28:41+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "9c124092d141d121ae",
-      "title": "Rebab Company - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Rebab_Company_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-27T12:27:29+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "b587f026d83d900f0b",
-      "title": "Crédit Agricole du Maroc - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_CAM_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-27T12:02:22+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "6a89018ebd552bf520",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "00009a421e4e16476c",
-      "title": "Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-11-26T12:30:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "3389d79ee3913bd6ba",
-      "title": "RCI Finance Maroc - Avis de convocation à l'AGE du 29 décembre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/Avis_RCI_Finance_AGE_29_12_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-26T12:00:52+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "f383440cd56f76a726",
-      "title": "Wafasalaf - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Wafasalaf_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-26T11:12:39+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "83a491f61ce4db8832",
-      "title": "TMPA - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_TMPA_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-26T10:43:57+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "122280932a55127af5",
-      "title": "Le Haut-Commissariat au Plan et Statistics Denmark consolident leur partenariat et ouvrent de nouvelles perspectives de coopération",
-      "url": "https://www.hcp.ma/Le-Haut-Commissariat-au-Plan-et-Statistics-Denmark-consolident-leur-partenariat-et-ouvrent-de-nouvelles-perspectives-de_a4372.html",
-      "publisher": "HCP · publications",
-      "published_at": "2026-11-26T00:57:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
-      "scope": "MAROC",
-      "feed_id": "hcp",
-      "feed_url": "https://www.hcp.ma/xml/syndication.rss"
-    },
-    {
-      "id": "c25d2e83149d7230d9",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-11-25T17:30:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "fe75484caddb5a9387",
-      "title": "LabelVie - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_LabelVie_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-25T16:15:01+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
     }
   ],
   "news_role": "veille uniquement",
@@ -4152,11 +4057,62 @@
   },
   "context_news": [
     {
-      "id": "aa3aefe717ce4c47ad",
-      "title": "L'IA, atout ou menace pour le travail des femmes ?",
-      "url": "https://www.france24.com/fr/%C3%A9missions/actuelles/20261127-l-ia-atout-ou-menace-pour-le-travail-des-femmes",
+      "id": "11dd65e4d8b46a4755",
+      "title": "BTP : SETAO réduit ses pertes de 27 % à fin septembre 2026",
+      "url": "https://www.financialafrik.com/2026/12/01/btp-setao-reduit-ses-pertes-de-27-a-fin-septembre-2026/",
+      "publisher": "Financial Afrik",
+      "published_at": "2026-12-01T08:58:15+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "UNKNOWN",
+      "feed_id": "financialafrik",
+      "feed_url": "https://www.financialafrik.com/feed/"
+    },
+    {
+      "id": "7d9ed6f08cf44bb17a",
+      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-01T08:45:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "2695f64bb56703ea64",
+      "title": "BRVM : AFINHAB inaugure une double cotation historique avec la Bourse de Luxembourg",
+      "url": "https://www.financialafrik.com/2026/12/01/brvm-afinhab-inaugure-une-double-cotation-historique-avec-la-bourse-de-luxembourg/",
+      "publisher": "Financial Afrik",
+      "published_at": "2026-12-01T08:43:47+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "UNKNOWN",
+      "feed_id": "financialafrik",
+      "feed_url": "https://www.financialafrik.com/feed/"
+    },
+    {
+      "id": "2ced5628fb37866502",
+      "title": "Nvidia : Jensen Huang sur le gril du Congrès américain",
+      "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-jensen-huang-sur-le-gril-du-congr%C3%A8s-am%C3%A9ricain",
       "publisher": "France 24 · économie",
-      "published_at": "2026-11-27T19:15:12+00:00",
+      "published_at": "2026-12-01T08:39:40+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4169,11 +4125,28 @@
       "feed_url": "https://www.france24.com/fr/economie/rss"
     },
     {
-      "id": "bddf59be6df02dfada",
-      "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-      "url": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html",
+      "id": "ced38aab47980a9fdb",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "44292fb92a1b46f2ec",
+      "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
       "publisher": "OilPrice",
-      "published_at": "2026-11-27T19:00:00+00:00",
+      "published_at": "2026-12-01T07:30:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4186,11 +4159,11 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "d824ca1dec23a634f5",
-      "title": "Gabon : environ 680 millions USD de dette convertis en obligations du Trésor",
-      "url": "https://www.financialafrik.com/2026/11/27/gabon-environ-680-millions-usd-de-dette-convertis-en-obligations-du-tresor/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T18:43:17+00:00",
+      "id": "76f24de56e0dbd775a",
+      "title": "Pourquoi les consommateurs chinois se détournent des grandes marques du luxe",
+      "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261201-luxe-europeen-chine-marques-luxe-chinoises-crise",
+      "publisher": "RFI · économie",
+      "published_at": "2026-12-01T06:58:48+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4198,16 +4171,16 @@
       "ticker_matching": "unmatched",
       "classification": "UNVERIFIED_ALERT",
       "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "scope": "INTL",
+      "feed_id": "rfi",
+      "feed_url": "https://www.rfi.fr/fr/economie/rss"
     },
     {
-      "id": "269c79c5ba8400f96a",
-      "title": "Financement des PME africaines : la BAD et la BERD font front commun à Abidjan lors de l’Africa SME Business Day",
-      "url": "https://www.financialafrik.com/2026/11/27/financement-des-pme-africaines-la-bad-et-la-berd-font-front-commun-a-abidjan-lors-de-lafrica-sme-business-day/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T18:29:18+00:00",
+      "id": "94947ba1b116136405",
+      "title": "Minerais critiques: les Américains à l'offensive en Afrique",
+      "url": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261201-minerais-critiques-les-am%C3%A9ricains-%C3%A0-l-offensive-en-afrique",
+      "publisher": "RFI · économie",
+      "published_at": "2026-12-01T06:15:21+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4215,16 +4188,33 @@
       "ticker_matching": "unmatched",
       "classification": "UNVERIFIED_ALERT",
       "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "scope": "INTL",
+      "feed_id": "rfi",
+      "feed_url": "https://www.rfi.fr/fr/economie/rss"
     },
     {
-      "id": "f9af58a3d09ad09ea9",
-      "title": "Réindustrialisation : le \"Made in France\" sous tension",
-      "url": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261127-r%C3%A9industrialisation-le-made-in-france-sous-tension",
+      "id": "d87f5650088e545162",
+      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-01T06:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "b18c2217b7bcb8d34b",
+      "title": "Scandale Nvidia : Jensen Huang s'explique devant le Congrès américain",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261201-scandale-nvidia-jensen-huang-s-explique-devant-le-congr%C3%A8s-am%C3%A9ricain",
       "publisher": "France 24 · économie",
-      "published_at": "2026-11-27T18:15:30+00:00",
+      "published_at": "2026-12-01T01:49:25+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4237,28 +4227,11 @@
       "feed_url": "https://www.france24.com/fr/economie/rss"
     },
     {
-      "id": "e8a9cb26ed326baf20",
-      "title": "Scanning Systems, roi des « PCJ », obtient la certification ISO 9001",
-      "url": "https://www.financialafrik.com/2026/11/27/scanning-systems-roi-des-pcj-obtient-la-certification-iso-9001/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T17:55:18+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "ccc57099583fc3f110",
-      "title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
+      "id": "9bd5f6eff982396f9c",
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
       "publisher": "OilPrice",
-      "published_at": "2026-11-27T17:30:00+00:00",
+      "published_at": "2026-12-01T01:00:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4271,11 +4244,11 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "b44b0dae2db16064db",
-      "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
-      "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
+      "id": "edeeaa014ae8c11ab3",
+      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+      "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
       "publisher": "OilPrice",
-      "published_at": "2026-11-27T17:04:00+00:00",
+      "published_at": "2026-12-01T00:00:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4286,80 +4259,12 @@
       "scope": "INTL",
       "feed_id": "oilprice",
       "feed_url": "https://oilprice.com/rss/main"
-    },
-    {
-      "id": "604672d699b49f1654",
-      "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-      "url": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-11-27T17:00:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
-    },
-    {
-      "id": "452b248347e3dc6ef6",
-      "title": "GROUPE EDK : 30 milliards FCFA mobilisés en quinze jours, Matha Securities et CGF BOURSE signent une réussite collective",
-      "url": "https://www.financialafrik.com/2026/11/27/groupe-edk-30-milliards-fcfa-mobilises-en-quinze-jours-matha-securities-et-cgf-bourse-signent-une-reussite-collective/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T16:41:04+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "e41b848783f197f9ed",
-      "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-11-27T16:30:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
-    },
-    {
-      "id": "c67f5e45d6f1497349",
-      "title": "Rwanda : face à une inflation de 19,5 %, la Banque centrale durcit sa politique monétaire",
-      "url": "https://www.financialafrik.com/2026/11/27/rwanda-face-a-une-inflation-de-195-la-banque-centrale-durcit-sa-politique-monetaire/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T16:12:32+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
     }
   ],
   "macro": {
     "schema_version": 1,
-    "cutoff": "2026-11-27T19:37:22.677293+00:00",
-    "checked_at": "2026-11-27T19:37:13.473993+00:00",
+    "cutoff": "2026-12-01T09:45:40.229975+00:00",
+    "checked_at": "2026-12-01T09:45:32.090276+00:00",
     "status": "ok",
     "groups": [
       {
@@ -4369,68 +4274,68 @@
             "ticker": "SP:SPX",
             "name": "S&P 500",
             "unit": "points",
-            "value": 7297.49,
-            "change_pct": 1.5970139695215508,
+            "value": 7344.73,
+            "change_pct": 0.647345868236884,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T18:38:39+00:00",
+            "observed_at": "2026-11-30T21:41:30+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "S&P 500",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/SP-SPX/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "DJ:DJI",
             "name": "Dow Jones",
             "unit": "points",
-            "value": 50774.94,
-            "change_pct": 1.179663610847918,
+            "value": 50823.73,
+            "change_pct": 0.09609070931447851,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T18:38:45+00:00",
+            "observed_at": "2026-11-30T21:43:07+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "Dow Jones Industrial Average",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/DJ-DJI/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "EURONEXT:PX1",
             "name": "CAC 40",
             "unit": "points",
-            "value": 8156.09,
-            "change_pct": 0.5839378251121674,
+            "value": 8190.88,
+            "change_pct": 0.5002386470857503,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T16:35:30+00:00",
+            "observed_at": "2026-12-01T09:28:00+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CAC 40 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/EURONEXT-PX1/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:NI225",
             "name": "Nikkei 225",
             "unit": "points",
-            "value": 58710.89,
-            "change_pct": 2.107777986863753,
+            "value": 60355.63,
+            "change_pct": 0.4746087640645064,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T06:30:01+00:00",
+            "observed_at": "2026-12-01T06:30:01+00:00",
             "currency": "JPY",
             "mode": "streaming",
             "description": "Japan 225 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-NI225/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4442,68 +4347,68 @@
             "ticker": "FX_IDC:USDMAD",
             "name": "USD/MAD",
             "unit": "MAD / USD",
-            "value": 10.0479,
-            "change_pct": 0.35756734351434816,
+            "value": 10.0463,
+            "change_pct": -0.3175138664258856,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:36:56+00:00",
+            "observed_at": "2026-12-01T09:45:24+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "U.S. DOLLAR / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-USDMAD/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "FX_IDC:EURMAD",
             "name": "EUR/MAD",
             "unit": "MAD / EUR",
-            "value": 10.978,
-            "change_pct": -0.018214936247729217,
+            "value": 10.958,
+            "change_pct": -0.05472455308281856,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:31:48+00:00",
+            "observed_at": "2026-12-01T09:44:02+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "EURO / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-EURMAD/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "CBOE:VIX",
             "name": "VIX",
             "unit": "points",
-            "value": 23.81,
-            "change_pct": -15.83598444680099,
+            "value": 21.18,
+            "change_pct": -3.551912568306016,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T18:15:00+00:00",
+            "observed_at": "2026-12-01T09:45:16+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CBOE Volatility Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/CBOE-VIX/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:DXY",
             "name": "Indice dollar",
             "unit": "points",
-            "value": 104.047,
-            "change_pct": 0.2601732561164767,
+            "value": 104.191,
+            "change_pct": -0.22217327600241263,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:36:22+00:00",
+            "observed_at": "2026-12-01T09:45:25+00:00",
             "currency": "USD",
             "mode": "streaming",
             "description": "U.S. Dollar Currency Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-DXY/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4515,68 +4420,68 @@
             "ticker": "COMEX:GC1!",
             "name": "Or · futures",
             "unit": "USD / once troy",
-            "value": 3669.7,
-            "change_pct": 3.786978901521569,
+            "value": 3683,
+            "change_pct": 0.46920181133722016,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:37:08+00:00",
+            "observed_at": "2026-12-01T09:45:20+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Gold Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-GC1!/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:BRN1!",
             "name": "Brent · futures",
             "unit": "USD / baril",
-            "value": 90.57,
-            "change_pct": -1.1999563652230922,
+            "value": 91.32,
+            "change_pct": 0.9730207872622684,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:37:05+00:00",
+            "observed_at": "2026-12-01T09:45:22+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Brent Crude Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-BRN1!/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "COMEX:HG1!",
             "name": "Cuivre · futures",
             "unit": "USD / livre",
-            "value": 5.6055,
-            "change_pct": 5.040757050501267,
+            "value": 5.607,
+            "change_pct": 1.1090073032188361,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T19:37:05+00:00",
+            "observed_at": "2026-12-01T09:45:19+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Copper Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-HG1!/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:ATW1!",
             "name": "Charbon API2 · futures",
             "unit": "USD / tonne",
-            "value": 136.4,
-            "change_pct": 1.7530772099962657,
+            "value": 137.85,
+            "change_pct": 1.0630498533724255,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-11-27T15:48:48+00:00",
+            "observed_at": "2026-12-01T01:26:14+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "API2 Rotterdam Coal Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-ATW1!/",
-            "collected_at": "2026-11-27T19:37:13.473993+00:00",
+            "collected_at": "2026-12-01T09:45:32.090276+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4593,7 +4498,7 @@
   "edition_links": [
     {
       "label": "Briefing du matin",
-      "date": "2026-10-23",
+      "date": "2026-12-01",
       "url": "briefing-matin.html"
     },
     {
@@ -4607,5 +4512,5 @@
       "url": "cloture.html"
     }
   ],
-  "text_url": "briefing.txt"
+  "text_url": "briefing-matin.txt"
 }
