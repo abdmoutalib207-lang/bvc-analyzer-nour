@@ -1,8 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T17:03:41.026153+00:00",
+  "updated_at": "2026-12-03T17:29:35.263659+00:00",
   "role": "veille uniquement, aucun score NLP",
   "articles": [
+    {
+      "id": "a9488f8f9fc1a83511",
+      "title": "Laprophan - CP relatif à l'obtention de l'autorisation  du conseil de la concurrence pour l'acquisition de Polymedic",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Laprophan_obtention_autorisation_acquisition_Polymedic.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-12-03T17:09:56+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
     {
       "id": "36c2b226fce2c1cbd9",
       "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
@@ -19,6 +34,23 @@
       "scope": "INTL",
       "feed_id": "oilprice",
       "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "c8e4504f5f67e11530",
+      "title": "SGTM - CP relatif à la mise en place d'une opération de titrisation de créances commerciales de 2,2 milliards de dhs",
+      "url": "https://www.ammc.ma/sites/default/files/CP_SGTM_operation_titrisation.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-12-03T16:59:36+00:00",
+      "tickers": [
+        "SGTM"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
     },
     {
       "id": "71c29208adbc349653",
@@ -2630,40 +2662,6 @@
       "scope": "UNKNOWN",
       "feed_id": "financialafrik",
       "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "1f2c18d65ea7b9020b",
-      "title": "Simandou 2040 : ces experts sénégalais qui accompagnent la nouvelle Guinée",
-      "url": "https://www.financialafrik.com/2026/11/27/simandou-2040-ces-experts-senegalais-qui-accompagnent-la-nouvelle-guinee/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-11-27T10:33:35+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "624c839642fa55480d",
-      "title": "China Has More Than Enough Energy to Weather the Winter",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Has-More-Than-Enough-Energy-to-Weather-the-Winter.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-11-27T10:20:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
     },
     {
       "id": "3389d79ee3913bd6ba",
