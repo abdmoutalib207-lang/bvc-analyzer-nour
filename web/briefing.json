@@ -14,36 +14,36 @@
     "scheduled_at_basis": "watchdog_requested_occurrence",
     "requested_scheduled_at": "2026-12-03T16:45:00+00:00",
     "edition_for": "2026-12-03",
-    "started_at": "2026-12-03T16:45:37+00:00",
-    "built_at": "2026-12-03T16:45:53.310259+00:00",
+    "started_at": "2026-12-03T17:03:36+00:00",
+    "built_at": "2026-12-03T17:03:49.475376+00:00",
     "utc_offset_minutes": 0,
-    "delay_minutes": 0.6,
-    "late": false,
-    "run_id": "47154276301",
-    "commit": "c99a9768265233588dfe56d2bb1af09412f76e7a",
-    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/47154276301",
+    "delay_minutes": 18.6,
+    "late": true,
+    "run_id": "47157863420",
+    "commit": "2729184bb2051c6819afdcabbb9f39d283404c78",
+    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/47157863420",
     "collection": {
-      "result": "updated",
-      "label": "Nouvelle séance intégrée",
-      "checked_at": "2026-12-03T16:45:38.792841+00:00",
+      "result": "unchanged",
+      "label": "Aucune nouveauté",
+      "checked_at": "2026-12-03T17:03:36.988527+00:00",
       "last_session": "2026-12-03",
-      "message": "62 bougies validées ; 0 conflit(s) conservés",
+      "message": "Aucune nouvelle séance vérifiée",
       "conflicts": [],
       "fully_validated": true
     },
     "provenance": {
       "source_snapshot_commit": "dd8e89f29f6e6777f783db634a12fcccb3d5088a",
-      "generator_commit": "c99a9768265233588dfe56d2bb1af09412f76e7a",
+      "generator_commit": "2729184bb2051c6819afdcabbb9f39d283404c78",
       "publication_commit": null,
       "publication_manifest": "publication.json",
       "publication_commit_status": "resolved_in_artifact_manifest_after_data_commit",
-      "market_snapshot_sha256": "963b0d35d89bfcafd0404492e857f97d722f9a3a64778324b66bac49ba8e419b",
+      "market_snapshot_sha256": "4b75d748df1326b2f6a8f9918c47d74ac2945503687c1d3d1b655301460e8757",
       "notice": "Le commit de publication est enregistré après sauvegarde des exports. Une construction locale ne prouve pas un déploiement."
     },
     "market_integrity": {
       "status": "partial",
       "session": "2026-12-03",
-      "observed_at": "2026-12-03T16:45:45.179129+00:00",
+      "observed_at": "2026-12-03T17:03:43.481377+00:00",
       "cross_source_verified": false
     }
   },
@@ -57,17 +57,17 @@
     "rejected": [],
     "timestamp_kind": "collector_observation_not_exchange_timestamp",
     "status": "stale",
-    "age_minutes": 3300.4,
+    "age_minutes": 3318.4,
     "notice": "Point de séance archivé ou trop ancien ; aucun cours intrajournalier frais présenté."
   },
   "edition_status": "published",
-  "edition_notice": null,
-  "snapshot_updated": "2026-12-03T16:45:38.792841+00:00",
+  "edition_notice": "Édition exécutée en retard de 18.6 minutes ; données observées au démarrage réel, pas reconstitution de l’heure programmée. ",
+  "snapshot_updated": "2026-12-03T17:03:36.988527+00:00",
   "market_status": "closed",
   "coverage": {
     "titles": 81,
-    "quoted_session": 56,
-    "observable": 55
+    "quoted_session": 62,
+    "observable": 60
   },
   "index": {
     "value": 16648.9628,
@@ -1218,6 +1218,23 @@
         "turnover_mad": 6189573.0
       },
       "publications": [
+        {
+          "id": "71c29208adbc349653",
+          "title": "TGCC - CP relatif à la signature d'un accord avec INMAR Group",
+          "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_signature_accord_INMAR_Group.pdf",
+          "publisher": "AMMC",
+          "published_at": "2026-12-03T16:50:35+00:00",
+          "tickers": [
+            "TGCC"
+          ],
+          "tier": "S1",
+          "status": "index officiel, document non analysé",
+          "usable_for_score": false,
+          "ticker_matching": "issuer_name_or_official_filename",
+          "classification": "DOCUMENT_LISTED",
+          "category": "bvc",
+          "scope": "MAROC"
+        },
         {
           "id": "38364dce0afa48691c",
           "title": "TGCC - CP relatif aux indicateurs du 3ème trimestre 2026",
@@ -3404,6 +3421,23 @@
   ],
   "news": [
     {
+      "id": "71c29208adbc349653",
+      "title": "TGCC - CP relatif à la signature d'un accord avec INMAR Group",
+      "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_signature_accord_INMAR_Group.pdf",
+      "publisher": "AMMC",
+      "published_at": "2026-12-03T16:50:35+00:00",
+      "tickers": [
+        "TGCC"
+      ],
+      "tier": "S1",
+      "status": "index officiel, document non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "DOCUMENT_LISTED",
+      "category": "bvc",
+      "scope": "MAROC"
+    },
+    {
       "id": "622b7eb93cdc9cd6ff",
       "title": "Immorente Invest - CP relatif au paiement du 4e rendement trimestriel de l'année 2026",
       "url": "https://www.ammc.ma/sites/default/files/CP_Immorente_paiement_4e_rendement_trimestriel_2026.pdf",
@@ -3783,23 +3817,6 @@
       "scope": "MAROC",
       "feed_id": "hcp",
       "feed_url": "https://www.hcp.ma/xml/syndication.rss"
-    },
-    {
-      "id": "0a329cc66f06df27cf",
-      "title": "Egypt Taps Baker Hughes to Lift Output at 100 Aging Wells",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypt-Taps-Baker-Hughes-to-Lift-Output-at-100-Aging-Wells.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-12-03T16:30:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
     }
   ],
   "news_role": "veille uniquement",
@@ -3959,8 +3976,8 @@
         "change_pct": 5.04
       },
       {
-        "symbol": "LHM",
-        "change_pct": 2.05
+        "symbol": "CIH",
+        "change_pct": 3.36
       }
     ],
     "laggards": [
@@ -3985,11 +4002,15 @@
         "change_pct": -3.67
       }
     ],
-    "ranking_coverage": 53,
+    "ranking_coverage": 59,
     "flows": [
       {
         "symbol": "MNG",
         "amount": 64076534.0
+      },
+      {
+        "symbol": "LPH",
+        "amount": 23897647.95
       },
       {
         "symbol": "ATW",
@@ -4002,10 +4023,6 @@
       {
         "symbol": "CMT",
         "amount": 10025247.0
-      },
-      {
-        "symbol": "SNA",
-        "amount": 8335962.0
       }
     ],
     "scenarios": [
@@ -4039,9 +4056,26 @@
     ],
     "source_url": "https://www.cdgcapitalbourse.ma/Bourse/market",
     "source": "CDG Capital Bourse",
-    "observed_at": "2026-12-03T16:45:42.864909+00:00"
+    "observed_at": "2026-12-03T17:03:41.097695+00:00"
   },
   "context_news": [
+    {
+      "id": "36c2b226fce2c1cbd9",
+      "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+      "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-03T17:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
     {
       "id": "0a329cc66f06df27cf",
       "title": "Egypt Taps Baker Hughes to Lift Output at 100 Aging Wells",
@@ -4228,30 +4262,13 @@
       "scope": "UNKNOWN",
       "feed_id": "financialafrik",
       "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "48667706d2d7cd8283",
-      "title": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-12-03T13:30:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
     }
   ],
   "macro": {
     "schema_version": 1,
-    "cutoff": "2026-12-03T16:45:53.310259+00:00",
-    "checked_at": "2026-12-03T16:45:43.919465+00:00",
-    "status": "ok",
+    "cutoff": "2026-12-03T17:03:49.475376+00:00",
+    "checked_at": "2026-12-03T17:03:42.177363+00:00",
+    "status": "partial",
     "groups": [
       {
         "title": "Indices actions",
@@ -4260,34 +4277,34 @@
             "ticker": "SP:SPX",
             "name": "S&P 500",
             "unit": "points",
-            "value": 7399.75,
-            "change_pct": -0.020401931563007084,
+            "value": 7406.29,
+            "change_pct": 0.0679614011668249,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:29:39+00:00",
+            "observed_at": "2026-12-03T17:03:39+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "S&P 500",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/SP-SPX/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "DJ:DJI",
             "name": "Dow Jones",
             "unit": "points",
-            "value": 51072.98,
-            "change_pct": -0.35963643826871267,
+            "value": 51083.45,
+            "change_pct": -0.339210087456782,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:29:32+00:00",
+            "observed_at": "2026-12-03T17:03:39+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "Dow Jones Industrial Average",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/DJ-DJI/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
@@ -4296,8 +4313,8 @@
             "unit": "points",
             "value": 8376.18,
             "change_pct": 0.20444809183774965,
-            "state": "observed",
-            "notice": "Dernière observation source",
+            "state": "cached",
+            "notice": "Archive conservée après collecte incomplète",
             "observed_at": "2026-12-03T16:35:30+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
@@ -4305,7 +4322,7 @@
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/EURONEXT-PX1/",
             "collected_at": "2026-12-03T16:45:43.919465+00:00",
-            "collection_state": "collected"
+            "collection_state": "cached"
           },
           {
             "ticker": "TVC:NI225",
@@ -4321,7 +4338,7 @@
             "description": "Japan 225 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-NI225/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4333,68 +4350,68 @@
             "ticker": "FX_IDC:USDMAD",
             "name": "USD/MAD",
             "unit": "MAD / USD",
-            "value": 10.1638,
-            "change_pct": 0.5152447165165043,
+            "value": 10.1623,
+            "change_pct": 0.5004104156571033,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:45:33+00:00",
+            "observed_at": "2026-12-03T17:03:39+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "U.S. DOLLAR / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-USDMAD/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "FX_IDC:EURMAD",
             "name": "EUR/MAD",
             "unit": "MAD / EUR",
-            "value": 10.992,
-            "change_pct": 0.33774532177088823,
+            "value": 10.995,
+            "change_pct": 0.3651300775901337,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:41:33+00:00",
+            "observed_at": "2026-12-03T16:56:33+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "EURO / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-EURMAD/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "CBOE:VIX",
             "name": "VIX",
             "unit": "points",
-            "value": 18.74,
-            "change_pct": 1.9586507072905304,
+            "value": 18.59,
+            "change_pct": 1.1425462459194824,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:29:31+00:00",
+            "observed_at": "2026-12-03T17:03:31+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CBOE Volatility Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/CBOE-VIX/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:DXY",
             "name": "Indice dollar",
             "unit": "points",
-            "value": 105.071,
-            "change_pct": 0.21842391408023426,
+            "value": 105.035,
+            "change_pct": 0.1840865302073576,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:29:31+00:00",
+            "observed_at": "2026-12-03T17:03:39+00:00",
             "currency": "USD",
             "mode": "streaming",
             "description": "U.S. Dollar Currency Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-DXY/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4406,34 +4423,34 @@
             "ticker": "COMEX:GC1!",
             "name": "Or · futures",
             "unit": "USD / once troy",
-            "value": 3771.1,
-            "change_pct": 2.4894686778094823,
+            "value": 3766.8,
+            "change_pct": 2.3726049735018395,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:45:33+00:00",
+            "observed_at": "2026-12-03T17:03:38+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Gold Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-GC1!/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:BRN1!",
             "name": "Brent · futures",
             "unit": "USD / baril",
-            "value": 93.87,
-            "change_pct": -1.5315220811916437,
+            "value": 94.33,
+            "change_pct": -1.0489877268435959,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:45:31+00:00",
+            "observed_at": "2026-12-03T17:03:38+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Brent Crude Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-BRN1!/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
@@ -4444,13 +4461,13 @@
             "change_pct": 0.07935808129794851,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-03T16:45:24+00:00",
+            "observed_at": "2026-12-03T17:03:34+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Copper Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-HG1!/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           },
           {
@@ -4467,13 +4484,15 @@
             "description": "API2 Rotterdam Coal Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-ATW1!/",
-            "collected_at": "2026-12-03T16:45:43.919465+00:00",
+            "collected_at": "2026-12-03T17:03:42.177363+00:00",
             "collection_state": "collected"
           }
         ]
       }
     ],
-    "errors": {},
+    "errors": {
+      "EURONEXT:PX1": "Régression ou contradiction au même horodatage ; archive conservée"
+    },
     "role": "Contexte seulement ; NLP 0 %, aucun impact sur les scores"
   },
   "fundamental_coverage": {
