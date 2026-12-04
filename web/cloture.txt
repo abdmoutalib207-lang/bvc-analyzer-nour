@@ -13,7 +13,7 @@ Le relevé de marché totalise 239,95 MDH. Aucune comparaison avec le volume de 
 
 Les 20 clôtures précédentes dessinent un intervalle de référence 16 390,89–17 606,97 points. Ce sont des bornes observées, pas des objectifs de cours.
 
-Sources du marché · relevé 2026-12-04T19:00:45.582217+00:00.
+Sources du marché · relevé 2026-12-04T19:28:14.174693+00:00.
 
 Largeur, secteurs et valeurs motrices
 
@@ -437,7 +437,7 @@ AMMC · 2026-11-30 · Document officiel repéré
 
 Macroéconomie et international
 
-Collecte tentée : 2026-12-04T19:00:46.951371+00:00 · état partial. Horodatages en UTC.
+Collecte tentée : 2026-12-04T19:28:15.142912+00:00 · état partial. Horodatages en UTC.
 
 Détails de collecte macro
 
@@ -447,15 +447,15 @@ Indices actions
 
 S&P 500
 
-7 303,32points · -1,39 %
+7 305,53points · -1,36 %
 
-Dernière observation source2026-12-04T19:00:45+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/SP-SPX/] Source ↗
+Dernière observation source2026-12-04T19:28:05+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/SP-SPX/] Source ↗
 
 Dow Jones
 
-50 896,59points · -0,51 %
+50 905,23points · -0,49 %
 
-Dernière observation source2026-12-04T19:00:45+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/DJ-DJI/] Source ↗
+Dernière observation source2026-12-04T19:28:05+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/DJ-DJI/] Source ↗
 
 CAC 40
 
@@ -473,47 +473,47 @@ Risque et devises
 
 USD/MAD
 
-10,1693MAD / USD · 0,00 %
+10,1755MAD / USD · 0,07 %
 
-Dernière observation source2026-12-04T19:00:35+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/FX_IDC-USDMAD/] Source ↗
+Dernière observation source2026-12-04T19:28:04+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/FX_IDC-USDMAD/] Source ↗
 
 EUR/MAD
 
-11,0060MAD / EUR · 0,11 %
+11,0120MAD / EUR · 0,16 %
 
-Dernière observation source2026-12-04T18:56:32+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/FX_IDC-EURMAD/] Source ↗
+Dernière observation source2026-12-04T19:26:33+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/FX_IDC-EURMAD/] Source ↗
 
 VIX
 
-21,05points · 14,03 %
+20,45points · 10,78 %
 
-Dernière observation source2026-12-04T19:00:16+00:00Différé source : 15 min ·  [https://www.tradingview.com/symbols/CBOE-VIX/] Source ↗
+Dernière observation source2026-12-04T19:28:01+00:00Différé source : 15 min ·  [https://www.tradingview.com/symbols/CBOE-VIX/] Source ↗
 
 Indice dollar
 
-104,89points · -0,15 %
+104,91points · -0,13 %
 
-Dernière observation source2026-12-04T19:00:38+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/TVC-DXY/] Source ↗
+Dernière observation source2026-12-04T19:28:05+00:00Flux source « streaming » ; affichage par instantanés ·  [https://www.tradingview.com/symbols/TVC-DXY/] Source ↗
 
 Matières premières
 
 Or · futures
 
-3 789,70USD / once troy · 0,50 %
+3 809,20USD / once troy · 1,02 %
 
-Dernière observation source2026-12-04T19:00:43+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/COMEX-GC1!/] Source ↗
+Dernière observation source2026-12-04T19:28:04+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/COMEX-GC1!/] Source ↗
 
 Brent · futures
 
-91,66USD / baril · -1,38 %
+91,76USD / baril · -1,27 %
 
-Dernière observation source2026-12-04T19:00:43+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/ICEEUR-BRN1!/] Source ↗
+Dernière observation source2026-12-04T19:28:05+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/ICEEUR-BRN1!/] Source ↗
 
 Cuivre · futures
 
-5,67USD / livre · -0,50 %
+5,67USD / livre · -0,48 %
 
-Dernière observation source2026-12-04T19:00:44+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/COMEX-HG1!/] Source ↗
+Dernière observation source2026-12-04T19:28:00+00:00Différé source : 10 min ·  [https://www.tradingview.com/symbols/COMEX-HG1!/] Source ↗
 
 Charbon API2 · futures
 
@@ -524,6 +524,10 @@ Archive conservée après collecte incomplète2026-12-04T14:07:07+00:00Différé
 Source : TradingView, scanner public. Instantanés à chaque collecte Nour, pas de diffusion en direct. La variation est celle fournie par la source, pas un rendement depuis la collecte Nour. Les marchés ont des horaires différents : ces observations ne sont pas simultanées. Or, Brent, cuivre et charbon : contrats futures continus, pas prix spot. USD/MAD et EUR/MAD : cotations indicatives, pas cours officiel de Bank Al-Maghrib. Aucune imputation des cours absents ; aucune influence sur les scores ni prédiction du MASI.
 
 Horodatages indépendants de la clôture BVC : les cotations peuvent être postérieures à celle-ci, mais aucune observation du lendemain n’est admise. Aucun lien causal avec la séance n’est établi.
+
+ [https://www.rfi.fr/fr/podcasts/%C3%A9co-d-ici-%C3%A9co-d-ailleurs/20261204-des-mines-de-cuivre-au-c%C3%A2ble-%C3%A9lectrique-plong%C3%A9e-au-c%C5%93ur-de-la-r%C3%A9volution-industrielle-congolaise] Des mines de cuivre au câble électrique : plongée au cœur de la révolution industrielle congolaise ↗
+
+RFI · économie · 2026-12-04T19:04:06+00:00 · International · Économie · alerte non vérifiée. Contenu non analysé ; aucune conséquence boursière déduite.
 
  [https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html] U.S. Oil, Gas Rig Count Still Stuck in the Mud ↗
 
@@ -552,10 +556,6 @@ OilPrice · 2026-12-04T16:44:00+00:00 · International · Matières premières �
  [https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html] Renewables Hit Record 65.4% Share of Germany’s Power Generation ↗
 
 OilPrice · 2026-12-04T16:30:00+00:00 · International · Matières premières · alerte non vérifiée. Contenu non analysé ; aucune conséquence boursière déduite.
-
- [https://www.financialafrik.com/2026/12/04/congo-le-cours-du-dollar-alourdit-la-dette-publique-de-pres-de-52-milliards-fcfa/] Congo : le cours du dollar alourdit la dette publique de près de 52 milliards FCFA ↗
-
-Financial Afrik · 2026-12-04T16:21:33+00:00 · Périmètre non établi · Économie · alerte non vérifiée. Contenu non analysé ; aucune conséquence boursière déduite.
 
 Marchés mondiaux et radar internationalCanaux à surveiller : taux et coût de financement ; énergie et transport ; change pour les importateurs ; prix des métaux pour les minières. Ce sont des facteurs de sensibilité, pas des événements supposés survenus aujourd’hui.
 
