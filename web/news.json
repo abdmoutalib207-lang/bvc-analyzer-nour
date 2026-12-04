@@ -1,8 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T18:25:37.687233+00:00",
+  "updated_at": "2026-12-04T19:00:45.493647+00:00",
   "role": "veille uniquement, aucun score NLP",
   "articles": [
+    {
+      "id": "2ebd330e2cf92204e4",
+      "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-04T18:32:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
     {
       "id": "9affb1d25fcf03f188",
       "title": "Mozambique : après la Chine, Maputo négocie un réaménagement de sa dette avec le Club de Paris",
@@ -189,6 +206,23 @@
       "scope": "UNKNOWN",
       "feed_id": "financialafrik",
       "feed_url": "https://www.financialafrik.com/feed/"
+    },
+    {
+      "id": "c9ddd613a907d09263",
+      "title": "Etats-Unis : l’emploi subit un repli inattendu et place la Fed face à un dilemme - l'Opinion",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUNFejBaakp0WVFYQXNXVVMyTE9PanZrMS1pX0FsYkQyOXBlOXNWMzJqWXNaanM1bWIyVWo2b3AxaFdfQVdVcGNPRElqYmF2LWx1Q2RqZXVVZmhxQ3luVHdiSDU5UGdqOEluZDNqUG15U0QweUlJZDV3b1lDeDUtcmx2R3YtaUhTVGxXWkxtVDhYQ3JEeTNWZGVHQXFmTlNvOTNaRzdUeTNSeHhaRnpV?oc=5",
+      "publisher": "Fed · presse francophone",
+      "published_at": "2026-12-04T15:31:42+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "fed_presse",
+      "feed_url": "https://news.google.com/rss/search?q=R%C3%A9serve%20f%C3%A9d%C3%A9rale%20taux%20directeur%20Fed%20march%C3%A9s&hl=fr&gl=MA&ceid=MA:fr"
     },
     {
       "id": "047d487634c7d009e8",
@@ -2470,40 +2504,6 @@
       "scope": "UNKNOWN",
       "feed_id": "financialafrik",
       "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "d01f17fa11840fc73d",
-      "title": "L'inflation à l'examen en zone euro, Jensen Huang face aux questions du Congrès - Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUzk5ajdIVV9EZ1NtTFZ0MVllazFDVFFHc3M1TlF1LTkxLXZjME1lSkNsdHlPdFBaSEEtQWVNNFB1dmZuT21YZ3pJUm9ERmotazM2V0lkZy1JZEF3bkQtVWJGU2swOEJheFhVZURFNkZTeURSX3hxRkhOdVRIRDRMSnFWTHYydmVTR04xaXFqNkcycS1ZUE4zWTR5dzhiY09INzh1R3NrVHc0QXV3QnUwYWZtQ0RZMjVDYTh1QlRuejk5ZG16U3RuYzVpb0E0Sk02UFV0QkwxNU1WSlNacFphWA?oc=5",
-      "publisher": "BCE · presse francophone",
-      "published_at": "2026-11-30T14:55:24+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb_presse",
-      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
-    },
-    {
-      "id": "888c997f6f5aa11132",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-11-30T14:30:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
       "id": "1f0ddfc8e05342b5e6",
