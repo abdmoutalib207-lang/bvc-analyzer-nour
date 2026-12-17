@@ -1,122 +1,53 @@
 {
   "schema_version": 2,
   "editorial_version": "nour-briefing-v2",
-  "generated_for": "2026-12-04",
-  "market_session": "2026-12-04",
+  "generated_for": "2026-12-17",
+  "market_session": "2026-12-17",
   "runtime": {
     "timezone": "Africa/Casablanca",
     "event": "workflow_dispatch",
     "slot": "refresh",
-    "label": "Filet de sécurité de fin de journée",
-    "target_time": "19:00",
+    "label": "Actualisation horaire",
+    "target_time": "16:45",
     "schedule": null,
-    "scheduled_at": "2026-12-04T19:00:00+00:00",
+    "scheduled_at": "2026-12-17T16:45:00+00:00",
     "scheduled_at_basis": "watchdog_requested_occurrence",
-    "requested_scheduled_at": "2026-12-04T19:00:00+00:00",
-    "edition_for": "2026-12-04",
-    "started_at": "2026-12-04T19:38:13+00:00",
-    "built_at": "2026-12-04T19:38:30.583519+00:00",
+    "requested_scheduled_at": "2026-12-17T16:45:00+00:00",
+    "edition_for": "2026-12-17",
+    "started_at": "2026-12-17T16:45:38+00:00",
+    "built_at": "2026-12-17T16:45:52.884006+00:00",
     "utc_offset_minutes": 0,
-    "delay_minutes": 38.2,
-    "late": true,
-    "run_id": "47410265029",
-    "commit": "97a235192c705b9e13e749c90467346ba3e64f12",
-    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/47410265029",
+    "delay_minutes": 0.6,
+    "late": false,
+    "run_id": "50104861510",
+    "commit": "2d7ccf164673794bf62154456dc6a94ba4f14b6b",
+    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/50104861510",
     "collection": {
-      "result": "conflict",
-      "label": "Nouvelle observation refusée pour conflit",
-      "checked_at": "2026-12-04T19:38:13.619410+00:00",
-      "last_session": "2026-12-04",
-      "message": "4 bougie(s) divergente(s) non remplacée(s)",
-      "conflicts": [
-        {
-          "symbol": "SMI",
-          "session": "2026-12-04",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 907
-          },
-          "observed": {
-            "v": 897
-          },
-          "observed_at": "2026-12-04T19:38:13.619410+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "STK",
-          "session": "2026-12-04",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 1820
-          },
-          "observed": {
-            "v": 1810
-          },
-          "observed_at": "2026-12-04T19:38:13.619410+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "T2S",
-          "session": "2026-12-04",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 7070
-          },
-          "observed": {
-            "v": 7055
-          },
-          "observed_at": "2026-12-04T19:38:13.619410+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "VCNE",
-          "session": "2026-12-04",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 1424
-          },
-          "observed": {
-            "v": 1419
-          },
-          "observed_at": "2026-12-04T19:38:13.619410+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        }
-      ],
-      "fully_validated": false
+      "result": "updated",
+      "label": "Nouvelle séance intégrée",
+      "checked_at": "2026-12-17T16:45:38.542909+00:00",
+      "last_session": "2026-12-17",
+      "message": "67 bougies validées ; 0 conflit(s) conservés",
+      "conflicts": [],
+      "fully_validated": true
     },
     "provenance": {
       "source_snapshot_commit": "dd8e89f29f6e6777f783db634a12fcccb3d5088a",
-      "generator_commit": "97a235192c705b9e13e749c90467346ba3e64f12",
+      "generator_commit": "2d7ccf164673794bf62154456dc6a94ba4f14b6b",
       "publication_commit": null,
       "publication_manifest": "publication.json",
       "publication_commit_status": "resolved_in_artifact_manifest_after_data_commit",
-      "market_snapshot_sha256": "52525427ff4e31580561ff6935927327f10471679ca276ee6688a828f90ff677",
+      "market_snapshot_sha256": "ba1643b1e34efce8be8d91a8f136e9868ddabcd2f6aac22c36a0ab190089f665",
       "notice": "Le commit de publication est enregistré après sauvegarde des exports. Une construction locale ne prouve pas un déploiement."
     },
     "market_integrity": {
       "status": "partial",
-      "session": "2026-12-04",
-      "observed_at": "2026-12-04T19:38:20.336723+00:00",
+      "session": "2026-12-17",
+      "observed_at": "2026-12-17T16:45:44.230125+00:00",
       "cross_source_verified": false
     }
   },
-  "title": "Filet de sécurité de fin de journée",
+  "title": "Actualisation horaire",
   "intraday": {
     "schema_version": 1,
     "session": "2026-12-01",
@@ -126,55 +57,55 @@
     "rejected": [],
     "timestamp_kind": "collector_observation_not_exchange_timestamp",
     "status": "stale",
-    "age_minutes": 4913.0,
+    "age_minutes": 23460.4,
     "notice": "Point de séance archivé ou trop ancien ; aucun cours intrajournalier frais présenté."
   },
   "edition_status": "published",
-  "edition_notice": "Édition exécutée en retard de 38.2 minutes ; données observées au démarrage réel, pas reconstitution de l’heure programmée. ",
-  "snapshot_updated": "2026-12-04T19:38:13.619410+00:00",
+  "edition_notice": null,
+  "snapshot_updated": "2026-12-17T16:45:38.542909+00:00",
   "market_status": "closed",
   "coverage": {
     "titles": 81,
-    "quoted_session": 61,
-    "observable": 59
+    "quoted_session": 63,
+    "observable": 61
   },
   "index": {
-    "value": 16735.8768,
-    "asof": "2026-12-04",
-    "veille": 16648.9628,
-    "change_pct": 0.52,
-    "variation_points": 86.91,
-    "ytd_pct": -11.2
+    "value": 16166.2629,
+    "asof": "2026-12-17",
+    "veille": 16119.5904,
+    "change_pct": 0.29,
+    "variation_points": 46.67,
+    "ytd_pct": -14.22
   },
-  "market_summary": "Le MASI clôture à 16 735,88 points (0,52 %), soit 86,91 points par rapport à la clôture précédente. Fourchette de séance : 16 567,20 à 16 739,74 points. 21 valeurs en baisse, 40 en hausse et 6 inchangées parmi les 67 valeurs échangées recensées. Volume échangé : 239,90 MDH.",
+  "market_summary": "Le MASI clôture à 16 166,26 points (0,29 %), soit 46,67 points par rapport à la clôture précédente. Fourchette de séance : 16 107,48 à 16 200,23 points. 26 valeurs en baisse, 30 en hausse et 14 inchangées parmi les 70 valeurs échangées recensées. Volume échangé : 240,64 MDH.",
   "index_notice": null,
   "focus": [
     {
       "symbol": "ADI",
       "name": "Alliances",
-      "price": 330.25,
-      "asof": "2026-12-04",
+      "price": 325.0,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
-      "score": 29.5,
+      "score": 32.5,
       "score_state": "CALCULABLE",
-      "support": 330.0,
+      "support": 320.0,
       "resistance": 394.0,
-      "rsi": 34.93,
-      "activity": 17.4,
+      "rsi": 32.88,
+      "activity": 0.49,
       "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": -0.83,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": -1.35,
+        "change_pct": -1.59,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -1.88,
         "paragraphs": [
-          "Le titre sous-performe le MASI de 1,35 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Le titre sous-performe le MASI de 1,88 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
           "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
-          "Le cours reste entre le plancher 330,00 et la borne haute 394,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 34,93 : momentum inférieur au seuil neutre de 50.",
-          "Quantité échangée : 17,40 fois la médiane des 20 séances précédentes. L’activité s’intensifie ; le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
-          "Liquidité robuste estimée hors cinq plus fortes séances : 1,90 MDH, contre 2,53 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
+          "Le cours reste entre le plancher 320,00 et la borne haute 394,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
+          "RSI 14 à 32,88 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 0,49 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 1,73 MDH, contre 2,53 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -338,8 +269,8 @@
           },
           "eps_mad": 18.46,
           "book_value_per_share_mad": 180.86,
-          "pe": 17.89,
-          "pb": 1.83,
+          "pe": 17.6,
+          "pb": 1.8,
           "revenue_growth_pct": 2.88,
           "roe_pct": 10.21,
           "dividend_yield_pct": null,
@@ -488,7 +419,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "ADI",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -534,7 +465,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -555,61 +486,43 @@
           "active_sessions": 20,
           "median_shares": 7297.5,
           "median_turnover_mad_estimated": 2526057.0,
-          "median_turnover_ex_top5_mad_estimated": 1904006.65,
+          "median_turnover_ex_top5_mad_estimated": 1729700.0,
           "capacity_shares_per_session_at_10pct": 729.75,
           "exit_days_at_10pct": 2,
           "scenario_shares": 1000,
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 36055238.3
+        "turnover_mad": 1159009.2
       },
-      "publications": [
-        {
-          "id": "c7f6dc2a0f7acab200",
-          "title": "Alliances Darna - CP relatif aux indicateurs du 3ème trimestre 2026",
-          "url": "https://www.ammc.ma/sites/default/files/CP_Al_Darna_T3_26.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-11-30T17:53:50+00:00",
-          "tickers": [
-            "ADI"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "RDS",
       "name": "Résidences Dar Saada",
-      "price": 164.95,
-      "asof": "2026-12-04",
+      "price": 160.0,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
       "score": 22.5,
       "score_state": "CALCULABLE",
       "support": 160.0,
       "resistance": 181.0,
-      "rsi": 44.54,
-      "activity": 0.47,
+      "rsi": 38.81,
+      "activity": 0.69,
       "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": -0.39,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": -0.91,
+        "change_pct": -3.0,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -3.29,
         "paragraphs": [
-          "Le titre sous-performe le MASI de 0,91 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Le titre sous-performe le MASI de 3,29 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
           "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
           "Le cours reste entre le plancher 160,00 et la borne haute 181,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 44,54 : momentum inférieur au seuil neutre de 50.",
-          "Quantité échangée : 0,47 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
-          "Liquidité robuste estimée hors cinq plus fortes séances : 1,21 MDH, contre 1,31 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
+          "RSI 14 à 38,81 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 0,69 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 1,07 MDH, contre 1,23 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -745,8 +658,8 @@
           },
           "eps_mad": 0.17,
           "book_value_per_share_mad": 142.68,
-          "pe": 961.98,
-          "pb": 1.16,
+          "pe": 933.11,
+          "pb": 1.12,
           "revenue_growth_pct": 100.49,
           "roe_pct": 0.12,
           "dividend_yield_pct": null,
@@ -875,7 +788,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "RDS",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -894,7 +807,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -913,46 +826,45 @@
         "liquidity": {
           "window_sessions": 20,
           "active_sessions": 20,
-          "median_shares": 7683.0,
-          "median_turnover_mad_estimated": 1308017.85,
-          "median_turnover_ex_top5_mad_estimated": 1214925.0,
-          "capacity_shares_per_session_at_10pct": 768.3,
+          "median_shares": 7184.0,
+          "median_turnover_mad_estimated": 1228064.85,
+          "median_turnover_ex_top5_mad_estimated": 1073907.9,
+          "capacity_shares_per_session_at_10pct": 718.4,
           "exit_days_at_10pct": 2,
           "scenario_shares": 1000,
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 670344.95
+        "turnover_mad": 847618.8
       },
       "publications": []
     },
     {
       "symbol": "TGCC",
       "name": "TGCC SA",
-      "price": 617.0,
-      "asof": "2026-12-04",
+      "price": 575.0,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
-      "score": 85.0,
+      "score": 52.5,
       "score_state": "CALCULABLE",
       "support": 555.1,
       "resistance": 674.0,
-      "rsi": 47.25,
-      "activity": 1.96,
+      "rsi": 36.82,
+      "activity": 0.48,
       "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": 2.32,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": 1.8,
+        "change_pct": -6.81,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -7.1,
         "paragraphs": [
-          "Le titre surperforme le MASI de 1,80 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
-          "Clôture sous la moyenne à 50 séances : la structure reste fragile sur ces horizons.",
-          "Clôture au-dessus de la moyenne à 20 séances : la tenue doit être confirmée lors des prochaines cotations.",
+          "Le titre sous-performe le MASI de 7,10 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
           "Le cours reste entre le plancher 555,10 et la borne haute 674,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 47,25 : momentum inférieur au seuil neutre de 50.",
-          "Quantité échangée : 1,96 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
-          "Liquidité robuste estimée hors cinq plus fortes séances : 5,54 MDH, contre 8,11 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
+          "RSI 14 à 36,82 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 0,48 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 4,44 MDH, contre 7,05 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -1102,8 +1014,8 @@
           },
           "eps_mad": 27.46,
           "book_value_per_share_mad": 131.05,
-          "pe": 22.47,
-          "pb": 4.71,
+          "pe": 20.94,
+          "pb": 4.39,
           "revenue_growth_pct": 57.06,
           "roe_pct": 20.95,
           "dividend_yield_pct": null,
@@ -1227,7 +1139,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "TGCC",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -1257,7 +1169,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -1276,80 +1188,45 @@
         "liquidity": {
           "window_sessions": 20,
           "active_sessions": 20,
-          "median_shares": 13696.0,
-          "median_turnover_mad_estimated": 8106831.7,
-          "median_turnover_ex_top5_mad_estimated": 5539740.0,
-          "capacity_shares_per_session_at_10pct": 1369.6,
+          "median_shares": 11768.0,
+          "median_turnover_mad_estimated": 7050978.7,
+          "median_turnover_ex_top5_mad_estimated": 4440150.0,
+          "capacity_shares_per_session_at_10pct": 1176.8,
           "exit_days_at_10pct": 1,
           "scenario_shares": 1000,
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 16314194.8
+        "turnover_mad": 3795069.5
       },
-      "publications": [
-        {
-          "id": "71c29208adbc349653",
-          "title": "TGCC - CP relatif à la signature d'un accord avec INMAR Group",
-          "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_signature_accord_INMAR_Group.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-12-03T16:50:35+00:00",
-          "tickers": [
-            "TGCC"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        },
-        {
-          "id": "38364dce0afa48691c",
-          "title": "TGCC - CP relatif aux indicateurs du 3ème trimestre 2026",
-          "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_T3_25_0.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-11-30T20:57:09+00:00",
-          "tickers": [
-            "TGCC"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "SGTM",
       "name": "SGTM SA",
-      "price": 580.0,
-      "asof": "2026-12-04",
+      "price": 539.0,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
-      "score": 60.0,
+      "score": 57.5,
       "score_state": "CALCULABLE",
       "support": 517.0,
       "resistance": 642.0,
-      "rsi": 46.17,
-      "activity": 0.45,
+      "rsi": 34.22,
+      "activity": 1.43,
       "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": -1.36,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": -1.88,
+        "change_pct": -7.07,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -7.36,
         "paragraphs": [
-          "Le titre sous-performe le MASI de 1,88 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Le titre sous-performe le MASI de 7,36 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
           "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
           "Le cours reste entre le plancher 517,00 et la borne haute 642,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 46,17 : momentum inférieur au seuil neutre de 50.",
-          "Quantité échangée : 0,45 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
-          "Liquidité robuste estimée hors cinq plus fortes séances : 2,94 MDH, contre 5,73 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
+          "RSI 14 à 34,22 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 1,43 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 4,80 MDH, contre 7,13 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -1514,7 +1391,7 @@
           "eps_mad": null,
           "book_value_per_share_mad": 59.17,
           "pe": null,
-          "pb": 9.8,
+          "pb": 9.11,
           "revenue_growth_pct": 36.64,
           "roe_pct": 37.8,
           "dividend_yield_pct": null,
@@ -1645,7 +1522,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "SGTM",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -1692,7 +1569,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -1711,62 +1588,44 @@
         "liquidity": {
           "window_sessions": 20,
           "active_sessions": 20,
-          "median_shares": 10018.0,
-          "median_turnover_mad_estimated": 5725379.7,
-          "median_turnover_ex_top5_mad_estimated": 2941736.0,
-          "capacity_shares_per_session_at_10pct": 1001.8,
+          "median_shares": 11929.0,
+          "median_turnover_mad_estimated": 7125159.2,
+          "median_turnover_ex_top5_mad_estimated": 4797832.5,
+          "capacity_shares_per_session_at_10pct": 1192.9,
           "exit_days_at_10pct": 1,
           "scenario_shares": 1000,
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 2604346.0
+        "turnover_mad": 7676781.5
       },
-      "publications": [
-        {
-          "id": "c8e4504f5f67e11530",
-          "title": "SGTM - CP relatif à la mise en place d'une opération de titrisation de créances commerciales de 2,2 milliards de dhs",
-          "url": "https://www.ammc.ma/sites/default/files/CP_SGTM_operation_titrisation.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-12-03T16:59:36+00:00",
-          "tickers": [
-            "SGTM"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "CMGP",
       "name": "CMGP Group",
-      "price": 257.0,
-      "asof": "2026-12-04",
+      "price": 246.5,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
       "score": 32.5,
       "score_state": "CALCULABLE",
       "support": 250.0,
       "resistance": 291.0,
-      "rsi": 42.4,
-      "activity": 0.47,
-      "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
+      "rsi": 36.12,
+      "activity": 0.21,
+      "scenario": "Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": 0.78,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": 0.26,
+        "change_pct": -4.09,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -4.38,
         "paragraphs": [
-          "Le titre surperforme le MASI de 0,26 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Le titre sous-performe le MASI de 4,38 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
           "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
-          "Le cours reste entre le plancher 250,00 et la borne haute 291,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 42,40 : momentum inférieur au seuil neutre de 50.",
-          "Quantité échangée : 0,47 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Le plancher des 20 séances précédentes, 250,00 MAD, est rompu. Il devient un niveau de reconquête ; il n’est plus présenté comme un support qui tient. La borne haute de référence reste 291,00 MAD.",
+          "RSI 14 à 36,12 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 0,21 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
           "Liquidité robuste estimée hors cinq plus fortes séances : 0,98 MDH, contre 1,07 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
@@ -1946,7 +1805,7 @@
           "eps_mad": null,
           "book_value_per_share_mad": 164.01,
           "pe": null,
-          "pb": 1.57,
+          "pb": 1.5,
           "revenue_growth_pct": 25.65,
           "roe_pct": 8.75,
           "dividend_yield_pct": null,
@@ -2076,7 +1935,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "CMGP",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2122,7 +1981,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2150,36 +2009,36 @@
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 486274.15
+        "turnover_mad": 206973.15
       },
       "publications": []
     },
     {
       "symbol": "MSA",
       "name": "Sodep-Marsa Maroc",
-      "price": 795.0,
-      "asof": "2026-12-04",
+      "price": 758.1,
+      "asof": "2026-12-17",
       "data_status": "OBSERVABLE",
-      "score": 100.0,
+      "score": 49.5,
       "score_state": "CALCULABLE",
       "support": 725.0,
-      "resistance": 797.0,
-      "rsi": 57.18,
-      "activity": 3.0,
+      "resistance": 814.0,
+      "rsi": 44.58,
+      "activity": 3.15,
       "scenario": "Surveiller la tenue du support et le franchissement confirmé de la résistance",
       "issues": [],
       "intraday_quote": null,
       "reading": {
-        "change_pct": 2.32,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": 1.8,
+        "change_pct": -4.64,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -4.93,
         "paragraphs": [
-          "Le titre surperforme le MASI de 1,80 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
-          "Clôture au-dessus de la moyenne à 20 et 50 séances : la tenue doit être confirmée lors des prochaines cotations.",
-          "Le cours reste entre le plancher 725,00 et la borne haute 797,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
-          "RSI 14 à 57,18 : momentum au-dessus du seuil neutre de 50.",
-          "Quantité échangée : 3,00 fois la médiane des 20 séances précédentes. L’activité s’intensifie ; le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
-          "Liquidité robuste estimée hors cinq plus fortes séances : 6,72 MDH, contre 9,44 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
+          "Le titre sous-performe le MASI de 4,93 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
+          "Le cours reste entre le plancher 725,00 et la borne haute 814,00 MAD des 20 séances précédentes. Une rupture du plancher détériorerait la structure ; un dépassement de la borne haute nécessiterait une confirmation.",
+          "RSI 14 à 44,58 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 3,15 fois la médiane des 20 séances précédentes. L’activité s’intensifie ; le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 7,79 MDH, contre 10,49 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -2315,8 +2174,8 @@
           },
           "eps_mad": 21.65,
           "book_value_per_share_mad": 55.16,
-          "pe": 36.73,
-          "pb": 14.41,
+          "pe": 35.02,
+          "pb": 13.74,
           "revenue_growth_pct": null,
           "roe_pct": 39.25,
           "dividend_yield_pct": null,
@@ -2430,7 +2289,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "MSA",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2475,7 +2334,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2494,42 +2353,24 @@
         "liquidity": {
           "window_sessions": 20,
           "active_sessions": 20,
-          "median_shares": 11983.5,
-          "median_turnover_mad_estimated": 9439042.5,
-          "median_turnover_ex_top5_mad_estimated": 6722350.0,
-          "capacity_shares_per_session_at_10pct": 1198.35,
+          "median_shares": 13321.5,
+          "median_turnover_mad_estimated": 10494317.7,
+          "median_turnover_ex_top5_mad_estimated": 7791980.9,
+          "capacity_shares_per_session_at_10pct": 1332.15,
           "exit_days_at_10pct": 1,
           "scenario_shares": 1000,
           "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": 28441691.3
+        "turnover_mad": 28609236.2
       },
-      "publications": [
-        {
-          "id": "6a31ed9e9d9a1a4d71",
-          "title": "Marsa Maroc - CP relatif à l'acquisition de la SNTL et de la SOSIPO",
-          "url": "https://www.ammc.ma/sites/default/files/CP_Marsa_Maroc_acquisistion_SNTL_SOSIPO.pdf",
-          "publisher": "AMMC",
-          "published_at": "2026-12-03T17:19:42+00:00",
-          "tickers": [
-            "MSA"
-          ],
-          "tier": "S1",
-          "status": "index officiel, document non analysé",
-          "usable_for_score": false,
-          "ticker_matching": "issuer_name_or_official_filename",
-          "classification": "DOCUMENT_LISTED",
-          "category": "bvc",
-          "scope": "MAROC"
-        }
-      ]
+      "publications": []
     },
     {
       "symbol": "SMI",
       "name": "Société Métallurgique d'Imiter",
       "price": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-17",
       "data_status": "INDISPONIBLE",
       "score": null,
       "score_state": "NON_CALCULABLE",
@@ -2543,9 +2384,9 @@
       ],
       "intraday_quote": null,
       "reading": {
-        "change_pct": -3.72,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": -4.24,
+        "change_pct": -3.56,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -3.85,
         "paragraphs": [
           "Donnée absente, ancienne ou suspendue : aucune lecture de la séance courante n’est attribuée à ce titre."
         ],
@@ -2683,8 +2524,8 @@
           },
           "eps_mad": 241.39,
           "book_value_per_share_mad": 1009.2,
-          "pe": 14.91,
-          "pb": 3.57,
+          "pe": 14.38,
+          "pb": 3.44,
           "revenue_growth_pct": 48.76,
           "roe_pct": 23.92,
           "dividend_yield_pct": null,
@@ -2692,7 +2533,7 @@
           "warnings": [
             "BASE SOCIALE : SMI (filiale de Managem) ne publie pas de comptes consolidés ; tous les termes sont sociaux, y compris les capitaux propres.",
             "Dette nette = dettes de financement + trésorerie-passif − trésorerie-actif = 23,9 MMAD. La société publie un « endettement financier » de −539,8 MMAD parce qu'elle y retranche son compte courant d'associés (563,7 MMAD sur Managem) : deux définitions, le contrôle les recolle, celle de la formule du module est retenue.",
-            "Ratios au cours publié du 2026-12-04 ; volumes de cette séance à vérifier."
+            "Ratios au cours publié du 2026-12-17 ; volumes de cette séance à vérifier."
           ],
           "accounting_basis": "SOCIAL (SMI ne publie pas de comptes consolidés), 31/12/2025",
           "currency": "MAD",
@@ -2800,7 +2641,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "SMI",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -2835,7 +2676,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -2849,11 +2690,11 @@
             "automatic_extraction_certified": false
           },
           "quote_valuation": {
-            "price": 3600.0,
-            "asof": "2026-12-04",
+            "price": 3472.0,
+            "asof": "2026-12-17",
             "source": "https://www.cdgcapitalbourse.ma/api/",
             "source_datetime": null,
-            "collected_at": "2026-12-04T19:38:20.336723+00:00",
+            "collected_at": "2026-12-17T16:45:44.230125+00:00",
             "status": "price_fields_match_volume_disputed",
             "volume_status": "disputed",
             "cross_source_verified": false
@@ -2881,7 +2722,7 @@
       "symbol": "T2S",
       "name": "T2S Group Holding",
       "price": null,
-      "asof": "2026-12-04",
+      "asof": "2026-12-17",
       "data_status": "INDISPONIBLE",
       "score": null,
       "score_state": "NON_CALCULABLE",
@@ -2895,9 +2736,9 @@
       ],
       "intraday_quote": null,
       "reading": {
-        "change_pct": 0.46,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": -0.06,
+        "change_pct": -3.59,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": -3.88,
         "paragraphs": [
           "Donnée absente, ancienne ou suspendue : aucune lecture de la séance courante n’est attribuée à ce titre."
         ],
@@ -3021,7 +2862,7 @@
             "Dette incluant 57,5 MMAD de loyers (IFRS 16) ; sans eux la dette nette serait de 164,8. Conversion en trésorerie 150,7 % portée par une libération de BFR de 83,1 (stocks +210 mais fournisseurs +253).",
             "T2S n'a pas de fiche dans fondamentaux.json : ratios non publiés (R8, aucune fiche créée).",
             "Variation du capital : rapprochement des dénominateurs requis ; BPA, PER et P/B retenus indisponibles.",
-            "Ratios au cours publié du 2026-12-04 ; volumes de cette séance à vérifier."
+            "Ratios au cours publié du 2026-12-17 ; volumes de cette séance à vérifier."
           ],
           "accounting_basis": "consolidé IFRS, 31/12/2025, en KMAD ; part du groupe distincte de l'ensemble (minoritaires 31 941 KMAD)",
           "currency": "MAD",
@@ -3133,7 +2974,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "T2S",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -3165,7 +3006,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -3179,11 +3020,11 @@
             "automatic_extraction_certified": false
           },
           "quote_valuation": {
-            "price": 195.0,
-            "asof": "2026-12-04",
+            "price": 188.0,
+            "asof": "2026-12-17",
             "source": "https://www.cdgcapitalbourse.ma/api/",
             "source_datetime": null,
-            "collected_at": "2026-12-04T19:38:20.336723+00:00",
+            "collected_at": "2026-12-17T16:45:44.230125+00:00",
             "status": "price_fields_match_volume_disputed",
             "volume_status": "disputed",
             "cross_source_verified": false
@@ -3210,28 +3051,28 @@
     {
       "symbol": "CMT",
       "name": "Minière Touissit",
-      "price": 3500.0,
-      "asof": "2026-12-04",
+      "price": 3998.0,
+      "asof": "2026-12-17",
       "data_status": "LIMITÉ",
       "score": null,
       "score_state": "PARTIEL",
       "support": 3000.0,
-      "resistance": 3940.0,
-      "rsi": 50.68,
-      "activity": 4.09,
+      "resistance": 3900.0,
+      "rsi": 62.76,
+      "activity": 2.55,
       "scenario": "Attendre des séances comparables après la reprise",
       "issues": [
-        "Reprise récente : 48 séances ; tendance antérieure non comparable"
+        "Reprise récente : 49 séances ; tendance antérieure non comparable"
       ],
       "intraday_quote": null,
       "reading": {
-        "change_pct": 2.94,
-        "previous_session": "2026-12-03",
-        "relative_masi_pp": 2.42,
+        "change_pct": 14.23,
+        "previous_session": "2026-12-04",
+        "relative_masi_pp": 13.94,
         "paragraphs": [
-          "Le titre surperforme le MASI de 2,42 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Le titre surperforme le MASI de 13,94 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
           "La reprise change le régime de comparaison. Les tendances et niveaux antérieurs restent écartés ; observer la fréquence des échanges et l’offre réellement disponible.",
-          "Quantité échangée : 4,09 fois la médiane des 20 séances précédentes. L’activité s’intensifie ; le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Quantité échangée : 2,55 fois la médiane des 20 séances précédentes. L’activité s’intensifie ; le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
           "Liquidité robuste estimée hors cinq plus fortes séances : 2,00 MDH, contre 2,70 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
@@ -3354,8 +3195,8 @@
           },
           "eps_mad": 116.86,
           "book_value_per_share_mad": 536.0,
-          "pe": 29.95,
-          "pb": 6.53,
+          "pe": 34.21,
+          "pb": 7.46,
           "revenue_growth_pct": null,
           "roe_pct": 21.8,
           "dividend_yield_pct": 0.0,
@@ -3472,7 +3313,7 @@
           },
           "financial_audit": {
             "version": "nour-financial-audit-v1",
-            "asof": "2026-12-04",
+            "asof": "2026-12-17",
             "symbol": "CMT",
             "scope": "available_annual_inputs_only",
             "documents_certified": false,
@@ -3506,7 +3347,7 @@
               "annual_period_end": "2025-12-31",
               "latest_report_period_end": "2026-06-30",
               "newer_report_available": true,
-              "annual_age_calendar_days": 338,
+              "annual_age_calendar_days": 351,
               "annual_years_behind_latest": 1,
               "semester_annualized": false
             },
@@ -3534,20 +3375,20 @@
           "ready": true,
           "post_resume_only": true
         },
-        "turnover_mad": 9278280.0
+        "turnover_mad": 7704782.0
       },
       "publications": []
     }
   ],
   "news": [
     {
-      "id": "6a31ed9e9d9a1a4d71",
-      "title": "Marsa Maroc - CP relatif à l'acquisition de la SNTL et de la SOSIPO",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Marsa_Maroc_acquisistion_SNTL_SOSIPO.pdf",
+      "id": "6cde88dc5c92b74a41",
+      "title": "Aradei Capital - CP relatif à la signature d'un accord en vue de l'acquisition d'Anfaplace Mall",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Aradei_Capital_accord_acquisition_Anfaplace.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-12-03T17:19:42+00:00",
+      "published_at": "2026-12-17T10:48:41+00:00",
       "tickers": [
-        "MSA"
+        "ARD"
       ],
       "tier": "S1",
       "status": "index officiel, document non analysé",
@@ -3558,13 +3399,13 @@
       "scope": "MAROC"
     },
     {
-      "id": "c8e4504f5f67e11530",
-      "title": "SGTM - CP relatif à la mise en place d'une opération de titrisation de créances commerciales de 2,2 milliards de dhs",
-      "url": "https://www.ammc.ma/sites/default/files/CP_SGTM_operation_titrisation.pdf",
+      "id": "35614f55c98696cc41",
+      "title": "CIH Bank - CP relatif à la finalisation de l'opération d'acquisition de CDG capital bourse et CDG capital gestion",
+      "url": "https://www.ammc.ma/sites/default/files/CP_CIH_Bank_acquisition_CDG_capital_bourse_gestion.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-12-03T16:59:36+00:00",
+      "published_at": "2026-12-16T18:47:24+00:00",
       "tickers": [
-        "SGTM"
+        "CIH"
       ],
       "tier": "S1",
       "status": "index officiel, document non analysé",
@@ -3575,13 +3416,13 @@
       "scope": "MAROC"
     },
     {
-      "id": "71c29208adbc349653",
-      "title": "TGCC - CP relatif à la signature d'un accord avec INMAR Group",
-      "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_signature_accord_INMAR_Group.pdf",
+      "id": "d57bf826dfd0c42515",
+      "title": "Cartier Saada - CP relatif à un avertissement sur les résultats semestriels au 30 septembre 2026",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Cartier_Saada_profit_warning.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-12-03T16:50:35+00:00",
+      "published_at": "2026-12-16T15:05:48+00:00",
       "tickers": [
-        "TGCC"
+        "CAR"
       ],
       "tier": "S1",
       "status": "index officiel, document non analysé",
@@ -3592,13 +3433,13 @@
       "scope": "MAROC"
     },
     {
-      "id": "622b7eb93cdc9cd6ff",
-      "title": "Immorente Invest - CP relatif au paiement du 4e rendement trimestriel de l'année 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Immorente_paiement_4e_rendement_trimestriel_2026.pdf",
+      "id": "0881dfef935a364f70",
+      "title": "Fénié Brossette - CP relatif à la finalisation de l'opération d'acquisition du fonds de commerce de Sopriam Agadir",
+      "url": "https://www.ammc.ma/sites/default/files/CP_Fenie_Brossette_acquissition_Sopriam_Agadir.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-12-01T09:47:54+00:00",
+      "published_at": "2026-12-14T18:57:52+00:00",
       "tickers": [
-        "IMI"
+        "FNB"
       ],
       "tier": "S1",
       "status": "index officiel, document non analysé",
@@ -3609,145 +3450,11 @@
       "scope": "MAROC"
     },
     {
-      "id": "38364dce0afa48691c",
-      "title": "TGCC - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_TGCC_T3_25_0.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T20:57:09+00:00",
-      "tickers": [
-        "TGCC"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "612fe59ed7bebb706f",
-      "title": "HPS - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_HPS_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T20:54:33+00:00",
-      "tickers": [
-        "HPS"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "deb16f29725b7dc734",
-      "title": "Dari Couspate - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Dari_Couspate_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T18:35:15+00:00",
-      "tickers": [
-        "DAR"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "e4bf8bfb5caa16ee76",
-      "title": "Stroc Industrie - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Stroc_industrie_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T18:32:58+00:00",
-      "tickers": [
-        "STR"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "41ec218051dd3e4c45",
-      "title": "Cosumar - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Cosumar_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T18:32:16+00:00",
-      "tickers": [
-        "CSR"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "cebe0cb2f85fe52c32",
-      "title": "CTM - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_CTM_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T18:08:03+00:00",
-      "tickers": [
-        "CTM"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "c7f6dc2a0f7acab200",
-      "title": "Alliances Darna - CP relatif aux indicateurs du 3ème trimestre 2026",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Al_Darna_T3_26.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-11-30T17:53:50+00:00",
-      "tickers": [
-        "ADI"
-      ],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "issuer_name_or_official_filename",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "2f51505a2a8c2370e2",
-      "title": "Mutandis - CP relatif à la signature du contrat définitif d'acquisition de 100% du capital d'Enosis et de ses filales",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Mutandis_signature_contrat_definitif_Enosis.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-12-04T15:18:44+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "a6ea598a526f28dc24",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "id": "15e8520af5cd8c4c2d",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "publisher": "BCE · publications",
-      "published_at": "2026-12-04T13:00:00+00:00",
+      "published_at": "2026-12-17T14:00:00+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "publication institutionnelle, contenu non analysé",
@@ -3760,11 +3467,11 @@
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "0483f1ea5f67477620",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "id": "1c186776980674c942",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "publisher": "BCE · publications",
-      "published_at": "2026-12-04T08:15:00+00:00",
+      "published_at": "2026-12-17T13:15:00+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "publication institutionnelle, contenu non analysé",
@@ -3777,11 +3484,11 @@
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "a9488f8f9fc1a83511",
-      "title": "Laprophan - CP relatif à l'obtention de l'autorisation  du conseil de la concurrence pour l'acquisition de Polymedic",
-      "url": "https://www.ammc.ma/sites/default/files/CP_Laprophan_obtention_autorisation_acquisition_Polymedic.pdf",
+      "id": "afdbd6ef706d6f94f0",
+      "title": "OCP - CP relatif à la publication des taux d'intérêt de l'emprunt obligataire subordonné perpétuel avec options de remboursement anticipé et de différé de paiement d’intérêt",
+      "url": "https://www.ammc.ma/sites/default/files/CP_OCP_publication_taux_EOSP_%20decembre_26.pdf",
       "publisher": "AMMC",
-      "published_at": "2026-12-03T17:09:56+00:00",
+      "published_at": "2026-12-16T19:12:18+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "index officiel, document non analysé",
@@ -3792,11 +3499,11 @@
       "scope": "MAROC"
     },
     {
-      "id": "0a2166db62b91ce0c3",
-      "title": "Résultats des enquêtes trimestrielles de conjoncture auprès des entreprises, 4ème trimestre 2026",
-      "url": "https://www.hcp.ma/Resultats-des-enquetes-trimestrielles-de-conjoncture-aupres-des-entreprises-4eme-trimestre-2026_a4376.html",
+      "id": "107e4f1ee8ba778a1b",
+      "title": "Premier Forum national Data & Territoires : la donnée au service du pilotage stratégique du développement territorial",
+      "url": "https://www.hcp.ma/Premier-Forum-national-Data-Territoires-la-donnee-au-service-du-pilotage-strategique-du-developpement-territorial_a4385.html",
       "publisher": "HCP · publications",
-      "published_at": "2026-12-03T09:00:00+00:00",
+      "published_at": "2026-12-15T18:07:00+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "publication institutionnelle, contenu non analysé",
@@ -3809,11 +3516,45 @@
       "feed_url": "https://www.hcp.ma/xml/syndication.rss"
     },
     {
-      "id": "8b8076f20ed9f64953",
-      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "id": "2618c180a92dfd36a5",
+      "title": "Allocution d’ouverture de Monsieur le Haut-Commissaire au Plan à l’occasion du Forum Data-Territoires  « La donnée au cœur de l’intelligence territoriale »",
+      "url": "https://www.hcp.ma/Allocution-d-ouverture-de-Monsieur-le-Haut-Commissaire-au-Plan-a-l-occasion-du-Forum-Data-Territoires-La-donnee-au-coeur_a4383.html",
+      "publisher": "HCP · publications",
+      "published_at": "2026-12-15T11:52:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "MAROC",
+      "feed_id": "hcp",
+      "feed_url": "https://www.hcp.ma/xml/syndication.rss"
+    },
+    {
+      "id": "11b5085d600309f0c1",
+      "title": "L’indice de la production industrielle, énergétique et minière (IPI), troisième trimestre 2026",
+      "url": "https://www.hcp.ma/L-indice-de-la-production-industrielle-energetique-et-miniere-IPI--troisieme-trimestre-2026_a4382.html",
+      "publisher": "HCP · publications",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "MAROC",
+      "feed_id": "hcp",
+      "feed_url": "https://www.hcp.ma/xml/syndication.rss"
+    },
+    {
+      "id": "aca7c17a38d8de618f",
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
       "publisher": "BCE · publications",
-      "published_at": "2026-12-02T17:30:00+00:00",
+      "published_at": "2026-12-14T16:40:00+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "publication institutionnelle, contenu non analysé",
@@ -3826,11 +3567,11 @@
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "01a5c416ba7047a46d",
-      "title": "Philip R. Lane: Interview with Die Zeit",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "id": "18002c828e01e2f412",
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "publisher": "BCE · publications",
-      "published_at": "2026-12-02T16:00:00+00:00",
+      "published_at": "2026-12-14T15:00:00+00:00",
       "tickers": [],
       "tier": "S1",
       "status": "publication institutionnelle, contenu non analysé",
@@ -3843,350 +3584,198 @@
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "5070fbb0b4ec611392",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-12-02T15:00:00+00:00",
+      "id": "0b1cffa0bc083fcf47",
+      "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T16:30:00+00:00",
       "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
+      "tier": "S2",
+      "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "0610ee812263d2a252",
+      "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+      "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "8726191f160c040e3a",
+      "title": "China-U.S. to Keep Working to Extend Trade Truce",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T15:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "92d4873bf01b76d56f",
+      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T15:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "4268137e030b794852",
+      "title": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T14:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "b3dbcd7a3a71d96190",
+      "title": "\"Singularité\" : quand Anthropic prédit le jour où l'IA n'aura plus besoin des humains",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261217-intelligence-artificielle-singularite-quand-anthropic-predit-le-jour-o%C3%B9-ia-n-aura-plus-besoin-des-humains",
+      "publisher": "France 24 · économie",
+      "published_at": "2026-12-17T14:00:37+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "INTL",
+      "feed_id": "france24",
+      "feed_url": "https://www.france24.com/fr/economie/rss"
+    },
+    {
+      "id": "7794447d64ae6f8f4d",
+      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "335a9a7f9499b9a270",
+      "title": "Livret A, LEP, compte à terme... Ce que la nouvelle hausse des taux de la BCE va changer pour votre épargne - MoneyVox",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkdtZ0JNOUk1Rk9YT3lON1NyOUJIWGdVcWpxdmlYZVk2MTF1UEQyT2drcGhDaVpOa1Y2TDZwaW1jTFp0RTBvOVNKT181WGt2U0N4c090ZG01RFpsbzRfZlNWVFhvQVRjYjFXSGxWZ2UyWFJWUzFhb2l3N1g2NWJpU0VCMXlHb1hkcHcwbFhSNEFULTV6V2RIRU5udDFhUE9hd25kZ0IzV1Y0TTVhdmZrYndCaGRkUF96Ull5MERIRS1jQ3VqUl8yVnBWc0FpWnZLWXFxbzM1NHV6MFUzNEZRVWJ1NldZeGhaN2c?oc=5",
+      "publisher": "BCE · presse francophone",
+      "published_at": "2026-12-17T13:21:31+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
       "category": "macro",
       "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+      "feed_id": "ecb_presse",
+      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
     },
     {
-      "id": "ce3422f114bcc40bd0",
-      "title": "ECB publishes new digital euro progress report",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-12-02T09:00:00+00:00",
+      "id": "4c90bbcfa4667081a6",
+      "title": "La BCE relève ses taux pour la troisième fois de l'année - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5",
+      "publisher": "BCE · presse francophone",
+      "published_at": "2026-12-17T13:17:31+00:00",
       "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
+      "tier": "S2",
+      "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
+      "classification": "UNVERIFIED_ALERT",
       "category": "macro",
       "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+      "feed_id": "ecb_presse",
+      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
     },
     {
-      "id": "6b888ae6370638d343",
-      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-12-02T08:40:00+00:00",
+      "id": "60d9cbc6cb095c20e7",
+      "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T12:30:00+00:00",
       "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
+      "tier": "S2",
+      "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
       "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "afc466e3ae9e89f39b",
-      "title": "OCP - CP relatif au maintien de sa notation auprès de Moody's",
-      "url": "https://www.ammc.ma/sites/default/files/CP_OCP_notation_Investment_grade_Moodys.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-12-01T09:49:02+00:00",
+      "id": "05a1821189be50c8f8",
+      "title": "L'UE sanctionne TikTok à hauteur de 2 milliards d'euros pour atteinte au bien-être des utilisateurs",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261217-l-ue-sanctionne-tiktok-%C3%A0-hauteur-de-2-milliards-d-euros-pour-atteinte-au-bien-%C3%AAtre-des-utilisateurs",
+      "publisher": "France 24 · économie",
+      "published_at": "2026-12-17T12:23:55+00:00",
       "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
+      "tier": "S2",
+      "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "26b2f473179436c411",
-      "title": "CMT - CP relatif aux résultats de l'OPA obligatoire portant sur les actions CMT",
-      "url": "https://www.ammc.ma/sites/default/files/CP_CMT_resultats_OPA_obligatoire.pdf",
-      "publisher": "AMMC",
-      "published_at": "2026-12-01T09:44:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "index officiel, document non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "DOCUMENT_LISTED",
-      "category": "bvc",
-      "scope": "MAROC"
-    },
-    {
-      "id": "ced38aab47980a9fdb",
-      "title": "Piero Cipollone: Interview with The Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "publisher": "BCE · publications",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "tickers": [],
-      "tier": "S1",
-      "status": "publication institutionnelle, contenu non analysé",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "INSTITUTIONAL_PUBLICATION",
-      "category": "macro",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
       "scope": "INTL",
-      "feed_id": "ecb",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    }
-  ],
-  "news_role": "veille uniquement",
-  "editorial": {
-    "paragraphs": [
-      "Le MASI termine à 16 735,88 points (0,52 %). La direction de cette séance est haussière.",
-      "21 valeurs baissent, 40 progressent et 6 sont inchangées sur 67 traitées. Les baisses représentent 31,34 % de cette couverture. La largeur de marché reste partagée.",
-      "L’indice se situe à 97,76 % de l’amplitude au-dessus du plus bas (16 567,20), pour un plus haut de 16 739,74 points. La position dans la fourchette décrit la séance ; elle ne prédit pas la suivante.",
-      "Le relevé de marché totalise 239,90 MDH. Aucune comparaison avec le volume de la veille n’est publiée sans un relevé de même périmètre ; une hausse des volumes n’est donc pas supposée.",
-      "Les 20 clôtures précédentes dessinent un intervalle de référence 16 390,89–17 606,97 points. Ce sont des bornes observées, pas des objectifs de cours."
-    ],
-    "levels": {
-      "support_close20": 16390.8887,
-      "resistance_close20": 17606.9679,
-      "since": "2026-10-26",
-      "until": "2026-12-03"
+      "feed_id": "france24",
+      "feed_url": "https://www.france24.com/fr/economie/rss"
     },
-    "previous_session": "2026-12-03",
-    "provisional": false,
-    "sector_paragraphs": [
-      "4 indices sectoriels reculent sur 23 renseignés. Ces variations décrivent les prix, pas la qualité des résultats des entreprises.",
-      "Secteurs les plus résistants : PETROLE ET GAZ (6,47 %) ; SERVICES DE TRANSPORT (2,32 %) ; ASSURANCES (2,13 %).",
-      "Secteurs les plus faibles : MINES (-1,12 %) ; SOCIETES DE PORTEFEUILLES - HOLDINGS (-0,93 %) ; BATIMENT ET MATERIAUX DE CONSTRUCTION (-0,46 %)."
-    ],
-    "sectors": [
-      {
-        "code": "P&G",
-        "libelle": "PETROLE ET GAZ",
-        "variation_pct": 6.47
-      },
-      {
-        "code": "SDT",
-        "libelle": "SERVICES DE TRANSPORT",
-        "variation_pct": 2.32
-      },
-      {
-        "code": "ASSUR",
-        "libelle": "ASSURANCES",
-        "variation_pct": 2.13
-      },
-      {
-        "code": "PHARM",
-        "libelle": "INDUSTRIE PHARMACEUTIQUE",
-        "variation_pct": 1.46
-      },
-      {
-        "code": "SF&AF",
-        "libelle": "SOCIETE DE FINANCEMENT ET AUTRES ACTIVITES FINANCI",
-        "variation_pct": 1.3
-      },
-      {
-        "code": "AGRO",
-        "libelle": "AGROALIMENTAIRE / PRODUCTION",
-        "variation_pct": 1.01
-      },
-      {
-        "code": "L&SI",
-        "libelle": "MATERIELS,LOGICIELS ET SERVICES INFORMATIQUES",
-        "variation_pct": 1.01
-      },
-      {
-        "code": "L&H",
-        "libelle": "LOISIRS ET HOTELS",
-        "variation_pct": 1.01
-      },
-      {
-        "code": "S&P",
-        "libelle": "SYLVICULTURE ET PAPIER",
-        "variation_pct": 0.72
-      },
-      {
-        "code": "BANK",
-        "libelle": "BANQUES",
-        "variation_pct": 0.67
-      },
-      {
-        "code": "SPI",
-        "libelle": "SOCIETES DE PLACEMENT IMMOBILIER",
-        "variation_pct": 0.65
-      },
-      {
-        "code": "SANTE",
-        "libelle": "SANTE",
-        "variation_pct": 0.5
-      },
-      {
-        "code": "CHIM",
-        "libelle": "CHIMIE",
-        "variation_pct": 0.2
-      },
-      {
-        "code": "ELEC",
-        "libelle": "ELECTRICITE",
-        "variation_pct": 0.17
-      },
-      {
-        "code": "DISTR",
-        "libelle": "DISTRIBUTEURS",
-        "variation_pct": 0.1
-      },
-      {
-        "code": "TCOM",
-        "libelle": "TELECOMMUNICATIONS",
-        "variation_pct": 0.0
-      },
-      {
-        "code": "I&BEI",
-        "libelle": "INGENIERIES ET BIENS D'EQUIPEMENT INDUSTRIELS",
-        "variation_pct": 0.0
-      },
-      {
-        "code": "TRANS",
-        "libelle": "TRANSPORT",
-        "variation_pct": 0.0
-      },
-      {
-        "code": "BOISS",
-        "libelle": "BOISSONS",
-        "variation_pct": 0.0
-      },
-      {
-        "code": "IMMOB",
-        "libelle": "PARTICIPATION ET PROMOTION IMMOBILIERES",
-        "variation_pct": -0.31
-      },
-      {
-        "code": "B&MC",
-        "libelle": "BATIMENT ET MATERIAUX DE CONSTRUCTION",
-        "variation_pct": -0.46
-      },
-      {
-        "code": "SP&H",
-        "libelle": "SOCIETES DE PORTEFEUILLES - HOLDINGS",
-        "variation_pct": -0.93
-      },
-      {
-        "code": "MINES",
-        "libelle": "MINES",
-        "variation_pct": -1.12
-      }
-    ],
-    "leaders": [
-      {
-        "symbol": "GAZ",
-        "change_pct": 9.54
-      },
-      {
-        "symbol": "S2M",
-        "change_pct": 4.94
-      },
-      {
-        "symbol": "JET",
-        "change_pct": 3.62
-      },
-      {
-        "symbol": "LPH",
-        "change_pct": 3.23
-      },
-      {
-        "symbol": "DTT",
-        "change_pct": 3.21
-      }
-    ],
-    "laggards": [
-      {
-        "symbol": "ZLD",
-        "change_pct": -5.66
-      },
-      {
-        "symbol": "LHM",
-        "change_pct": -2.31
-      },
-      {
-        "symbol": "SBS",
-        "change_pct": -1.66
-      },
-      {
-        "symbol": "MNG",
-        "change_pct": -1.55
-      },
-      {
-        "symbol": "SGTM",
-        "change_pct": -1.36
-      }
-    ],
-    "ranking_coverage": 53,
-    "flows": [
-      {
-        "symbol": "ADI",
-        "amount": 36055238.3
-      },
-      {
-        "symbol": "MSA",
-        "amount": 28441691.3
-      },
-      {
-        "symbol": "MNG",
-        "amount": 27823653.0
-      },
-      {
-        "symbol": "LPH",
-        "amount": 24336804.8
-      },
-      {
-        "symbol": "CFGB",
-        "amount": 17093083.2
-      }
-    ],
-    "scenarios": [
-      {
-        "name": "Dégradation",
-        "condition": "Clôture sous 16 390,89 accompagnée d’une largeur négative.",
-        "reading": "La sortie par le bas invaliderait la tenue de l’intervalle."
-      },
-      {
-        "name": "Consolidation",
-        "condition": "Maintien entre 16 390,89 et 17 606,97.",
-        "reading": "Surveiller la largeur et la persistance des échanges."
-      },
-      {
-        "name": "Amélioration",
-        "condition": "Clôture au-dessus de 17 606,97 et hausse partagée.",
-        "reading": "Une sortie par le haut doit tenir lors des séances suivantes."
-      }
-    ],
-    "vigilance": [
-      "MASI : tenue de 16 390,89 ; franchissement confirmé de 17 606,97 pour sortir de l’intervalle observé.",
-      "ADI : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 330.0 / 394.0 MAD).",
-      "RDS : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 160.0 / 181.0 MAD).",
-      "TGCC : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 555.1 / 674.0 MAD).",
-      "SGTM : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 517.0 / 642.0 MAD).",
-      "CMGP : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 250.0 / 291.0 MAD).",
-      "MSA : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 725.0 / 797.0 MAD).",
-      "SMI : Données insuffisantes pour établir des niveaux.",
-      "T2S : Données insuffisantes pour établir des niveaux.",
-      "CMT : Attendre des séances comparables après la reprise (références 3000.0 / 3940.0 MAD)."
-    ],
-    "source_url": "https://www.cdgcapitalbourse.ma/Bourse/market",
-    "source": "CDG Capital Bourse",
-    "observed_at": "2026-12-04T19:38:17.682784+00:00"
-  },
-  "context_news": [
     {
-      "id": "4a8bf5c7de056fdf09",
-      "title": "Des mines de cuivre au câble électrique : plongée au cœur de la révolution industrielle congolaise",
-      "url": "https://www.rfi.fr/fr/podcasts/%C3%A9co-d-ici-%C3%A9co-d-ailleurs/20261204-des-mines-de-cuivre-au-c%C3%A2ble-%C3%A9lectrique-plong%C3%A9e-au-c%C5%93ur-de-la-r%C3%A9volution-industrielle-congolaise",
+      "id": "b1d952807eb7da93b3",
+      "title": "Pourquoi les États-Unis veulent-ils imposer des restrictions sur les puces à l'Union européenne?",
+      "url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261217-match-act-etats-unis-imposer-restrictions-pays-bas-europe-asml-puces-chine-union-europenne-ue-ia-intelligence-artificielle",
       "publisher": "RFI · économie",
-      "published_at": "2026-12-04T19:04:06+00:00",
+      "published_at": "2026-12-17T11:52:44+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4197,13 +3786,254 @@
       "scope": "INTL",
       "feed_id": "rfi",
       "feed_url": "https://www.rfi.fr/fr/economie/rss"
+    }
+  ],
+  "news_role": "veille uniquement",
+  "editorial": {
+    "paragraphs": [
+      "Le MASI termine à 16 166,26 points (0,29 %). La direction de cette séance est haussière.",
+      "26 valeurs baissent, 30 progressent et 14 sont inchangées sur 70 traitées. Les baisses représentent 37,14 % de cette couverture. La largeur de marché reste partagée.",
+      "L’indice se situe à 63,37 % de l’amplitude au-dessus du plus bas (16 107,48), pour un plus haut de 16 200,23 points. La position dans la fourchette décrit la séance ; elle ne prédit pas la suivante.",
+      "Le relevé de marché totalise 240,64 MDH. Aucune comparaison avec le volume de la veille n’est publiée sans un relevé de même périmètre ; une hausse des volumes n’est donc pas supposée.",
+      "L’indice passe sous le plus bas des 20 clôtures précédentes, 16 390,89 points. Cette référence devient une zone à reconquérir. Il ne s’agit pas d’un support intrajournalier."
+    ],
+    "levels": {
+      "support_close20": 16390.8887,
+      "resistance_close20": 17606.9679,
+      "since": "2026-10-27",
+      "until": "2026-12-04"
     },
+    "previous_session": "2026-12-04",
+    "provisional": false,
+    "sector_paragraphs": [
+      "9 indices sectoriels reculent sur 23 renseignés. Ces variations décrivent les prix, pas la qualité des résultats des entreprises.",
+      "Secteurs les plus résistants : SOCIETES DE PORTEFEUILLES - HOLDINGS (1,79 %) ; BOISSONS (1,57 %) ; MINES (0,97 %).",
+      "Secteurs les plus faibles : TRANSPORT (-4,80 %) ; SYLVICULTURE ET PAPIER (-2,86 %) ; CHIMIE (-2,42 %)."
+    ],
+    "sectors": [
+      {
+        "code": "SP&H",
+        "libelle": "SOCIETES DE PORTEFEUILLES - HOLDINGS",
+        "variation_pct": 1.79
+      },
+      {
+        "code": "BOISS",
+        "libelle": "BOISSONS",
+        "variation_pct": 1.57
+      },
+      {
+        "code": "MINES",
+        "libelle": "MINES",
+        "variation_pct": 0.97
+      },
+      {
+        "code": "PHARM",
+        "libelle": "INDUSTRIE PHARMACEUTIQUE",
+        "variation_pct": 0.65
+      },
+      {
+        "code": "IMMOB",
+        "libelle": "PARTICIPATION ET PROMOTION IMMOBILIERES",
+        "variation_pct": 0.61
+      },
+      {
+        "code": "TCOM",
+        "libelle": "TELECOMMUNICATIONS",
+        "variation_pct": 0.58
+      },
+      {
+        "code": "AGRO",
+        "libelle": "AGROALIMENTAIRE / PRODUCTION",
+        "variation_pct": 0.45
+      },
+      {
+        "code": "B&MC",
+        "libelle": "BATIMENT ET MATERIAUX DE CONSTRUCTION",
+        "variation_pct": 0.32
+      },
+      {
+        "code": "BANK",
+        "libelle": "BANQUES",
+        "variation_pct": 0.31
+      },
+      {
+        "code": "SDT",
+        "libelle": "SERVICES DE TRANSPORT",
+        "variation_pct": 0.28
+      },
+      {
+        "code": "SANTE",
+        "libelle": "SANTE",
+        "variation_pct": 0.26
+      },
+      {
+        "code": "DISTR",
+        "libelle": "DISTRIBUTEURS",
+        "variation_pct": 0.13
+      },
+      {
+        "code": "ELEC",
+        "libelle": "ELECTRICITE",
+        "variation_pct": 0.0
+      },
+      {
+        "code": "L&H",
+        "libelle": "LOISIRS ET HOTELS",
+        "variation_pct": 0.0
+      },
+      {
+        "code": "SF&AF",
+        "libelle": "SOCIETE DE FINANCEMENT ET AUTRES ACTIVITES FINANCI",
+        "variation_pct": -0.08
+      },
+      {
+        "code": "L&SI",
+        "libelle": "MATERIELS,LOGICIELS ET SERVICES INFORMATIQUES",
+        "variation_pct": -0.3
+      },
+      {
+        "code": "SPI",
+        "libelle": "SOCIETES DE PLACEMENT IMMOBILIER",
+        "variation_pct": -0.34
+      },
+      {
+        "code": "P&G",
+        "libelle": "PETROLE ET GAZ",
+        "variation_pct": -0.82
+      },
+      {
+        "code": "ASSUR",
+        "libelle": "ASSURANCES",
+        "variation_pct": -1.59
+      },
+      {
+        "code": "I&BEI",
+        "libelle": "INGENIERIES ET BIENS D'EQUIPEMENT INDUSTRIELS",
+        "variation_pct": -1.8
+      },
+      {
+        "code": "CHIM",
+        "libelle": "CHIMIE",
+        "variation_pct": -2.42
+      },
+      {
+        "code": "S&P",
+        "libelle": "SYLVICULTURE ET PAPIER",
+        "variation_pct": -2.86
+      },
+      {
+        "code": "TRANS",
+        "libelle": "TRANSPORT",
+        "variation_pct": -4.8
+      }
+    ],
+    "leaders": [
+      {
+        "symbol": "CMT",
+        "change_pct": 14.23
+      },
+      {
+        "symbol": "OUL",
+        "change_pct": 6.93
+      },
+      {
+        "symbol": "CFGB",
+        "change_pct": 0.0
+      },
+      {
+        "symbol": "LPH",
+        "change_pct": 0.0
+      },
+      {
+        "symbol": "LHM",
+        "change_pct": -0.37
+      }
+    ],
+    "laggards": [
+      {
+        "symbol": "STR",
+        "change_pct": -12.95
+      },
+      {
+        "symbol": "WAF",
+        "change_pct": -12.0
+      },
+      {
+        "symbol": "S2M",
+        "change_pct": -11.78
+      },
+      {
+        "symbol": "TQA",
+        "change_pct": -9.74
+      },
+      {
+        "symbol": "GAZ",
+        "change_pct": -8.45
+      }
+    ],
+    "ranking_coverage": 57,
+    "flows": [
+      {
+        "symbol": "ATW",
+        "amount": 44075359.7
+      },
+      {
+        "symbol": "MSA",
+        "amount": 28609236.2
+      },
+      {
+        "symbol": "ARD",
+        "amount": 21603327.05
+      },
+      {
+        "symbol": "LHM",
+        "amount": 19427241.0
+      },
+      {
+        "symbol": "CIH",
+        "amount": 16223615.0
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "Poursuite baissière",
+        "condition": "Maintien sous 16 390,89 et nouveau plus bas lors d’une prochaine clôture.",
+        "reading": "La cassure reste dominante ; une nouvelle baisse étendrait la détérioration."
+      },
+      {
+        "name": "Stabilisation",
+        "condition": "Absence de nouveau plus bas et réduction des valeurs en recul sur plusieurs séances.",
+        "reading": "Une base pourrait se construire ; une séance calme ne suffit pas à confirmer un retournement."
+      },
+      {
+        "name": "Rebond et réparation",
+        "condition": "Reconquête de 16 390,89 en clôture avec une largeur améliorée.",
+        "reading": "Le haut de l’intervalle historique reste 17 606,97 ; aucune cible intermédiaire n’est postulée."
+      }
+    ],
+    "vigilance": [
+      "MASI : reconquête de 16 390,89 points, puis amélioration de la largeur. Aucun support inférieur n’est inventé depuis cet extrait.",
+      "ADI : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 320.0 / 394.0 MAD).",
+      "RDS : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 160.0 / 181.0 MAD).",
+      "TGCC : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 555.1 / 674.0 MAD).",
+      "SGTM : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 517.0 / 642.0 MAD).",
+      "CMGP : Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future (références 250.0 / 291.0 MAD).",
+      "MSA : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 725.0 / 814.0 MAD).",
+      "SMI : Données insuffisantes pour établir des niveaux.",
+      "T2S : Données insuffisantes pour établir des niveaux.",
+      "CMT : Attendre des séances comparables après la reprise (références 3000.0 / 3900.0 MAD)."
+    ],
+    "source_url": "https://www.cdgcapitalbourse.ma/Bourse/market",
+    "source": "CDG Capital Bourse",
+    "observed_at": "2026-12-17T16:45:41.865110+00:00"
+  },
+  "context_news": [
     {
-      "id": "2ebd330e2cf92204e4",
-      "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
+      "id": "0b1cffa0bc083fcf47",
+      "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html",
       "publisher": "OilPrice",
-      "published_at": "2026-12-04T18:32:00+00:00",
+      "published_at": "2026-12-17T16:30:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4216,62 +4046,11 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "9affb1d25fcf03f188",
-      "title": "Mozambique : après la Chine, Maputo négocie un réaménagement de sa dette avec le Club de Paris",
-      "url": "https://www.financialafrik.com/2026/12/04/mozambique-apres-la-chine-maputo-negocie-un-reamenagement-de-sa-dette-avec-le-club-de-paris/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T18:03:27+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "bdd59fcd56646c6a2d",
-      "title": "Angola : Unitel élargit son offensive judiciaire contre Isabel dos Santos à Londres",
-      "url": "https://www.financialafrik.com/2026/12/04/angola-unitel-elargit-son-offensive-judiciaire-contre-isabel-dos-santos-a-londres/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T17:52:15+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "09dbe07d9c4ada965e",
-      "title": "Ghana : la BIDC aux prises avec Fidelity Bank à la veille de son introduction en Bourse",
-      "url": "https://www.financialafrik.com/2026/12/04/ghana-la-bidc-aux-prises-avec-fidelity-bank-a-la-veille-de-son-introduction-en-bourse/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T17:33:17+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
-    },
-    {
-      "id": "60dc5c88c11d7b9cfa",
-      "title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-      "url": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
+      "id": "0610ee812263d2a252",
+      "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+      "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
       "publisher": "OilPrice",
-      "published_at": "2026-12-04T17:00:00+00:00",
+      "published_at": "2026-12-17T16:00:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4284,11 +4063,11 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "e3a2f539324b268ab6",
-      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "id": "8726191f160c040e3a",
+      "title": "China-U.S. to Keep Working to Extend Trade Truce",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
       "publisher": "OilPrice",
-      "published_at": "2026-12-04T16:44:00+00:00",
+      "published_at": "2026-12-17T15:30:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4301,11 +4080,11 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "d36214f40e7723de75",
-      "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
+      "id": "92d4873bf01b76d56f",
+      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
       "publisher": "OilPrice",
-      "published_at": "2026-12-04T16:30:00+00:00",
+      "published_at": "2026-12-17T15:00:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4318,28 +4097,28 @@
       "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "a38e75000e9c96cd83",
-      "title": "Congo : le cours du dollar alourdit la dette publique de près de 52 milliards FCFA",
-      "url": "https://www.financialafrik.com/2026/12/04/congo-le-cours-du-dollar-alourdit-la-dette-publique-de-pres-de-52-milliards-fcfa/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T16:21:33+00:00",
+      "id": "4268137e030b794852",
+      "title": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T14:30:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
       "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
     },
     {
-      "id": "62573ed4df908d9c86",
-      "title": "Assurance : le sud-africain Liberty cède Sandton City et d’autres actifs pour 823 millions de dollars",
-      "url": "https://www.financialafrik.com/2026/12/04/assurance-le-sud-africain-liberty-cede-sandton-city-et-dautres-actifs-pour-823-millions-de-dollars/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T16:13:27+00:00",
+      "id": "b3dbcd7a3a71d96190",
+      "title": "\"Singularité\" : quand Anthropic prédit le jour où l'IA n'aura plus besoin des humains",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261217-intelligence-artificielle-singularite-quand-anthropic-predit-le-jour-o%C3%B9-ia-n-aura-plus-besoin-des-humains",
+      "publisher": "France 24 · économie",
+      "published_at": "2026-12-17T14:00:37+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4347,50 +4126,118 @@
       "ticker_matching": "unmatched",
       "classification": "UNVERIFIED_ALERT",
       "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "scope": "INTL",
+      "feed_id": "france24",
+      "feed_url": "https://www.france24.com/fr/economie/rss"
     },
     {
-      "id": "98ce3a9248773b92f9",
-      "title": "Cameroun : l’Etat table sur 3,6% de croissance en 2027",
-      "url": "https://www.financialafrik.com/2026/12/04/cameroun-letat-table-sur-36-de-croissance-en-2027/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T16:05:35+00:00",
+      "id": "15e8520af5cd8c4c2d",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-12-17T14:00:00+00:00",
       "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
-      "id": "eec278671c841c9661",
-      "title": "Titres publics : le Gabon vise 55 milliards de FCFA après une adjudication décevante",
-      "url": "https://www.financialafrik.com/2026/12/04/titres-publics-le-gabon-vise-55-milliards-de-fcfa-apres-une-adjudication-decevante/",
-      "publisher": "Financial Afrik",
-      "published_at": "2026-12-04T16:03:04+00:00",
+      "id": "7794447d64ae6f8f4d",
+      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T13:30:00+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
       "usable_for_score": false,
       "ticker_matching": "unmatched",
       "classification": "UNVERIFIED_ALERT",
-      "category": "economie",
-      "scope": "UNKNOWN",
-      "feed_id": "financialafrik",
-      "feed_url": "https://www.financialafrik.com/feed/"
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
+      "id": "335a9a7f9499b9a270",
+      "title": "Livret A, LEP, compte à terme... Ce que la nouvelle hausse des taux de la BCE va changer pour votre épargne - MoneyVox",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkdtZ0JNOUk1Rk9YT3lON1NyOUJIWGdVcWpxdmlYZVk2MTF1UEQyT2drcGhDaVpOa1Y2TDZwaW1jTFp0RTBvOVNKT181WGt2U0N4c090ZG01RFpsbzRfZlNWVFhvQVRjYjFXSGxWZ2UyWFJWUzFhb2l3N1g2NWJpU0VCMXlHb1hkcHcwbFhSNEFULTV6V2RIRU5udDFhUE9hd25kZ0IzV1Y0TTVhdmZrYndCaGRkUF96Ull5MERIRS1jQ3VqUl8yVnBWc0FpWnZLWXFxbzM1NHV6MFUzNEZRVWJ1NldZeGhaN2c?oc=5",
+      "publisher": "BCE · presse francophone",
+      "published_at": "2026-12-17T13:21:31+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb_presse",
+      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
+    },
+    {
+      "id": "4c90bbcfa4667081a6",
+      "title": "La BCE relève ses taux pour la troisième fois de l'année - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5",
+      "publisher": "BCE · presse francophone",
+      "published_at": "2026-12-17T13:17:31+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb_presse",
+      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
+    },
+    {
+      "id": "1c186776980674c942",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publisher": "BCE · publications",
+      "published_at": "2026-12-17T13:15:00+00:00",
+      "tickers": [],
+      "tier": "S1",
+      "status": "publication institutionnelle, contenu non analysé",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "INSTITUTIONAL_PUBLICATION",
+      "category": "macro",
+      "scope": "INTL",
+      "feed_id": "ecb",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "60d9cbc6cb095c20e7",
+      "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T12:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
     }
   ],
   "macro": {
     "schema_version": 1,
-    "cutoff": "2026-12-04T19:38:30.583519+00:00",
-    "checked_at": "2026-12-04T19:38:18.681513+00:00",
-    "status": "partial",
+    "cutoff": "2026-12-17T16:45:52.884006+00:00",
+    "checked_at": "2026-12-17T16:45:42.646297+00:00",
+    "status": "ok",
     "groups": [
       {
         "title": "Indices actions",
@@ -4399,68 +4246,68 @@
             "ticker": "SP:SPX",
             "name": "S&P 500",
             "unit": "points",
-            "value": 7303.15,
-            "change_pct": -1.3884725586620532,
+            "value": 7157.8,
+            "change_pct": 2.6343259612737486,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:09+00:00",
+            "observed_at": "2026-12-17T16:22:20+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "S&P 500",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/SP-SPX/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "DJ:DJI",
             "name": "Dow Jones",
             "unit": "points",
-            "value": 50880.71,
-            "change_pct": -0.5398297432974368,
+            "value": 48787.84,
+            "change_pct": 1.8186250141391995,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:09+00:00",
+            "observed_at": "2026-12-17T16:22:20+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "Dow Jones Industrial Average",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/DJ-DJI/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "EURONEXT:PX1",
             "name": "CAC 40",
             "unit": "points",
-            "value": 8347.4,
-            "change_pct": -0.2174383396747929,
+            "value": 8077.52,
+            "change_pct": 0.8058205779394683,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T16:35:30+00:00",
+            "observed_at": "2026-12-17T16:21:30+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CAC 40 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/EURONEXT-PX1/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:NI225",
             "name": "Nikkei 225",
             "unit": "points",
-            "value": 59944.51,
-            "change_pct": -2.7027733304246966,
+            "value": 59765.74,
+            "change_pct": 2.985979157681099,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T06:30:01+00:00",
+            "observed_at": "2026-12-17T06:30:01+00:00",
             "currency": "JPY",
             "mode": "streaming",
             "description": "Japan 225 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-NI225/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4472,68 +4319,68 @@
             "ticker": "FX_IDC:USDMAD",
             "name": "USD/MAD",
             "unit": "MAD / USD",
-            "value": 10.1761,
-            "change_pct": 0.0717882149319561,
+            "value": 10.3363,
+            "change_pct": 0.22787215887053272,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:07+00:00",
+            "observed_at": "2026-12-17T16:45:30+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "U.S. DOLLAR / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-USDMAD/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "FX_IDC:EURMAD",
             "name": "EUR/MAD",
             "unit": "MAD / EUR",
-            "value": 11.01,
-            "change_pct": 0.14553392759687117,
+            "value": 11.066,
+            "change_pct": 0.6274438483222774,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:36:33+00:00",
+            "observed_at": "2026-12-17T16:40:43+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "EURO / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-EURMAD/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "CBOE:VIX",
             "name": "VIX",
             "unit": "points",
-            "value": 20.42,
-            "change_pct": 10.61755146262189,
+            "value": 20.92,
+            "change_pct": -11.989903239377357,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:01+00:00",
+            "observed_at": "2026-12-17T16:22:01+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CBOE Volatility Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/CBOE-VIX/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:DXY",
             "name": "Indice dollar",
             "unit": "points",
-            "value": 104.919,
-            "change_pct": -0.1266039675589325,
+            "value": 106.173,
+            "change_pct": -0.3874805321524372,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:02+00:00",
+            "observed_at": "2026-12-17T16:41:34+00:00",
             "currency": "USD",
             "mode": "streaming",
             "description": "U.S. Dollar Currency Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-DXY/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4545,76 +4392,74 @@
             "ticker": "COMEX:GC1!",
             "name": "Or · futures",
             "unit": "USD / once troy",
-            "value": 3809.7,
-            "change_pct": 1.0289320851785972,
+            "value": 3695.8,
+            "change_pct": 1.5664504781796196,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:10+00:00",
+            "observed_at": "2026-12-17T16:45:30+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Gold Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-GC1!/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:BRN1!",
             "name": "Brent · futures",
             "unit": "USD / baril",
-            "value": 91.54,
-            "change_pct": -1.506348181622543,
+            "value": 89.39,
+            "change_pct": 3.724762125783237,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:08+00:00",
+            "observed_at": "2026-12-17T16:45:27+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Brent Crude Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-BRN1!/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "COMEX:HG1!",
             "name": "Cuivre · futures",
             "unit": "USD / livre",
-            "value": 5.668,
-            "change_pct": -0.48283732771486015,
+            "value": 5.4715,
+            "change_pct": 3.3723786132627933,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-04T19:38:00+00:00",
+            "observed_at": "2026-12-17T16:45:27+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Copper Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-HG1!/",
-            "collected_at": "2026-12-04T19:38:18.681513+00:00",
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:ATW1!",
             "name": "Charbon API2 · futures",
             "unit": "USD / tonne",
-            "value": 133.9,
-            "change_pct": -3.146473779385168,
-            "state": "cached",
-            "notice": "Archive conservée après collecte incomplète",
-            "observed_at": "2026-12-04T14:07:07+00:00",
+            "value": 131.25,
+            "change_pct": 0,
+            "state": "observed",
+            "notice": "Dernière observation source",
+            "observed_at": "2026-12-17T10:13:15+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "API2 Rotterdam Coal Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-ATW1!/",
-            "collected_at": "2026-12-04T18:25:38.790895+00:00",
-            "collection_state": "cached"
+            "collected_at": "2026-12-17T16:45:42.646297+00:00",
+            "collection_state": "collected"
           }
         ]
       }
     ],
-    "errors": {
-      "ICEEUR:ATW1!": "Régression ou contradiction au même horodatage ; archive conservée"
-    },
+    "errors": {},
     "role": "Contexte seulement ; NLP 0 %, aucun impact sur les scores"
   },
   "fundamental_coverage": {
@@ -4635,7 +4480,7 @@
     },
     {
       "label": "Dernière clôture disponible",
-      "date": "2026-12-04",
+      "date": "2026-12-17",
       "url": "cloture.html"
     }
   ],
