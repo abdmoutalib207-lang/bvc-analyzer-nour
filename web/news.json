@@ -1,8 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:57:46.675539+00:00",
+  "updated_at": "2026-12-17T17:15:33.180218+00:00",
   "role": "veille uniquement, aucun score NLP",
   "articles": [
+    {
+      "id": "5f39e74be0a5b485ce",
+      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
     {
       "id": "c47c0a0f8d420b5343",
       "title": "Nigéria : l’assurance maladie gagne 7,3 millions d’adhérents en trois ans",

@@ -5,27 +5,27 @@
   "market_session": "2026-12-17",
   "runtime": {
     "timezone": "Africa/Casablanca",
-    "event": "schedule",
+    "event": "workflow_dispatch",
     "slot": "refresh",
-    "label": "Actualisation horaire",
-    "target_time": "16:45",
-    "schedule": "45 10 * * 1-5",
-    "scheduled_at": "2026-12-17T16:45:00+00:00",
+    "label": "Contrôle de clôture entre fournisseurs",
+    "target_time": "17:15",
+    "schedule": null,
+    "scheduled_at": "2026-12-17T17:15:00+00:00",
     "scheduled_at_basis": "watchdog_requested_occurrence",
-    "requested_scheduled_at": "2026-12-17T16:45:00+00:00",
+    "requested_scheduled_at": "2026-12-17T17:15:00+00:00",
     "edition_for": "2026-12-17",
-    "started_at": "2026-12-17T16:57:42+00:00",
-    "built_at": "2026-12-17T16:57:59.512167+00:00",
+    "started_at": "2026-12-17T17:15:28+00:00",
+    "built_at": "2026-12-17T17:15:46.044065+00:00",
     "utc_offset_minutes": 0,
-    "delay_minutes": 12.7,
+    "delay_minutes": 0.5,
     "late": false,
-    "run_id": "50107442121",
-    "commit": "1aa4aefa00d676b35138cc7158a5b1b57b030c50",
-    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/50107442121",
+    "run_id": "50111278016",
+    "commit": "82830c3c4bc4f7ee147d8c816107f332cc763ecf",
+    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/50111278016",
     "collection": {
       "result": "conflict",
       "label": "Nouvelle observation refusée pour conflit",
-      "checked_at": "2026-12-17T16:57:43.018452+00:00",
+      "checked_at": "2026-12-17T17:15:29.127958+00:00",
       "last_session": "2026-12-17",
       "message": "5 bougie(s) divergente(s) non remplacée(s)",
       "conflicts": [
@@ -41,7 +41,7 @@
           "observed": {
             "v": 939
           },
-          "observed_at": "2026-12-17T16:57:43.018452+00:00",
+          "observed_at": "2026-12-17T17:15:29.127958+00:00",
           "source": "https://www.cdgcapitalbourse.ma/api/",
           "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
           "resolution": "pending_review"
@@ -58,7 +58,7 @@
           "observed": {
             "v": 7380
           },
-          "observed_at": "2026-12-17T16:57:43.018452+00:00",
+          "observed_at": "2026-12-17T17:15:29.127958+00:00",
           "source": "https://www.cdgcapitalbourse.ma/api/",
           "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
           "resolution": "pending_review"
@@ -75,7 +75,7 @@
           "observed": {
             "v": 659
           },
-          "observed_at": "2026-12-17T16:57:43.018452+00:00",
+          "observed_at": "2026-12-17T17:15:29.127958+00:00",
           "source": "https://www.cdgcapitalbourse.ma/api/",
           "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
           "resolution": "pending_review"
@@ -92,7 +92,7 @@
           "observed": {
             "v": 384
           },
-          "observed_at": "2026-12-17T16:57:43.018452+00:00",
+          "observed_at": "2026-12-17T17:15:29.127958+00:00",
           "source": "https://www.cdgcapitalbourse.ma/api/",
           "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
           "resolution": "pending_review"
@@ -109,7 +109,7 @@
           "observed": {
             "v": 7124
           },
-          "observed_at": "2026-12-17T16:57:43.018452+00:00",
+          "observed_at": "2026-12-17T17:15:29.127958+00:00",
           "source": "https://www.cdgcapitalbourse.ma/api/",
           "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
           "resolution": "pending_review"
@@ -119,21 +119,21 @@
     },
     "provenance": {
       "source_snapshot_commit": "dd8e89f29f6e6777f783db634a12fcccb3d5088a",
-      "generator_commit": "1aa4aefa00d676b35138cc7158a5b1b57b030c50",
+      "generator_commit": "82830c3c4bc4f7ee147d8c816107f332cc763ecf",
       "publication_commit": null,
       "publication_manifest": "publication.json",
       "publication_commit_status": "resolved_in_artifact_manifest_after_data_commit",
-      "market_snapshot_sha256": "c74ac64215e8db1f7d05a82bcebabb182761ab21ecf023a94b115c61f4b547ad",
+      "market_snapshot_sha256": "b00e21fed7d9c1d8a5193fded9729944c2eee8bd4b0a3005210bd1ded2b211ed",
       "notice": "Le commit de publication est enregistré après sauvegarde des exports. Une construction locale ne prouve pas un déploiement."
     },
     "market_integrity": {
       "status": "partial",
       "session": "2026-12-17",
-      "observed_at": "2026-12-17T16:57:49.149402+00:00",
+      "observed_at": "2026-12-17T17:15:35.636562+00:00",
       "cross_source_verified": false
     }
   },
-  "title": "Actualisation horaire",
+  "title": "Contrôle de clôture entre fournisseurs",
   "intraday": {
     "schema_version": 1,
     "session": "2026-12-01",
@@ -143,12 +143,12 @@
     "rejected": [],
     "timestamp_kind": "collector_observation_not_exchange_timestamp",
     "status": "stale",
-    "age_minutes": 23472.5,
+    "age_minutes": 23490.3,
     "notice": "Point de séance archivé ou trop ancien ; aucun cours intrajournalier frais présenté."
   },
   "edition_status": "published",
   "edition_notice": null,
-  "snapshot_updated": "2026-12-17T16:57:43.018452+00:00",
+  "snapshot_updated": "2026-12-17T17:15:29.127958+00:00",
   "market_status": "closed",
   "coverage": {
     "titles": 81,
@@ -2083,7 +2083,7 @@
             "asof": "2026-12-17",
             "source": "https://www.cdgcapitalbourse.ma/api/",
             "source_datetime": null,
-            "collected_at": "2026-12-17T16:57:49.149402+00:00",
+            "collected_at": "2026-12-17T17:15:35.636562+00:00",
             "status": "price_fields_match_volume_disputed",
             "volume_status": "disputed",
             "cross_source_verified": false
@@ -3681,6 +3681,23 @@
       "feed_url": "https://www.financialafrik.com/feed/"
     },
     {
+      "id": "5f39e74be0a5b485ce",
+      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
       "id": "c47c0a0f8d420b5343",
       "title": "Nigéria : l’assurance maladie gagne 7,3 millions d’adhérents en trois ans",
       "url": "https://www.financialafrik.com/2026/12/17/nigeria-lassurance-maladie-gagne-73-millions-dadherents-en-trois-ans/",
@@ -3839,23 +3856,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkdtZ0JNOUk1Rk9YT3lON1NyOUJIWGdVcWpxdmlYZVk2MTF1UEQyT2drcGhDaVpOa1Y2TDZwaW1jTFp0RTBvOVNKT181WGt2U0N4c090ZG01RFpsbzRfZlNWVFhvQVRjYjFXSGxWZ2UyWFJWUzFhb2l3N1g2NWJpU0VCMXlHb1hkcHcwbFhSNEFULTV6V2RIRU5udDFhUE9hd25kZ0IzV1Y0TTVhdmZrYndCaGRkUF96Ull5MERIRS1jQ3VqUl8yVnBWc0FpWnZLWXFxbzM1NHV6MFUzNEZRVWJ1NldZeGhaN2c?oc=5",
       "publisher": "BCE · presse francophone",
       "published_at": "2026-12-17T13:21:31+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb_presse",
-      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
-    },
-    {
-      "id": "4c90bbcfa4667081a6",
-      "title": "La BCE relève ses taux pour la troisième fois de l'année - Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5",
-      "publisher": "BCE · presse francophone",
-      "published_at": "2026-12-17T13:17:31+00:00",
       "tickers": [],
       "tier": "S2",
       "status": "alerte non vérifiée",
@@ -4105,9 +4105,26 @@
     ],
     "source_url": "https://www.cdgcapitalbourse.ma/Bourse/market",
     "source": "CDG Capital Bourse",
-    "observed_at": "2026-12-17T16:57:46.779621+00:00"
+    "observed_at": "2026-12-17T17:15:33.277069+00:00"
   },
   "context_news": [
+    {
+      "id": "5f39e74be0a5b485ce",
+      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
     {
       "id": "c47c0a0f8d420b5343",
       "title": "Nigéria : l’assurance maladie gagne 7,3 millions d’adhérents en trois ans",
@@ -4296,30 +4313,13 @@
       "scope": "INTL",
       "feed_id": "oilprice",
       "feed_url": "https://oilprice.com/rss/main"
-    },
-    {
-      "id": "335a9a7f9499b9a270",
-      "title": "Livret A, LEP, compte à terme... Ce que la nouvelle hausse des taux de la BCE va changer pour votre épargne - MoneyVox",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkdtZ0JNOUk1Rk9YT3lON1NyOUJIWGdVcWpxdmlYZVk2MTF1UEQyT2drcGhDaVpOa1Y2TDZwaW1jTFp0RTBvOVNKT181WGt2U0N4c090ZG01RFpsbzRfZlNWVFhvQVRjYjFXSGxWZ2UyWFJWUzFhb2l3N1g2NWJpU0VCMXlHb1hkcHcwbFhSNEFULTV6V2RIRU5udDFhUE9hd25kZ0IzV1Y0TTVhdmZrYndCaGRkUF96Ull5MERIRS1jQ3VqUl8yVnBWc0FpWnZLWXFxbzM1NHV6MFUzNEZRVWJ1NldZeGhaN2c?oc=5",
-      "publisher": "BCE · presse francophone",
-      "published_at": "2026-12-17T13:21:31+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb_presse",
-      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
     }
   ],
   "macro": {
     "schema_version": 1,
-    "cutoff": "2026-12-17T16:57:59.512167+00:00",
-    "checked_at": "2026-12-17T16:57:47.653638+00:00",
-    "status": "partial",
+    "cutoff": "2026-12-17T17:15:46.044065+00:00",
+    "checked_at": "2026-12-17T17:15:34.336655+00:00",
+    "status": "ok",
     "groups": [
       {
         "title": "Indices actions",
@@ -4328,34 +4328,34 @@
             "ticker": "SP:SPX",
             "name": "S&P 500",
             "unit": "points",
-            "value": 7164.5,
-            "change_pct": 2.7303959805451052,
+            "value": 7168.57,
+            "change_pct": 2.78875493255024,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:41:35+00:00",
+            "observed_at": "2026-12-17T17:15:25+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "S&P 500",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/SP-SPX/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "DJ:DJI",
             "name": "Dow Jones",
             "unit": "points",
-            "value": 48811.58,
-            "change_pct": 1.8681696170122966,
+            "value": 48870.9,
+            "change_pct": 1.9919685151770588,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:41:35+00:00",
+            "observed_at": "2026-12-17T17:15:25+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "Dow Jones Industrial Average",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/DJ-DJI/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
@@ -4372,7 +4372,7 @@
             "description": "CAC 40 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/EURONEXT-PX1/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
@@ -4389,7 +4389,7 @@
             "description": "Japan 225 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-NI225/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4401,69 +4401,69 @@
             "ticker": "FX_IDC:USDMAD",
             "name": "USD/MAD",
             "unit": "MAD / USD",
-            "value": 10.3366,
-            "change_pct": 0.23078116515399677,
+            "value": 10.3345,
+            "change_pct": 0.2104181211698175,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:57:37+00:00",
+            "observed_at": "2026-12-17T17:15:25+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "U.S. DOLLAR / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-USDMAD/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "FX_IDC:EURMAD",
             "name": "EUR/MAD",
             "unit": "MAD / EUR",
-            "value": 11.058,
-            "change_pct": 0.5546967354733103,
+            "value": 11.059,
+            "change_pct": 0.5637901245794252,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:55:44+00:00",
+            "observed_at": "2026-12-17T17:10:44+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "EURO / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-EURMAD/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "CBOE:VIX",
             "name": "VIX",
             "unit": "points",
-            "value": 20.83,
-            "change_pct": -12.368531762726132,
+            "value": 20.84,
+            "change_pct": -12.326461926798485,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:41:31+00:00",
+            "observed_at": "2026-12-17T17:15:16+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CBOE Volatility Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/CBOE-VIX/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:DXY",
             "name": "Indice dollar",
             "unit": "points",
-            "value": 106.173,
-            "change_pct": -0.3874805321524372,
-            "state": "cached",
-            "notice": "Archive conservée après collecte incomplète",
-            "observed_at": "2026-12-17T16:41:34+00:00",
+            "value": 106.157,
+            "change_pct": -0.40249188448764567,
+            "state": "observed",
+            "notice": "Dernière observation source",
+            "observed_at": "2026-12-17T17:15:24+00:00",
             "currency": "USD",
             "mode": "streaming",
             "description": "U.S. Dollar Currency Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-DXY/",
-            "collected_at": "2026-12-17T16:45:42.646297+00:00",
-            "collection_state": "cached"
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collection_state": "collected"
           }
         ]
       },
@@ -4474,51 +4474,51 @@
             "ticker": "COMEX:GC1!",
             "name": "Or · futures",
             "unit": "USD / once troy",
-            "value": 3694.8,
-            "change_pct": 1.538968890843135,
+            "value": 3707.1,
+            "change_pct": 1.8769924150818875,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:57:36+00:00",
+            "observed_at": "2026-12-17T17:15:25+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Gold Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-GC1!/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:BRN1!",
             "name": "Brent · futures",
             "unit": "USD / baril",
-            "value": 89.56,
-            "change_pct": 3.922023671385467,
+            "value": 89.42,
+            "change_pct": 3.759572986771867,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:57:37+00:00",
+            "observed_at": "2026-12-17T17:15:22+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Brent Crude Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-BRN1!/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "COMEX:HG1!",
             "name": "Cuivre · futures",
             "unit": "USD / livre",
-            "value": 5.466,
-            "change_pct": 3.268467787644059,
+            "value": 5.48,
+            "change_pct": 3.5329680710372244,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T16:57:35+00:00",
+            "observed_at": "2026-12-17T17:15:21+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Copper Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-HG1!/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           },
           {
@@ -4535,15 +4535,13 @@
             "description": "API2 Rotterdam Coal Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-ATW1!/",
-            "collected_at": "2026-12-17T16:57:47.653638+00:00",
+            "collected_at": "2026-12-17T17:15:34.336655+00:00",
             "collection_state": "collected"
           }
         ]
       }
     ],
-    "errors": {
-      "TVC:DXY": "Régression ou contradiction au même horodatage ; archive conservée"
-    },
+    "errors": {},
     "role": "Contexte seulement ; NLP 0 %, aucun impact sur les scores"
   },
   "fundamental_coverage": {
