@@ -1,8 +1,61 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:45:41.779310+00:00",
+  "updated_at": "2026-12-17T16:57:46.675539+00:00",
   "role": "veille uniquement, aucun score NLP",
   "articles": [
+    {
+      "id": "c47c0a0f8d420b5343",
+      "title": "Nigéria : l’assurance maladie gagne 7,3 millions d’adhérents en trois ans",
+      "url": "https://www.financialafrik.com/2026/12/17/nigeria-lassurance-maladie-gagne-73-millions-dadherents-en-trois-ans/",
+      "publisher": "Financial Afrik",
+      "published_at": "2026-12-17T16:56:48+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "UNKNOWN",
+      "feed_id": "financialafrik",
+      "feed_url": "https://www.financialafrik.com/feed/"
+    },
+    {
+      "id": "551cce8ff5a307200b",
+      "title": "Pepkor obtient une autorisation réglementaire pour lancer sa banque en Afrique du Sud",
+      "url": "https://www.financialafrik.com/2026/12/17/pepkor-obtient-une-autorisation-reglementaire-pour-lancer-sa-banque-en-afrique-du-sud/",
+      "publisher": "Financial Afrik",
+      "published_at": "2026-12-17T16:53:50+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "UNKNOWN",
+      "feed_id": "financialafrik",
+      "feed_url": "https://www.financialafrik.com/feed/"
+    },
+    {
+      "id": "d84e6768d3f42c6a19",
+      "title": "Maroc : Aradei Capital s’offre AnfaPlace et renforce son portefeuille à Casablanca",
+      "url": "https://www.financialafrik.com/2026/12/17/maroc-aradei-capital-soffre-anfaplace-et-renforce-son-portefeuille-a-casablanca/",
+      "publisher": "Financial Afrik",
+      "published_at": "2026-12-17T16:52:04+00:00",
+      "tickers": [
+        "ARD"
+      ],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "issuer_name_or_official_filename",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "economie",
+      "scope": "MAROC",
+      "feed_id": "financialafrik",
+      "feed_url": "https://www.financialafrik.com/feed/"
+    },
     {
       "id": "0b1cffa0bc083fcf47",
       "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
