@@ -7,133 +7,47 @@
     "timezone": "Africa/Casablanca",
     "event": "workflow_dispatch",
     "slot": "refresh",
-    "label": "Contrôle de clôture entre fournisseurs",
-    "target_time": "17:15",
+    "label": "Actualisation horaire",
+    "target_time": "17:45",
     "schedule": null,
-    "scheduled_at": "2026-12-17T17:15:00+00:00",
+    "scheduled_at": "2026-12-17T17:45:00+00:00",
     "scheduled_at_basis": "watchdog_requested_occurrence",
-    "requested_scheduled_at": "2026-12-17T17:15:00+00:00",
+    "requested_scheduled_at": "2026-12-17T17:45:00+00:00",
     "edition_for": "2026-12-17",
-    "started_at": "2026-12-17T17:15:28+00:00",
-    "built_at": "2026-12-17T17:15:46.044065+00:00",
+    "started_at": "2026-12-17T17:45:34+00:00",
+    "built_at": "2026-12-17T17:45:55.180660+00:00",
     "utc_offset_minutes": 0,
-    "delay_minutes": 0.5,
+    "delay_minutes": 0.6,
     "late": false,
-    "run_id": "50111278016",
-    "commit": "82830c3c4bc4f7ee147d8c816107f332cc763ecf",
-    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/50111278016",
+    "run_id": "50117518603",
+    "commit": "29eb373c28a45bf044d56bbccfa688ae105e2165",
+    "run_url": "https://github.com/abdmoutalib207-lang/bvc-analyzer-nour/actions/runs/50117518603",
     "collection": {
-      "result": "conflict",
-      "label": "Nouvelle observation refusée pour conflit",
-      "checked_at": "2026-12-17T17:15:29.127958+00:00",
+      "result": "unchanged",
+      "label": "Aucune nouveauté",
+      "checked_at": "2026-12-17T17:45:35.650658+00:00",
       "last_session": "2026-12-17",
-      "message": "5 bougie(s) divergente(s) non remplacée(s)",
-      "conflicts": [
-        {
-          "symbol": "HAL",
-          "session": "2026-12-17",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 989
-          },
-          "observed": {
-            "v": 939
-          },
-          "observed_at": "2026-12-17T17:15:29.127958+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "CIM",
-          "session": "2026-12-17",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 8880
-          },
-          "observed": {
-            "v": 7380
-          },
-          "observed_at": "2026-12-17T17:15:29.127958+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "CMGP",
-          "session": "2026-12-17",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 848
-          },
-          "observed": {
-            "v": 659
-          },
-          "observed_at": "2026-12-17T17:15:29.127958+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "FNB",
-          "session": "2026-12-17",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 434
-          },
-          "observed": {
-            "v": 384
-          },
-          "observed_at": "2026-12-17T17:15:29.127958+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        },
-        {
-          "symbol": "MNG",
-          "session": "2026-12-17",
-          "fields": [
-            "v"
-          ],
-          "retained": {
-            "v": 7139
-          },
-          "observed": {
-            "v": 7124
-          },
-          "observed_at": "2026-12-17T17:15:29.127958+00:00",
-          "source": "https://www.cdgcapitalbourse.ma/api/",
-          "reason": "Écrasement automatique interdit ; rapprochement documentaire requis",
-          "resolution": "pending_review"
-        }
-      ],
-      "fully_validated": false
+      "message": "Aucune nouvelle séance vérifiée",
+      "conflicts": [],
+      "fully_validated": true
     },
     "provenance": {
       "source_snapshot_commit": "dd8e89f29f6e6777f783db634a12fcccb3d5088a",
-      "generator_commit": "82830c3c4bc4f7ee147d8c816107f332cc763ecf",
+      "generator_commit": "29eb373c28a45bf044d56bbccfa688ae105e2165",
       "publication_commit": null,
       "publication_manifest": "publication.json",
       "publication_commit_status": "resolved_in_artifact_manifest_after_data_commit",
-      "market_snapshot_sha256": "b00e21fed7d9c1d8a5193fded9729944c2eee8bd4b0a3005210bd1ded2b211ed",
+      "market_snapshot_sha256": "31caa2a237a31d480edee531c294894e65aa3c8b1ae13cb2a3b04b076a56da41",
       "notice": "Le commit de publication est enregistré après sauvegarde des exports. Une construction locale ne prouve pas un déploiement."
     },
     "market_integrity": {
       "status": "partial",
       "session": "2026-12-17",
-      "observed_at": "2026-12-17T17:15:35.636562+00:00",
+      "observed_at": "2026-12-17T17:45:42.314182+00:00",
       "cross_source_verified": false
     }
   },
-  "title": "Contrôle de clôture entre fournisseurs",
+  "title": "Actualisation horaire",
   "intraday": {
     "schema_version": 1,
     "session": "2026-12-01",
@@ -143,17 +57,17 @@
     "rejected": [],
     "timestamp_kind": "collector_observation_not_exchange_timestamp",
     "status": "stale",
-    "age_minutes": 23490.3,
+    "age_minutes": 23520.4,
     "notice": "Point de séance archivé ou trop ancien ; aucun cours intrajournalier frais présenté."
   },
   "edition_status": "published",
   "edition_notice": null,
-  "snapshot_updated": "2026-12-17T17:15:29.127958+00:00",
+  "snapshot_updated": "2026-12-17T17:45:35.650658+00:00",
   "market_status": "closed",
   "coverage": {
     "titles": 81,
-    "quoted_session": 62,
-    "observable": 60
+    "quoted_session": 67,
+    "observable": 65
   },
   "index": {
     "value": 16166.2629,
@@ -163,7 +77,7 @@
     "variation_points": 46.67,
     "ytd_pct": -14.22
   },
-  "market_summary": "Le MASI clôture à 16 166,26 points (0,29 %), soit 46,67 points par rapport à la clôture précédente. Fourchette de séance : 16 107,48 à 16 200,23 points. 26 valeurs en baisse, 30 en hausse et 14 inchangées parmi les 70 valeurs échangées recensées. Volume échangé : 238,65 MDH.",
+  "market_summary": "Le MASI clôture à 16 166,26 points (0,29 %), soit 46,67 points par rapport à la clôture précédente. Fourchette de séance : 16 107,48 à 16 200,23 points. 26 valeurs en baisse, 30 en hausse et 14 inchangées parmi les 70 valeurs échangées recensées. Volume échangé : 240,64 MDH.",
   "index_notice": null,
   "focus": [
     {
@@ -1690,26 +1604,29 @@
     {
       "symbol": "CMGP",
       "name": "CMGP Group",
-      "price": null,
+      "price": 246.5,
       "asof": "2026-12-17",
-      "data_status": "INDISPONIBLE",
-      "score": null,
-      "score_state": "NON_CALCULABLE",
-      "support": null,
-      "resistance": null,
-      "rsi": null,
-      "activity": null,
-      "scenario": "Données insuffisantes pour établir des niveaux",
-      "issues": [
-        "Cotation ou volume non rapproché ; aucune source choisie arbitrairement"
-      ],
+      "data_status": "OBSERVABLE",
+      "score": 32.5,
+      "score_state": "CALCULABLE",
+      "support": 250.0,
+      "resistance": 291.0,
+      "rsi": 36.12,
+      "activity": 0.21,
+      "scenario": "Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future",
+      "issues": [],
       "intraday_quote": null,
       "reading": {
         "change_pct": -4.09,
         "previous_session": "2026-12-04",
         "relative_masi_pp": -4.38,
         "paragraphs": [
-          "Donnée absente, ancienne ou suspendue : aucune lecture de la séance courante n’est attribuée à ce titre."
+          "Le titre sous-performe le MASI de 4,38 point(s) sur la même séance. Cette comparaison mesure la résistance relative de la séance, pas une accumulation institutionnelle.",
+          "Clôture sous la moyenne à 20 et 50 séances : la structure reste fragile sur ces horizons.",
+          "Le plancher des 20 séances précédentes, 250,00 MAD, est rompu. Il devient un niveau de reconquête ; il n’est plus présenté comme un support qui tient. La borne haute de référence reste 291,00 MAD.",
+          "RSI 14 à 36,12 : momentum inférieur au seuil neutre de 50.",
+          "Quantité échangée : 0,21 fois la médiane des 20 séances précédentes. le volume seul ne permet pas de distinguer absorption, distribution ou achats institutionnels.",
+          "Liquidité robuste estimée hors cinq plus fortes séances : 0,98 MDH, contre 1,07 MDH de médiane. Montants estimés par clôture × quantité ; carnet et glissement non observés."
         ],
         "fundamental": {
           "source": "relevé documentaire référencé, non certifié par cet import",
@@ -1894,8 +1811,7 @@
           "dividend_yield_pct": null,
           "earnings_mmad": 244.010766,
           "warnings": [
-            "CMGP : contradiction interne entre le compte de résultat p.68 (RNPG 244,010766 MMAD ; BPA 14,35) et la note 17 p.76 (252,754943 MMAD ; BPA 14,87). Le total consolidé ne remplace pas le RNPG. La note publie 17 000 900 actions moyennes ; BPA et PER restent suspendus en attente de rapprochement.",
-            "Ratios au cours publié du 2026-12-17 ; volumes de cette séance à vérifier."
+            "CMGP : contradiction interne entre le compte de résultat p.68 (RNPG 244,010766 MMAD ; BPA 14,35) et la note 17 p.76 (252,754943 MMAD ; BPA 14,87). Le total consolidé ne remplace pas le RNPG. La note publie 17 000 900 actions moyennes ; BPA et PER restent suspendus en attente de rapprochement."
           ],
           "accounting_basis": "consolidé IFRS",
           "currency": "MAD",
@@ -2077,16 +1993,6 @@
               "tolerance_mmad": null
             },
             "automatic_extraction_certified": false
-          },
-          "quote_valuation": {
-            "price": 246.5,
-            "asof": "2026-12-17",
-            "source": "https://www.cdgcapitalbourse.ma/api/",
-            "source_datetime": null,
-            "collected_at": "2026-12-17T17:15:35.636562+00:00",
-            "status": "price_fields_match_volume_disputed",
-            "volume_status": "disputed",
-            "cross_source_verified": false
           }
         },
         "checkpoint": "Mix d’activité, marge, BFR et financement de la croissance.",
@@ -2094,16 +2000,16 @@
         "liquidity": {
           "window_sessions": 20,
           "active_sessions": 20,
-          "median_shares": null,
-          "median_turnover_mad_estimated": null,
-          "median_turnover_ex_top5_mad_estimated": null,
-          "capacity_shares_per_session_at_10pct": null,
-          "exit_days_at_10pct": null,
+          "median_shares": 4099.0,
+          "median_turnover_mad_estimated": 1070964.95,
+          "median_turnover_ex_top5_mad_estimated": 980769.6,
+          "capacity_shares_per_session_at_10pct": 409.9,
+          "exit_days_at_10pct": 3,
           "scenario_shares": 1000,
-          "ready": false,
+          "ready": true,
           "post_resume_only": false
         },
-        "turnover_mad": null
+        "turnover_mad": 206973.15
       },
       "publications": []
     },
@@ -3681,6 +3587,23 @@
       "feed_url": "https://www.financialafrik.com/feed/"
     },
     {
+      "id": "2b2835402eb6aeace4",
+      "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T17:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
+    {
       "id": "5f39e74be0a5b485ce",
       "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
       "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
@@ -3849,23 +3772,6 @@
       "scope": "INTL",
       "feed_id": "oilprice",
       "feed_url": "https://oilprice.com/rss/main"
-    },
-    {
-      "id": "335a9a7f9499b9a270",
-      "title": "Livret A, LEP, compte à terme... Ce que la nouvelle hausse des taux de la BCE va changer pour votre épargne - MoneyVox",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNkdtZ0JNOUk1Rk9YT3lON1NyOUJIWGdVcWpxdmlYZVk2MTF1UEQyT2drcGhDaVpOa1Y2TDZwaW1jTFp0RTBvOVNKT181WGt2U0N4c090ZG01RFpsbzRfZlNWVFhvQVRjYjFXSGxWZ2UyWFJWUzFhb2l3N1g2NWJpU0VCMXlHb1hkcHcwbFhSNEFULTV6V2RIRU5udDFhUE9hd25kZ0IzV1Y0TTVhdmZrYndCaGRkUF96Ull5MERIRS1jQ3VqUl8yVnBWc0FpWnZLWXFxbzM1NHV6MFUzNEZRVWJ1NldZeGhaN2c?oc=5",
-      "publisher": "BCE · presse francophone",
-      "published_at": "2026-12-17T13:21:31+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "macro",
-      "scope": "INTL",
-      "feed_id": "ecb_presse",
-      "feed_url": "https://news.google.com/rss/search?q=BCE%20taux%20directeur%20zone%20euro%20politique%20mon%C3%A9taire&hl=fr&gl=MA&ceid=MA:fr"
     }
   ],
   "news_role": "veille uniquement",
@@ -3874,7 +3780,7 @@
       "Le MASI termine à 16 166,26 points (0,29 %). La direction de cette séance est haussière.",
       "26 valeurs baissent, 30 progressent et 14 sont inchangées sur 70 traitées. Les baisses représentent 37,14 % de cette couverture. La largeur de marché reste partagée.",
       "L’indice se situe à 63,37 % de l’amplitude au-dessus du plus bas (16 107,48), pour un plus haut de 16 200,23 points. La position dans la fourchette décrit la séance ; elle ne prédit pas la suivante.",
-      "Le relevé de marché totalise 238,65 MDH. Aucune comparaison avec le volume de la veille n’est publiée sans un relevé de même périmètre ; une hausse des volumes n’est donc pas supposée.",
+      "Le relevé de marché totalise 240,64 MDH. Aucune comparaison avec le volume de la veille n’est publiée sans un relevé de même périmètre ; une hausse des volumes n’est donc pas supposée.",
       "L’indice passe sous le plus bas des 20 clôtures précédentes, 16 390,89 points. Cette référence devient une zone à reconquérir. Il ne s’agit pas d’un support intrajournalier."
     ],
     "levels": {
@@ -4051,7 +3957,7 @@
         "change_pct": -9.06
       }
     ],
-    "ranking_coverage": 56,
+    "ranking_coverage": 61,
     "flows": [
       {
         "symbol": "ATW",
@@ -4097,7 +4003,7 @@
       "RDS : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 160.0 / 181.0 MAD).",
       "TGCC : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 555.1 / 674.0 MAD).",
       "SGTM : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 517.0 / 642.0 MAD).",
-      "CMGP : Données insuffisantes pour établir des niveaux.",
+      "CMGP : Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future (références 250.0 / 291.0 MAD).",
       "MSA : Surveiller la tenue du support et le franchissement confirmé de la résistance (références 725.0 / 814.0 MAD).",
       "SMI : Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future (références 3561.0 / 5629.0 MAD).",
       "T2S : Clôture sous le support de référence ; vérifier une éventuelle reconquête, sans présumer de sa direction future (références 192.0 / 225.5 MAD).",
@@ -4105,9 +4011,26 @@
     ],
     "source_url": "https://www.cdgcapitalbourse.ma/Bourse/market",
     "source": "CDG Capital Bourse",
-    "observed_at": "2026-12-17T17:15:33.277069+00:00"
+    "observed_at": "2026-12-17T17:45:39.585564+00:00"
   },
   "context_news": [
+    {
+      "id": "2b2835402eb6aeace4",
+      "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
+      "publisher": "OilPrice",
+      "published_at": "2026-12-17T17:30:00+00:00",
+      "tickers": [],
+      "tier": "S2",
+      "status": "alerte non vérifiée",
+      "usable_for_score": false,
+      "ticker_matching": "unmatched",
+      "classification": "UNVERIFIED_ALERT",
+      "category": "commodites",
+      "scope": "INTL",
+      "feed_id": "oilprice",
+      "feed_url": "https://oilprice.com/rss/main"
+    },
     {
       "id": "5f39e74be0a5b485ce",
       "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
@@ -4296,29 +4219,12 @@
       "scope": "INTL",
       "feed_id": "ecb",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "7794447d64ae6f8f4d",
-      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
-      "publisher": "OilPrice",
-      "published_at": "2026-12-17T13:30:00+00:00",
-      "tickers": [],
-      "tier": "S2",
-      "status": "alerte non vérifiée",
-      "usable_for_score": false,
-      "ticker_matching": "unmatched",
-      "classification": "UNVERIFIED_ALERT",
-      "category": "commodites",
-      "scope": "INTL",
-      "feed_id": "oilprice",
-      "feed_url": "https://oilprice.com/rss/main"
     }
   ],
   "macro": {
     "schema_version": 1,
-    "cutoff": "2026-12-17T17:15:46.044065+00:00",
-    "checked_at": "2026-12-17T17:15:34.336655+00:00",
+    "cutoff": "2026-12-17T17:45:55.180660+00:00",
+    "checked_at": "2026-12-17T17:45:40.578418+00:00",
     "status": "ok",
     "groups": [
       {
@@ -4328,34 +4234,34 @@
             "ticker": "SP:SPX",
             "name": "S&P 500",
             "unit": "points",
-            "value": 7168.57,
-            "change_pct": 2.78875493255024,
+            "value": 7169.57,
+            "change_pct": 2.8030937413967116,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:25+00:00",
+            "observed_at": "2026-12-17T17:45:35+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "S&P 500",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/SP-SPX/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "DJ:DJI",
             "name": "Dow Jones",
             "unit": "points",
-            "value": 48870.9,
-            "change_pct": 1.9919685151770588,
+            "value": 48845.65,
+            "change_pct": 1.9392725917336964,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:25+00:00",
+            "observed_at": "2026-12-17T17:45:35+00:00",
             "currency": null,
             "mode": "delayed_streaming_600",
             "description": "Dow Jones Industrial Average",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/DJ-DJI/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
@@ -4372,7 +4278,7 @@
             "description": "CAC 40 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/EURONEXT-PX1/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
@@ -4389,7 +4295,7 @@
             "description": "Japan 225 Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-NI225/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4401,68 +4307,68 @@
             "ticker": "FX_IDC:USDMAD",
             "name": "USD/MAD",
             "unit": "MAD / USD",
-            "value": 10.3345,
-            "change_pct": 0.2104181211698175,
+            "value": 10.3295,
+            "change_pct": 0.16193468311225043,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:25+00:00",
+            "observed_at": "2026-12-17T17:45:35+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "U.S. DOLLAR / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-USDMAD/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "FX_IDC:EURMAD",
             "name": "EUR/MAD",
             "unit": "MAD / EUR",
-            "value": 11.059,
-            "change_pct": 0.5637901245794252,
+            "value": 11.065,
+            "change_pct": 0.6183504592161463,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:10:44+00:00",
+            "observed_at": "2026-12-17T17:40:45+00:00",
             "currency": "MAD",
             "mode": "streaming",
             "description": "EURO / MOROCCAN DIRHAM",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/FX_IDC-EURMAD/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "CBOE:VIX",
             "name": "VIX",
             "unit": "points",
-            "value": 20.84,
-            "change_pct": -12.326461926798485,
+            "value": 20.69,
+            "change_pct": -12.957509465713077,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:16+00:00",
+            "observed_at": "2026-12-17T17:44:01+00:00",
             "currency": null,
             "mode": "delayed_streaming_900",
             "description": "CBOE Volatility Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/CBOE-VIX/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "TVC:DXY",
             "name": "Indice dollar",
             "unit": "points",
-            "value": 106.157,
-            "change_pct": -0.40249188448764567,
+            "value": 106.187,
+            "change_pct": -0.3743455988591381,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:24+00:00",
+            "observed_at": "2026-12-17T17:45:34+00:00",
             "currency": "USD",
             "mode": "streaming",
             "description": "U.S. Dollar Currency Index",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/TVC-DXY/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           }
         ]
@@ -4474,51 +4380,51 @@
             "ticker": "COMEX:GC1!",
             "name": "Or · futures",
             "unit": "USD / once troy",
-            "value": 3707.1,
-            "change_pct": 1.8769924150818875,
+            "value": 3718.5,
+            "change_pct": 2.1902825107178137,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:25+00:00",
+            "observed_at": "2026-12-17T17:45:34+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Gold Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-GC1!/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "ICEEUR:BRN1!",
             "name": "Brent · futures",
             "unit": "USD / baril",
-            "value": 89.42,
-            "change_pct": 3.759572986771867,
+            "value": 89.04,
+            "change_pct": 3.318635414249245,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:22+00:00",
+            "observed_at": "2026-12-17T17:45:29+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Brent Crude Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-BRN1!/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
             "ticker": "COMEX:HG1!",
             "name": "Cuivre · futures",
             "unit": "USD / livre",
-            "value": 5.48,
-            "change_pct": 3.5329680710372244,
+            "value": 5.4845,
+            "change_pct": 3.617986019270727,
             "state": "observed",
             "notice": "Dernière observation source",
-            "observed_at": "2026-12-17T17:15:21+00:00",
+            "observed_at": "2026-12-17T17:45:32+00:00",
             "currency": "USD",
             "mode": "delayed_streaming_600",
             "description": "Copper Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/COMEX-HG1!/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           },
           {
@@ -4535,7 +4441,7 @@
             "description": "API2 Rotterdam Coal Futures",
             "source": "TradingView — scanner public",
             "source_url": "https://www.tradingview.com/symbols/ICEEUR-ATW1!/",
-            "collected_at": "2026-12-17T17:15:34.336655+00:00",
+            "collected_at": "2026-12-17T17:45:40.578418+00:00",
             "collection_state": "collected"
           }
         ]
