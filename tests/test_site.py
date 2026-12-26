@@ -104,7 +104,8 @@ class VisibleMarketSite(unittest.TestCase):
         self.assertEqual(bars[-1], [latest[k] for k in ('d','o','h','l','c','v')])
         self.assertLessEqual(len(bars), len(self.fixture["records"]["ADI"]["candles"]))
         cmt = self.fixture["records"]["CMT"]
-        recent = cmt["candles"][-cmt["sessions_since_resume"]]["d"]
+        recent = (cmt["candles"][-cmt["sessions_since_resume"]]["d"]
+                  if cmt.get('resumed_recently') else '')
         self.assertIn(f'data-indicator-since="{recent}"',
                       (self.output / "titres/CMT.html").read_text())
         self.assertNotIn('data-indicator="rsi"',

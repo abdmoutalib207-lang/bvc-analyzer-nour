@@ -99,3 +99,8 @@ briefings archivés ; un relevé provisoire ne devient pas une clôture.
 - Reprise LPH / PR #45 : contrôle navigateur du sigle sans logo corrigé ;
   une nouvelle observation intraday fournit une preuve liée au snapshot de
   81 titres. Voir le dossier LPH et la leçon unverified_issuer_logo_browser_contract.
+
+- Actualisation du 26 décembre : `docs/refresh-2026-12-26.md`. Reprise du
+  principal figé en lecture seule, ajout de séances absentes sans écrasement,
+  faits complémentaires sous contrôle documentaire. Les tests ne doivent pas
+  figer CMT éternellement dans son état temporaire de reprise récente.

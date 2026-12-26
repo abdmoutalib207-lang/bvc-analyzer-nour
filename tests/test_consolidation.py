@@ -189,10 +189,15 @@ class Consolidation(unittest.TestCase):
             result = history_readiness(row)
             self.assertEqual(result['state'], row['decision'])
             self.assertEqual(result['last_close'], row['asof'])
-        cmt = history_readiness(self.data['symbols']['CMT'])
+        row = copy.deepcopy(self.data['symbols']['CMT'])
+        row['quality'] = {'usable_close_bars': 300}
+        row['technical'] = {'sessions': 20, 'limited_by_resumption': True}
+        cmt = history_readiness(row)
         self.assertTrue(cmt['post_resume_only'])
         self.assertLess(cmt['indicator_sessions'], cmt['validated_close_sessions'])
         self.assertIn('post-reprise', cmt['label'])
+        row['technical'] = {'sessions': 300, 'limited_by_resumption': False}
+        self.assertFalse(history_readiness(row)['post_resume_only'])
 
     def test_historical_conflicts_are_visible_and_not_invented(self):
         health={'result':'conflict','details':{'conflicts':[{'symbol':'BOA','session':'2026-10-16','fields':['v']}]}}
