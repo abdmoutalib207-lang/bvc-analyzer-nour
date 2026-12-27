@@ -4,6 +4,11 @@ from copy import deepcopy
 from datetime import datetime
 from pathlib import Path
 import unittest
+import subprocess
+import sys
+import tempfile
+from nour.engine import build_report
+from nour.research import enrich
 
 from nour.engine import analyze
 from nour.issuer_status import apply_status
@@ -56,3 +61,28 @@ class DecemberListings(unittest.TestCase):
         updated,_=import_session(fixture,[line,active],self.codes,minimum=1,now=datetime(2026,12,28,17,tzinfo=CASABLANCA))
         self.assertEqual(updated['records']['LBV'],fixture['records']['LBV'])
         self.assertEqual(updated['records']['LBG']['price'],5001)
+
+    def test_independent_cli_audits_the_same_dated_radiation_contract(self):
+        # A nonempty archive and documentary status must not make the
+        # independent audit expect observations refused by the report.
+        fixture=deepcopy(self.snapshot)
+        fixture['symbols']=['LBV'];fixture['records']={'LBV':fixture['records']['LBV']}
+        date='2026-12-27'
+        effective=apply_status(fixture,self.registry,date)
+        report=build_report(effective,date)
+        report['masi_history']={b['d']:b['c'] for b in effective['records']['LBV']['candles']}
+        enrich(report,effective)
+        self.assertTrue(all(h['observations']==0 for h in report['results'][0]['historical_statistics']['horizons']))
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            (p/'snapshot.json').write_text(json.dumps(fixture))
+            (p/'report.json').write_text(json.dumps(report))
+            command=[sys.executable,str(ROOT/'tools/audit_calculations.py'),'--snapshot',str(p/'snapshot.json'),'--report',str(p/'report.json')]
+            success=subprocess.run(command,capture_output=True,text=True)
+            self.assertEqual(success.returncode,0,success.stdout+success.stderr)
+            # A forged observation must still be detected.
+            report['results'][0]['historical_statistics']['horizons'][0]['observations']=1
+            (p/'report.json').write_text(json.dumps(report))
+            failure=subprocess.run(command,capture_output=True,text=True)
+            self.assertNotEqual(failure.returncode,0)
+            self.assertTrue(any(x['metric']=='statistics.1.observations' for x in json.loads(failure.stdout)['failures']))
