@@ -12,8 +12,14 @@
       "label": "Cotation suspendue · dossier historique",
       "reason": "Diac Salaf : retrait d’agrément en 2013, dossier de liquidation et absence de transactions dans les exports disponibles. Les comptes récents ne sont pas un chantier de collecte ordinaire. Une suspension ne constitue pas, à elle seule, une preuve de radiation.",
       "sources": [
-        {"label": "Bourse de Casablanca · DIS · avis de suspension", "url": "https://www.casablanca-bourse.com/en/live-market/instruments/DIS"},
-        {"label": "AMMC · communiqué Diac Salaf · mars 2013", "url": "https://www.ammc.ma/sites/default/files/CP_CDVM_Diac_Salaf_20130304.pdf"}
+        {
+          "label": "Bourse de Casablanca · DIS · avis de suspension",
+          "url": "https://www.casablanca-bourse.com/en/live-market/instruments/DIS"
+        },
+        {
+          "label": "AMMC · communiqué Diac Salaf · mars 2013",
+          "url": "https://www.ammc.ma/sites/default/files/CP_CDVM_Diac_Salaf_20130304.pdf"
+        }
       ]
     },
     "DLM": {
@@ -25,9 +31,18 @@
       "label": "Cotation suspendue · dossier historique",
       "reason": "DLM : demande de liquidation annoncée en novembre 2022, cotation suspendue et absence de transactions dans les exports disponibles. Derniers comptes identifiés : exercice 2021. Ne pas présenter cette absence comme un simple oubli de traitement ni assimiler automatiquement suspension et radiation.",
       "sources": [
-        {"label": "Bourse de Casablanca · DLM · avis de suspension", "url": "https://www.casablanca-bourse.com/fr/live-market/instruments/DLM"},
-        {"label": "AMMC · DLM · comptes 2021", "url": "https://www.ammc.ma/sites/default/files/DLM_2021.pdf"},
-        {"label": "AMMC · DLM · communiqué novembre 2022", "url": "https://www.ammc.ma/sites/default/files/CP_DLM_post_CA_10_11_22.pdf"}
+        {
+          "label": "Bourse de Casablanca · DLM · avis de suspension",
+          "url": "https://www.casablanca-bourse.com/fr/live-market/instruments/DLM"
+        },
+        {
+          "label": "AMMC · DLM · comptes 2021",
+          "url": "https://www.ammc.ma/sites/default/files/DLM_2021.pdf"
+        },
+        {
+          "label": "AMMC · DLM · communiqué novembre 2022",
+          "url": "https://www.ammc.ma/sites/default/files/CP_DLM_post_CA_10_11_22.pdf"
+        }
       ]
     },
     "IBM": {
@@ -39,8 +54,35 @@
       "label": "Cotation suivie · publications financières anciennes",
       "reason": "IB Maroc cote encore dans le relevé du 16 octobre 2026. Les derniers comptes identifiés couvrent 2022 et le S1 2023 ; aucun compte annuel 2025 identifié dans le catalogue consulté. Le communiqué de janvier 2023 mentionne une demande de redressement judiciaire. Les documents anciens ne peuvent pas remplacer les comptes annuels 2025 pour calculer un PER actuel.",
       "sources": [
-        {"label": "AMMC · IB Maroc · comptes 2022 et S1 2023", "url": "https://www.ammc.ma/sites/default/files/IB_Maroc_2022_S1_23.pdf"},
-        {"label": "AMMC · IB Maroc · communiqué janvier 2023", "url": "https://www.ammc.ma/sites/default/files/CP_IB_Maroc_redressement_judiciaire.pdf"}
+        {
+          "label": "AMMC · IB Maroc · comptes 2022 et S1 2023",
+          "url": "https://www.ammc.ma/sites/default/files/IB_Maroc_2022_S1_23.pdf"
+        },
+        {
+          "label": "AMMC · IB Maroc · communiqué janvier 2023",
+          "url": "https://www.ammc.ma/sites/default/files/CP_IB_Maroc_redressement_judiciaire.pdf"
+        }
+      ]
+    },
+    "LBV": {
+      "trading_status": "delisted",
+      "effective_date": "2026-12-15",
+      "observed_asof": "2026-12-15",
+      "source_commit": "bf0d2db5d0f1ebf7d04526238b14642aebc912ed",
+      "current_documents_expected": false,
+      "reporting_status": "archival_only",
+      "label": "Radiation · dossier historique",
+      "reason": "Radiation de Label’Vie après fusion-absorption lors de l’admission de Label Vie Groupe (LBG) le 15 décembre 2026. Échange de 11 LBV contre 8 LBG. Les historiques et les comptes des deux émetteurs restent distincts.",
+      "successor": "LBG",
+      "sources": [
+        {
+          "label": "Bourse de Casablanca · calendrier et radiation",
+          "url": "https://www.casablanca-bourse.com/sites/default/files/bulletins/2026-12/fr/Instructions_20261217.pdf#page=38"
+        },
+        {
+          "label": "Prospectus Retail Holding · modalités d’échange",
+          "url": "https://www.casablanca-bourse.com/sites/default/files/communiques-officiels/2026/11/retail-holding_ipo_035_2026.pdf#page=31"
+        }
       ]
     }
   }

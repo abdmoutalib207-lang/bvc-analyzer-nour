@@ -113,6 +113,8 @@ def import_session(fixture, lines, code_map, now=None, minimum=20):
         ticker = inverse.get(str(line.get("Symbol") or "").strip().upper())
         if ticker not in fixture["records"]:
             continue
+        if fixture["records"][ticker].get("delisted_on", "9999-12-31") <= today:
+            continue
         if ticker in seen:
             reject(ticker, 'Lignes source dupliquées pour ce titre', line)
             continue
@@ -222,6 +224,8 @@ def capture_intraday(fixture, lines, code_map, now=None):
     for line in lines:
         ticker = inverse.get(str(line.get("Symbol") or "").strip().upper())
         if ticker not in fixture["records"]:
+            continue
+        if fixture["records"][ticker].get("delisted_on", "9999-12-31") <= today:
             continue
         if ticker in seen:
             quotes.pop(ticker,None)

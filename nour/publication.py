@@ -22,7 +22,8 @@ def history_readiness(item):
     usable = tech.get('sessions', total)
     resumed = bool(tech.get('limited_by_resumption'))
     depth = 'none' if not usable else 'short' if usable < 252 else 'deep'
-    suspended = (item.get('issuer_status') or {}).get('trading_status') == 'suspended'
+    trading_status = (item.get('issuer_status') or {}).get('trading_status')
+    suspended = trading_status == 'suspended'
     description = ('aucune séance exploitable' if not usable else
                    f'{usable} séances post-reprise' if resumed else
                    f'historique {"profond" if depth == "deep" else "court"} · {usable} séances')
@@ -31,7 +32,8 @@ def history_readiness(item):
             'post_resume_only': resumed, 'last_close': item.get('asof'),
             'age_calendar_days': item.get('age_calendar_days'),
             'deep_threshold_sessions': 252,
-            'label': ('Cotation suspendue · absence de transactions documentée · dossier historique' if suspended and not usable else
+            'label': ('Radiation · dossier historique · '+description if trading_status == 'delisted' else
+                      'Cotation suspendue · absence de transactions documentée · dossier historique' if suspended and not usable else
                       f'{item.get("decision")} · {description} · dernière clôture {item.get("asof") or "indisponible"}'),
             'notice': 'Profondeur descriptive, sans modifier les seuils de calcul, la qualité ni le score.'}
 

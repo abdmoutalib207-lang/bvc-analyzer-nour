@@ -4,7 +4,7 @@
   "usable_for_score": false,
   "issuer_site_coverage": {
     "registered": 6,
-    "universe": 81
+    "universe": 84
   },
   "issuer_site_seeds": {
     "provenance": "4 issuer investor URLs supplied in project context; TMA public official-site search 2026-10-16",
@@ -1721,6 +1721,69 @@
       ],
       "issuer_site_status": "seeded_official_page",
       "reference_documents": []
+    },
+    "NRJ": {
+      "record_id": "NRJ",
+      "name": "JET ENERGY",
+      "aliases": [
+        "Jet Energy"
+      ],
+      "allowed_origins": [
+        "https://ammc.ma",
+        "https://www.ammc.ma",
+        "https://www.casablanca-bourse.com"
+      ],
+      "pages": [],
+      "issuer_site_status": "not_yet_registered",
+      "reference_documents": [
+        {
+          "url": "https://www.casablanca-bourse.com/sites/default/files/communiques-officiels/2026/11/dp-jet-energy-deff.pdf",
+          "status": "official_published_text_checked",
+          "origin": "listing"
+        }
+      ]
+    },
+    "LBG": {
+      "record_id": "LBG",
+      "name": "LABEL VIE GROUPE",
+      "aliases": [
+        "Label Vie Groupe"
+      ],
+      "allowed_origins": [
+        "https://ammc.ma",
+        "https://www.ammc.ma",
+        "https://www.casablanca-bourse.com"
+      ],
+      "pages": [],
+      "issuer_site_status": "not_yet_registered",
+      "reference_documents": [
+        {
+          "url": "https://www.casablanca-bourse.com/sites/default/files/communiques-officiels/2026/12/dp_ipo-labelvie-groupe.pdf",
+          "status": "official_published_text_checked",
+          "origin": "listing"
+        }
+      ]
+    },
+    "WTC": {
+      "record_id": "WTC",
+      "name": "WATEC",
+      "aliases": [
+        "Watec"
+      ],
+      "allowed_origins": [
+        "https://ammc.ma",
+        "https://www.ammc.ma",
+        "https://www.casablanca-bourse.com"
+      ],
+      "pages": [],
+      "issuer_site_status": "not_yet_registered",
+      "reference_documents": [
+        {
+          "url": "https://www.casablanca-bourse.com/sites/default/files/communiques-officiels/2026/12/ipo_watec_r%C3%A9sultats-techniques.pdf",
+          "status": "official_published_text_checked",
+          "origin": "listing"
+        }
+      ]
     }
   }
 }

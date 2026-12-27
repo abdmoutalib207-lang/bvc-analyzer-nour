@@ -227,11 +227,12 @@ def detail_page(item, record, fixture, style, script, collection=None):
             '<section class="panel" id="introduction"><span class="eyebrow">Nouvelle cotation</span>'
             f'<h2>Première cotation : {esc(listing.get("first_session"))}</h2>'
             f'<p>{esc(symbol)} · ISIN {esc(listing.get("isin"))} · {esc(listing.get("sector"))}.</p>'
-            f'<p>Prix de souscription : {number(listing.get("subscription_price_mad"))} MAD. '
+            f'<p>{"Cours d’admission" if "admission_price_mad" in listing else "Prix de souscription"} : {number(listing.get("admission_price_mad", listing.get("subscription_price_mad")))} MAD. '
             f'Actions après introduction : {number(listing.get("shares_after_ipo"), 0)}.</p>'
             '<p>Historique depuis la première séance cotée. Les indicateurs et le score restent '
             'soumis aux seuils habituels de profondeur ; aucune séance antérieure n’est reconstituée.</p>'
             f'<p class="fineprint">{esc(listing.get("notice"))}</p>'
+            + ('<p><a href="LBV.html">Archive de l’ancienne Label’Vie (LBV)</a></p>' if listing.get('predecessor')=='LBV' else '') +
             f'<p><a href="{esc(listing.get("source_url"))}" target="_blank" rel="noopener noreferrer">'
             'Publication officielle de la Bourse de Casablanca</a></p></section>')
     liq = item["liquidity"]

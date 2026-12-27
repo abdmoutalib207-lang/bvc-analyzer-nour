@@ -75,6 +75,8 @@ def isolate_market_lines(fixture, lines, overview, secondary, codes, now, minimu
                 if day and day > session and shares > 0:
                     reject(s,'Date primaire future ou postérieure à la séance')
                 continue
+            if fixture['records'][s].get('delisted_on', '9999-12-31') <= session:
+                reject(s,'Transaction après radiation documentée'); continue
             q = normalized_quote(line,s)
             if q is None or line.get('provisional') is True:
                 raise ValueError('Cotation non définitive')

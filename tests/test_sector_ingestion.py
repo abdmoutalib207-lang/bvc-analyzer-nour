@@ -76,6 +76,9 @@ TRAFIC IMPORT-EXPORT : 697.595 EVP
     def test_new_official_download_enters_automatic_reading_without_backdating(self):
         profile=self.config['profiles'][0];config={'profiles':[profile],'max_documents_per_issuer':2}
         previous=json.loads((ROOT/'data/sector_disclosures.json').read_text())
+        # Production may already contain unresolved candidates from other issuers.
+        pending={'symbol':'SMI','reason':'published_value_conflict','field':'fixture'}
+        previous={'catalogues':{'TGCC':previous['catalogues']['TGCC']},'candidates':[pending]}
         url='https://tgcc.ma/?jet_download='+'c'*40
         body=('<li>Résultats Semestriels au 30 Juin 2027<a href="'+url+'">Télécharger</a></li>').encode()
         def page(*a,**kw):return body,profile['discovery_pages'][0],'text/html'
@@ -88,7 +91,7 @@ TRAFIC IMPORT-EXPORT : 697.595 EVP
         self.assertEqual(rows['backlog-2027-06-30']['status'],'automatic_text_extracted')
         self.assertEqual(rows['backlog-2027-06-30']['available_from'],'2027-10-24')
         self.assertEqual(rows['backlog-2026-06-30']['available_from'],'2026-10-24')
-        self.assertFalse(out['candidates'])
+        self.assertEqual(out['candidates'],[pending])
 
     def test_reversed_comparison_columns_are_not_silently_accepted(self):
         p=self.config['profiles'][0]

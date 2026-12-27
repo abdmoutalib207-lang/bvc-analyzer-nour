@@ -104,3 +104,10 @@ briefings archivés ; un relevé provisoire ne devient pas une clôture.
   principal figé en lecture seule, ajout de séances absentes sans écrasement,
   faits complémentaires sous contrôle documentaire. Les tests ne doivent pas
   figer CMT éternellement dans son état temporaire de reprise récente.
+
+- Reprise 26–27 décembre 2026 : voir `docs/refresh-2026-12-26.md`.
+  Les seuils de reprise évoluent, les tests de collecte préservent les
+  candidats et les éditions sans focus ; une synthèse de titre ne transporte
+  pas le catalogue de secteurs entier. Nouvelle cotation : valider ISIN,
+  date, provenance et statut ; ne pas hériter des cours/comptes d'un
+  émetteur radié. Le principal reste exclusivement en lecture seule.

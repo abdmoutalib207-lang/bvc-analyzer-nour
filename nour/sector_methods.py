@@ -181,8 +181,20 @@ FAMILIES = {
         "exclude": ("marge commerciale d’une station-service",),
         "sources": ("rapports émetteurs", "AMMC"),
     },
+    "Services solaires et énergie": {
+        "symbols": ("NRJ",),
+        "metrics": ("carnet de commandes", "capacité installée", "marge", "BFR", "cash-flow"),
+        "exclude": ("chiffre d’affaires de la société mère JET", "assimilation automatique à un producteur électrique"),
+        "sources": ("rapports émetteur", "AMMC"),
+    },
+    "Ingénierie de l’eau": {
+        "symbols": ("WTC",),
+        "metrics": ("carnet de commandes", "marge projets", "BFR", "conversion en trésorerie"),
+        "exclude": ("volume d’eau produit sans preuve", "comparaison automatique à un service public"),
+        "sources": ("rapports émetteur", "AMMC"),
+    },
     "Grande distribution": {
-        "symbols": ("LBV",),
+        "symbols": ("LBV", "LBG"),
         "metrics": ("ventes à périmètre comparable", "marge", "rotation stocks", "BFR", "capex"),
         "exclude": ("taux d’occupation hôtelier", "PNB bancaire"),
         "sources": ("rapports émetteurs", "AMMC"),

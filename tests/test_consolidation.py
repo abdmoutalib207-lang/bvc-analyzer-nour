@@ -136,6 +136,31 @@ class Consolidation(unittest.TestCase):
             subprocess.run(['node','tools/compare_context.mjs',str(path)],cwd=ROOT,check=True,capture_output=True)
         self.assertEqual(index,before)
 
+    def test_issuer_summary_keeps_market_aggregates_without_unrelated_sector_rows(self):
+        index=copy.deepcopy(self.index)
+        sectors=[{'code':str(i),'libelle':'Secteur '+str(i),'variation_pct':1.2} for i in range(200)]
+        index['market']['sectors']=sectors
+        before=copy.deepcopy(index)
+        context=retrieve(index,['T2S'],'Synthèse complète : marché, technique, fondamentaux, risques, sources')
+        self.assertEqual(context['market']['sector_count'],len(sectors))
+        self.assertNotIn('sectors',context['market'])
+        for key,value in before['market'].items():
+            if key!='sectors':self.assertEqual(context['market'][key],value)
+        self.assertEqual(context['selected']['T2S']['fundamental']['evidence'],index['symbols']['T2S']['fundamental']['evidence'])
+        # Sector and MASI requests retain the requested detail.
+        index['market']['sectors']=sectors[:3]
+        cases=[(['T2S'],'Synthèse complète du titre'),(['T2S'],'Synthèse complète et secteur'),(['MASI'],'Qualité du marché')]
+        expected=[retrieve(index,s,q) for s,q in cases]
+        self.assertNotIn('sectors',expected[0]['market'])
+        self.assertEqual(expected[1]['market']['sectors'],sectors[:3])
+        self.assertEqual(expected[2]['market']['sectors'],sectors[:3])
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'sector-growth.json'
+            path.write_text(json.dumps({'index':index,'cases':[{'symbols':s,'question':q,'expected':r} for (s,q),r in zip(cases,expected)]},ensure_ascii=False))
+            subprocess.run(['node','tools/compare_context.mjs',str(path)],cwd=ROOT,check=True,capture_output=True)
+        before['market']['sectors']=sectors[:3]
+        self.assertEqual(index,before)
+
     def test_price_only_evidence_survives_compact_index_without_promoting_volume(self):
         data=copy.deepcopy(self.data)
         observation={'price':38.7,'asof':'2026-11-05','source':'CDG Capital Bourse',

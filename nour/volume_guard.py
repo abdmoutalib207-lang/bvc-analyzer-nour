@@ -120,6 +120,8 @@ def _strict_reconcile_volumes(fixture, cdg_lines, overview, secondary, code_map,
             ticker = inverse.get(code)
             if ticker not in records:
                 return refuse("Titre échangé CDG absent du référentiel Nour", symbol=code)
+            if records[ticker].get("delisted_on", "9999-12-31") <= session:
+                return refuse("Transaction après radiation documentée", symbol=ticker)
             if line.get("provisional") is True:
                 return refuse("Ligne CDG provisoire", symbol=ticker)
             quote = normalized_quote(line, ticker)

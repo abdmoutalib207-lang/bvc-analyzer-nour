@@ -57,7 +57,13 @@ export function retrieve(index, symbols, question) {
     definitions:Object.fromEntries([...keys].sort().filter(k=>Object.hasOwn(index.definitions,k)).map(k=>[k,index.definitions[k]])),
     masi_dates:Object.fromEntries(dates.map(d=>[d,index.masi_history?.[d]??null])),
     limitations:['Aucune série brute ni ligne de laboratoire transmise. Pour une date de titre non fournie, consulter son historique sourcé ; ne pas inventer.']};
-  if(!historical&&result.intents.some(i=>['overview','quality','news'].includes(i)))Object.assign(result,{market:index.market,collection:index.health,provenance:index.provenance});
+  if(!historical&&result.intents.some(i=>['overview','quality','news'].includes(i))){
+    Object.assign(result,{market:structuredClone(index.market),collection:index.health,provenance:index.provenance});
+    if(Array.isArray(result.market?.sectors)&&!symbols.includes('MASI')&&!/\b(?:secteur|sector|compar|pairs|metier)/.test(q)){
+      result.market.sector_count=result.market.sectors.length;delete result.market.sectors;
+      result.market.sectors_scope='Agrégats du marché conservés ; détail des secteurs disponible dans report.json.';
+    }
+  }
   if(result.intents.some(i=>['news','overview'].includes(i))){
     result.news=index.news.filter(a=>symbols.includes('MASI')||(a.tickers||[]).some(t=>symbols.includes(t))).sort((a,b)=>(b.published_at||'').localeCompare(a.published_at||'')).slice(0,4);
     result.news_notice='Métadonnées de veille seulement ; aucune cause de variation démontrée et aucun fait comptable certifié par ce flux.';

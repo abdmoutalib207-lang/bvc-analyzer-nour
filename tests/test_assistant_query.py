@@ -75,9 +75,15 @@ class AssistantQuery(unittest.TestCase):
         result=retrieve(self.index,['ADI'],'Résume le briefing de clôture')
         b=result['briefings']['cloture']
         self.assertEqual(b['editorial'],self.data['briefings']['cloture']['editorial'])
-        self.assertTrue(all(f['symbol']=='ADI' for f in b['focus']))
-        self.assertTrue(b['focus'][0]['reading']['paragraphs'])
-        self.assertNotIn('fundamental',b['focus'][0]['reading'])
+        self.assertEqual(b['focus'],[f for f in self.index['briefings']['cloture']['focus'] if f['symbol']=='ADI'])
+        for focus in b['focus']:
+            self.assertTrue(focus['reading']['paragraphs'])
+            self.assertNotIn('fundamental',focus['reading'])
+        # A market-only edition can legitimately have no focus on ADI.
+        index=copy.deepcopy(self.index)
+        focus={'symbol':'ADI','reading':{'paragraphs':['Observation publiée.']}}
+        index['briefings']['cloture']['focus']=[focus,{'symbol':'RDS'}]
+        self.assertEqual(retrieve(index,['ADI'],'Résume le briefing de clôture')['briefings']['cloture']['focus'],[focus])
         self.assertEqual(self.index,before)
         dated=retrieve(self.index,['ADI'],'Briefing de clôture le 01/01/2023')
         self.assertEqual(dated['briefings'],{})

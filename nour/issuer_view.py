@@ -84,6 +84,8 @@ def documentary_status(item):
         parts.append(f'<h2>{esc(status["label"])}</h2><p>{esc(status["reason"])}</p>'
                      f'<p>Dernier dépôt identifié : {esc(status.get("last_known_filing_date"))} ; période : {esc(status.get("last_known_financial_period"))}. Observation au {esc(status.get("observed_asof"))}.</p>'
                      f'<p>{links}</p><p class="fineprint">{esc(status.get("validation"))}</p>')
+    if status.get('successor') == 'LBG':
+        parts.append('<p><a href="LBG.html">Consulter Label Vie Groupe (LBG)</a></p>')
     if provenance.get('operator_period'):
         parts.append(f'<h2>Historique rapproché</h2><p>{esc(provenance.get("notice"))}</p>'
                      f'<p>Période opérateur : {esc(" → ".join(provenance["operator_period"]))}. '

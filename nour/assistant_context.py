@@ -166,6 +166,10 @@ def retrieve(index, symbols, question):
     intents = set(result['intents'])
     if intents & {'overview', 'quality', 'news'} and not historical:
         result['market'] = deepcopy(index.get('market'))
+        market = result['market']
+        if isinstance(market, dict) and isinstance(market.get('sectors'), list) and 'MASI' not in symbols and not re.search(r'\b(?:secteur|sector|compar|pairs|metier)', q):
+            market['sector_count'] = len(market.pop('sectors'))
+            market['sectors_scope'] = 'Agrégats du marché conservés ; détail des secteurs disponible dans report.json.'
         result['collection'] = deepcopy(index.get('health'))
         result['provenance'] = deepcopy(index.get('provenance'))
     if intents & {'news', 'overview'}:
