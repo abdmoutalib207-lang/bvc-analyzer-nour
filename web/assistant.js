@@ -462,7 +462,7 @@
     if(!answer.domain)answer.domain=/fondament|\bper\b|\bbpa\b|\broe\b|\bp\/b\b|rnpg|resultat|minoritaires|dette|pnb|chiffre d.affaires|capital|dividende/.test(q)?'fundamentals':/rsi|\bmm\s*\d|sma|macd|atr|support|resistan/.test(q)?'technical':/macro|international|brent|cuivre|charbon|dollar|vix|nikkei|cac 40|s&p/.test(q)?'macro':'market';
     if(/demain|prochaine seance|va (?:monter|baisser)/.test(q)&&!answer.text.includes(data.definitions.probability))answer.text+='\n\n'+data.definitions.probability;
     for(const s of answer.symbols||[]){const row=data.symbols?.[s];if(!row)continue;
-      if(row.issuer_status){const st=row.issuer_status;answer.text+='\n\n'+s+' · '+st.label+(answer.text.includes(st.reason)?'':'\n'+st.reason)+'\nDernier dépôt identifié : '+st.last_known_filing_date+' ; période '+st.last_known_financial_period+'.';for(const source of st.sources||[])answer.sources.push({label:s+' · '+source.label,url:source.url});}
+      if(row.issuer_status){const st=row.issuer_status;answer.text+='\n\n'+s+' · '+st.label+(answer.text.includes(st.reason)?'':'\n'+st.reason)+'\nDernier dépôt identifié : '+(st.last_known_filing_date||'non renseigné')+' ; période '+(st.last_known_financial_period||'non renseignée')+'.';for(const source of st.sources||[])answer.sources.push({label:s+' · '+source.label,url:source.url});}
       if(row.history_readiness?.label)answer.text+='\n\nQualité historique : '+row.history_readiness.label+'.';
       for(const c of row.collection_conflicts||[])answer.text+='\nCollecte '+s+' · '+c.session+' : conflit sur '+(c.fields||[]).join(', ')+'. Historique conservé ; rapprochement requis.';
     }
