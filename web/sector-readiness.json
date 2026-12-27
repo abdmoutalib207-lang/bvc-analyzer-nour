@@ -1,7 +1,7 @@
 {
   "version": "nour-sector-evidence-v2",
-  "analysis_date": "2026-12-18",
-  "universe": 81,
+  "analysis_date": "2026-12-27",
+  "universe": 84,
   "families": {
     "Agriculture et intrants": 1,
     "Agroalimentaire et boissons": 8,
@@ -18,13 +18,14 @@
     "Finance - crédit à la consommation": 2,
     "Finance - crédit-bail": 2,
     "Finance - services de paiement": 1,
-    "Grande distribution": 1,
+    "Grande distribution": 2,
     "Holdings et participations": 3,
     "Immobilier - foncières": 3,
     "Immobilier - promotion": 3,
     "Industrie - chimie et gaz": 2,
     "Industrie - papier": 1,
     "Industrie - équipements et métallurgie": 4,
+    "Ingénierie de l’eau": 1,
     "Matériaux de construction - ciment": 2,
     "Mines": 3,
     "Métallurgie et matériaux industriels": 1,
@@ -35,21 +36,22 @@
     "Santé - hôpitaux": 1,
     "Santé - industrie pharmaceutique": 3,
     "Services informatiques et logiciels": 3,
+    "Services solaires et énergie": 1,
     "Technologie et services": 4,
     "Tourisme et hôtellerie": 1,
     "Transport routier": 1,
     "Télécommunications": 1
   },
   "review_states": {
-    "additional_review_required": 14,
+    "additional_review_required": 15,
     "archived_suspension": 2,
-    "financial_audit_blocked": 13,
+    "financial_audit_blocked": 14,
     "known_reporting_gap": 1,
-    "missing_primary_document": 1,
-    "primary_page_check_required": 44,
-    "selected_pages_checked": 6
+    "missing_primary_document": 4,
+    "primary_page_check_required": 43,
+    "selected_pages_checked": 5
   },
-  "curated": 79,
+  "curated": 82,
   "selected_pages_reviewed_issuers": 29,
   "violations": [],
   "review_queue": [
@@ -265,6 +267,28 @@
       "annual_exercise": 2025,
       "accounting_basis": "consolidé, DINARS TUNISIENS (TND), système comptable des entreprises tunisien (SCE), 31/12/2025 ; `valeur` = MILLIONS DE TND (MTND), PAS des MMAD : aucune conversion en dirhams",
       "source_pages_to_check": []
+    },
+    {
+      "symbol": "MDP",
+      "priority": "P1",
+      "code": "nonpositive_denominator",
+      "instruction": "Vérifier le dénominateur et expliquer pourquoi le ratio est non significatif.",
+      "fields": [
+        "excedent_brut_exploitation"
+      ],
+      "blocked_metrics": [
+        "net_debt_ebitda"
+      ],
+      "document_url": "https://www.ammc.ma/sites/default/files/Med_Paper_RFA_2025.pdf",
+      "annual_exercise": 2025,
+      "accounting_basis": "Social, CGNC, 31/12/2025",
+      "source_pages_to_check": [
+        {
+          "field": "excedent_brut_exploitation",
+          "page_hint": 41,
+          "status": "referenced_import_not_independent_audit"
+        }
+      ]
     },
     {
       "symbol": "MUT",
@@ -491,8 +515,8 @@
       ]
     }
   ],
-  "blocking_issuers": 13,
-  "blocking_actions": 16,
+  "blocking_issuers": 14,
+  "blocking_actions": 17,
   "issuers": [
     {
       "symbol": "AKD",
@@ -860,6 +884,32 @@
       "accounting_exclusions": [
         "préventes immobilières comme CA",
         "carnet de commandes comme bénéfice acquis"
+      ],
+      "blocked_metrics": [],
+      "review_actions": []
+    },
+    {
+      "symbol": "TMA",
+      "family": "Distribution de carburants et gaz",
+      "classification": "curated",
+      "status": "additional_review_required",
+      "financial_audit_status": "review_required",
+      "document_url": "https://www.ammc.ma/sites/default/files/Total_2025_avis_AGO_03_06_26_0.pdf",
+      "annual_exercise": 2025,
+      "evidence_count": 12,
+      "selected_page_evidence_count": 10,
+      "missing_annual_fact_groups": [],
+      "unverified_annual_fact_groups": [],
+      "business_kpis_to_collect": [
+        "volumes distribués",
+        "marge unitaire si publiée",
+        "stocks",
+        "BFR",
+        "capex"
+      ],
+      "accounting_exclusions": [
+        "production pétrolière amont supposée",
+        "PNB bancaire"
       ],
       "blocked_metrics": [],
       "review_actions": []
@@ -1347,6 +1397,60 @@
       ]
     },
     {
+      "symbol": "MDP",
+      "family": "Industrie - papier",
+      "classification": "curated",
+      "status": "financial_audit_blocked",
+      "financial_audit_status": "blocked",
+      "document_url": "https://www.ammc.ma/sites/default/files/Med_Paper_RFA_2025.pdf",
+      "annual_exercise": 2025,
+      "evidence_count": 6,
+      "selected_page_evidence_count": 0,
+      "missing_annual_fact_groups": [],
+      "unverified_annual_fact_groups": [
+        "chiffre_affaires"
+      ],
+      "business_kpis_to_collect": [
+        "volumes produits",
+        "prix des intrants",
+        "énergie",
+        "marge",
+        "stocks",
+        "capex"
+      ],
+      "accounting_exclusions": [
+        "PNB bancaire",
+        "taux d'occupation hôtelier"
+      ],
+      "blocked_metrics": [
+        "net_debt_ebitda"
+      ],
+      "review_actions": [
+        {
+          "symbol": "MDP",
+          "priority": "P1",
+          "code": "nonpositive_denominator",
+          "instruction": "Vérifier le dénominateur et expliquer pourquoi le ratio est non significatif.",
+          "fields": [
+            "excedent_brut_exploitation"
+          ],
+          "blocked_metrics": [
+            "net_debt_ebitda"
+          ],
+          "document_url": "https://www.ammc.ma/sites/default/files/Med_Paper_RFA_2025.pdf",
+          "annual_exercise": 2025,
+          "accounting_basis": "Social, CGNC, 31/12/2025",
+          "source_pages_to_check": [
+            {
+              "field": "excedent_brut_exploitation",
+              "page_hint": 41,
+              "status": "referenced_import_not_independent_audit"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "symbol": "MUT",
       "family": "Agroalimentaire et boissons",
       "classification": "curated",
@@ -1798,6 +1902,32 @@
       "review_actions": []
     },
     {
+      "symbol": "LBG",
+      "family": "Grande distribution",
+      "classification": "curated",
+      "status": "missing_primary_document",
+      "financial_audit_status": "review_required",
+      "document_url": null,
+      "annual_exercise": null,
+      "evidence_count": 0,
+      "selected_page_evidence_count": 0,
+      "missing_annual_fact_groups": [],
+      "unverified_annual_fact_groups": [],
+      "business_kpis_to_collect": [
+        "ventes à périmètre comparable",
+        "marge",
+        "rotation stocks",
+        "BFR",
+        "capex"
+      ],
+      "accounting_exclusions": [
+        "taux d’occupation hôtelier",
+        "PNB bancaire"
+      ],
+      "blocked_metrics": [],
+      "review_actions": []
+    },
+    {
       "symbol": "LPH",
       "family": "Santé - industrie pharmaceutique",
       "classification": "curated",
@@ -1822,6 +1952,57 @@
       "accounting_exclusions": [
         "taux d'occupation hôtelier",
         "PNB bancaire"
+      ],
+      "blocked_metrics": [],
+      "review_actions": []
+    },
+    {
+      "symbol": "NRJ",
+      "family": "Services solaires et énergie",
+      "classification": "curated",
+      "status": "missing_primary_document",
+      "financial_audit_status": "review_required",
+      "document_url": null,
+      "annual_exercise": null,
+      "evidence_count": 0,
+      "selected_page_evidence_count": 0,
+      "missing_annual_fact_groups": [],
+      "unverified_annual_fact_groups": [],
+      "business_kpis_to_collect": [
+        "carnet de commandes",
+        "capacité installée",
+        "marge",
+        "BFR",
+        "cash-flow"
+      ],
+      "accounting_exclusions": [
+        "chiffre d’affaires de la société mère JET",
+        "assimilation automatique à un producteur électrique"
+      ],
+      "blocked_metrics": [],
+      "review_actions": []
+    },
+    {
+      "symbol": "WTC",
+      "family": "Ingénierie de l’eau",
+      "classification": "curated",
+      "status": "missing_primary_document",
+      "financial_audit_status": "review_required",
+      "document_url": null,
+      "annual_exercise": null,
+      "evidence_count": 0,
+      "selected_page_evidence_count": 0,
+      "missing_annual_fact_groups": [],
+      "unverified_annual_fact_groups": [],
+      "business_kpis_to_collect": [
+        "carnet de commandes",
+        "marge projets",
+        "BFR",
+        "conversion en trésorerie"
+      ],
+      "accounting_exclusions": [
+        "volume d’eau produit sans preuve",
+        "comparaison automatique à un service public"
       ],
       "blocked_metrics": [],
       "review_actions": []
@@ -2210,7 +2391,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/DHO_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 4,
+      "evidence_count": 5,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [],
       "unverified_annual_fact_groups": [
@@ -2322,7 +2503,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/Maroc_Telecom_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 5,
+      "evidence_count": 6,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [],
       "unverified_annual_fact_groups": [],
@@ -2377,7 +2558,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/Jet_Contractors_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 6,
+      "evidence_count": 7,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [
         "chiffre_affaires"
@@ -2408,7 +2589,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/LabelVie_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 5,
+      "evidence_count": 6,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [],
       "unverified_annual_fact_groups": [],
@@ -2434,7 +2615,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/LafargeHolcim_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 4,
+      "evidence_count": 5,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [],
       "unverified_annual_fact_groups": [],
@@ -2475,35 +2656,6 @@
       "accounting_exclusions": [
         "ARR supposé sans publication",
         "multiple SaaS pour activités non SaaS"
-      ],
-      "blocked_metrics": [],
-      "review_actions": []
-    },
-    {
-      "symbol": "MDP",
-      "family": "Industrie - papier",
-      "classification": "curated",
-      "status": "primary_page_check_required",
-      "financial_audit_status": "review_required",
-      "document_url": "https://www.ammc.ma/sites/default/files/Med_Paper_RFA_2025.pdf",
-      "annual_exercise": 2025,
-      "evidence_count": 5,
-      "selected_page_evidence_count": 0,
-      "missing_annual_fact_groups": [],
-      "unverified_annual_fact_groups": [
-        "chiffre_affaires"
-      ],
-      "business_kpis_to_collect": [
-        "volumes produits",
-        "prix des intrants",
-        "énergie",
-        "marge",
-        "stocks",
-        "capex"
-      ],
-      "accounting_exclusions": [
-        "PNB bancaire",
-        "taux d'occupation hôtelier"
       ],
       "blocked_metrics": [],
       "review_actions": []
@@ -2861,7 +3013,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/SBM_RFA_2025_0.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 5,
+      "evidence_count": 6,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [
         "chiffre_affaires"
@@ -2949,7 +3101,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/Sonasid_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 6,
+      "evidence_count": 7,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [
         "chiffre_affaires"
@@ -3007,7 +3159,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/T2S_IPO_DR_010_2026.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 7,
+      "evidence_count": 8,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [
         "chiffre_affaires"
@@ -3035,7 +3187,7 @@
       "financial_audit_status": "review_required",
       "document_url": "https://www.ammc.ma/sites/default/files/Vicenne_RFA_2025.pdf",
       "annual_exercise": 2025,
-      "evidence_count": 4,
+      "evidence_count": 6,
       "selected_page_evidence_count": 0,
       "missing_annual_fact_groups": [
         "chiffre_affaires"
@@ -3184,32 +3336,6 @@
       "accounting_exclusions": [
         "revenus locatifs comme mesure principale",
         "valorisation sur préventes non encaissées"
-      ],
-      "blocked_metrics": [],
-      "review_actions": []
-    },
-    {
-      "symbol": "TMA",
-      "family": "Distribution de carburants et gaz",
-      "classification": "curated",
-      "status": "selected_pages_checked",
-      "financial_audit_status": "checked",
-      "document_url": "https://www.ammc.ma/sites/default/files/Total_2025_avis_AGO_03_06_26_0.pdf",
-      "annual_exercise": 2025,
-      "evidence_count": 10,
-      "selected_page_evidence_count": 10,
-      "missing_annual_fact_groups": [],
-      "unverified_annual_fact_groups": [],
-      "business_kpis_to_collect": [
-        "volumes distribués",
-        "marge unitaire si publiée",
-        "stocks",
-        "BFR",
-        "capex"
-      ],
-      "accounting_exclusions": [
-        "production pétrolière amont supposée",
-        "PNB bancaire"
       ],
       "blocked_metrics": [],
       "review_actions": []
